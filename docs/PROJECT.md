@@ -1,0 +1,67 @@
+# Townloop
+
+Małe żyjące miasteczko: najpierw symulacja webowa, następnie fizyczna makieta
+około 1 × 1 m wykorzystująca wspólny rdzeń zachowań i sterowania.
+
+## Wymagania użytkownika
+
+- Niska zabudowa, osiedle, miejsce pracy, komisariat i szpital; kilka ulic,
+  sygnalizacja i przejście dla pieszych.
+- Cała flota liczy około 20–30 samochodów. Tylko część jest jednocześnie w ruchu;
+  pozostałe mogą parkować. Mieszkańcy mają rytm dnia i dojeżdżają do pracy.
+- Wybór najkrótszej lub najszybszej drogi zależnie od ruchu i świateł.
+- Kolizje uruchamiają reakcję policji i obsługę zdarzenia, w tym mandat.
+- Wersja fizyczna obejmuje ruch samochodów, światła uliczne i oświetlenie domów.
+- Prowadzenie pojazdów, napęd i łączność zostaną dobrane później.
+- Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
+  Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
+- Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach
+  nad wersją fizyczną.
+- GitHub Pages publikuje się po pushu do `main`. Push tagu tworzy release
+  zawierający docelowo wszystko potrzebne nowemu użytkownikowi.
+
+## Propozycja architektury — jeszcze do uzgodnienia
+
+Oddzielny rdzeń: zegar, harmonogramy, sieć drogowa, trasy, sygnalizacja i zdarzenia.
+Widok webowy oraz adapter fizyczny korzystają z tego samego modelu. Pozycja zadana
+auta nie jest pozycją zmierzoną: sprzęt wymaga pomiarów, potwierdzeń, limitów czasu
+i zachowania po utracie łączności. Kontroler makiety powinien działać bez otwartej
+karty przeglądarki. GitHub Pages hostuje statyczny interfejs; lokalny kontroler
+sprzętu będzie osobnym procesem, a sposób połączenia pozostaje otwarty.
+
+Proponowana mapa: 6–8 domów, miejsce pracy, sklep, komisariat, szpital,
+dwie alternatywne drogi między osiedlem a pracą i parkingi przy celach podróży.
+24 auta to propozycja punktu startowego, nie osobne zatwierdzone wymaganie.
+
+Najpierw jeden samochód i skrzyżowanie, potem cała flota i rytm dnia,
+następnie objazdy oraz obsługa kolizji. Przed produkcją makiety potrzebny jest
+fizyczny prototyp jednego samochodu z zakrętem, zatrzymaniem i pomiarem położenia.
+Fizyczne kolizje można odwzorować logiczną blokadą i zatrzymaniem aut.
+
+## Otwarte decyzje
+
+- Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?
+- Widok 2D czy 3D, język i biblioteki aplikacji?
+- Czy piesi mają poruszać się także fizycznie?
+- Skala, gabaryty aut, promienie skrętu, prowadnice i rodzaj napędu?
+- Dokładne modele posiadanych płytek, budżet i protokół komunikacji?
+- Licencja kodu, dokumentacji i modeli przed dystrybucją do ponownego użycia?
+
+## Struktura rozwijana w miarę potrzeb
+
+| Obszar | Katalog | Kiedy powstaje |
+| --- | --- | --- |
+| Dokumentacja i ustalenia | `docs/` | Teraz |
+| GitHub Pages | `site/` | Teraz, strona informacyjna |
+| Automatyzacja i wydania | `.github/workflows/`, `scripts/`, `release/`, `tests/` | Teraz |
+| Panel użytkownika i kontroler | `apps/` | Przy implementacji |
+| Wspólny rdzeń i protokoły | `packages/` | Po wyborze stosu |
+| Oprogramowanie płytek | `firmware/` | Przy wyborze sprzętu |
+| Mapy i kalibracja makiet | `layouts/` | Przy pierwszym formacie mapy |
+| Schematy, BOM i montaż | `hardware/` | Przy prototypie fizycznym |
+| Modele źródłowe i eksporty do druku | `fabrication/` | Przy pierwszych modelach |
+| Skille projektowe | `.agents/skills/` | Po zleceniu stworzenia |
+
+Szczegóły wcześniejszego brainstormingu zachowano w
+[notatkach wejściowych](planning/2026-12-08-brainstorming.txt). Aktualny stan
+i rozstrzygnięcia mają pierwszeństwo przed historycznymi notatkami.

@@ -1,0 +1,82 @@
+MIASTECZKO — NOTATKI DO BRAINSTORMINGU
+Data: 2026-12-08
+Status: zapis wymagań i wstępnych propozycji, nie zatwierdzony projekt ani plan implementacji.
+Miejsce tymczasowe: work/. Po podpięciu repo przenieść uzgodnioną dokumentację.
+
+1. POTWIERDZONE PRZEZ UŻYTKOWNIKA
+- Najpierw wersja cyfrowa; preferowana aplikacja webowa.
+- Później fizyczna makieta około 1 x 1 m, korzystająca z tego samego rdzenia.
+- Małe miasteczko: niska zabudowa, osiedle, miejsce pracy, komisariat, szpital.
+- Kilka ulic, sygnalizacja, przejście dla pieszych.
+- Około 20–30 samochodów stanowi całą flotę miasta; nie wszystkie muszą jednocześnie być w ruchu, również na fizycznej makiecie (potwierdzone przez użytkownika).
+- Mieszkańcy, codzienny rytm i dojazdy do pracy.
+- Wybór najkrótszej lub najszybszej drogi z uwzględnieniem sytuacji na ulicach.
+- Kolizje i reakcja policji, w tym obsługa zdarzenia i mandat.
+- Fizyczne oświetlenie budynków, ulic i skrzyżowań.
+- Sposób prowadzenia samochodów i komunikacja pozostają otwarte.
+- Później modele 3D, możliwy druk oraz zestawienie wymaganej elektroniki.
+- Dostępny sprzęt: Arduino Uno, Raspberry Pi (model nieznany), prawdopodobnie Arduino Nano BLE (do sprawdzenia).
+- Repozytorium zakłada użytkownik; obecnie tylko planowanie i pliki tymczasowe.
+
+2. KIERUNEK DO PRZEDYSKUTOWANIA — PROPOZYCJE ASYSTENTA
+- Autonomiczna symulacja małego miasta z panelem obserwacji i sterowania scenariuszami.
+- Oddzielić reguły świata od rysowania i od obsługi urządzeń.
+- Wspólny rdzeń: zegar, mieszkańcy, zadania, sieć drogowa, trasy, sygnalizacja, zdarzenia.
+- Adapter cyfrowy wykonuje ruch w symulacji; adapter fizyczny wysyła polecenia i odbiera pomiary.
+- W fizycznym wariancie pozycja zadana nie jest pozycją zmierzoną. Opóźnienia, brak potwierdzenia, utrata łączności i zatrzymanie muszą mieć jawne stany.
+- Przeglądarka służy jako widok i panel. Sterowanie działającą makietą powinno móc działać niezależnie od otwartej karty przeglądarki.
+- Nie rozstrzygać teraz języka, renderera ani protokołu radiowego.
+
+3. ZARYS MIASTA — DO UZGODNIENIA
+- Propozycja: 6–8 domów, jedno miejsce pracy, mały sklep, komisariat, szpital.
+- Dwie alternatywne drogi między osiedlem a miejscem pracy, połączone w pętlę.
+- Co najmniej jedno skrzyżowanie z sygnalizacją, jedno bez niej i przejście dla pieszych.
+- Miejsca parkingowe przy celach podróży; auta nie powinny bez końca krążyć.
+- Proponowany punkt startowy: 24 auta łącznie, z częścią zaparkowaną poza szczytem.
+- Liczba mieszkańców i przypisanie aut do gospodarstw pozostają otwarte.
+- Geometria fizycznej mapy wymaga wcześniejszego doboru skali, gabarytów samochodu, promienia skrętu i szerokości ulic.
+- Cyfrowa mapa powinna posługiwać się jednostkami świata; przeliczenie na wymiary makiety musi być jawne.
+
+4. ZACHOWANIA — ZAKRES DO DOPRACOWANIA
+- Mieszkaniec ma dom, cel podróży i harmonogram z niewielkim zróżnicowaniem godzin.
+- Samochód ma trasę, prędkość, odstęp, stan przejazdu i powiązanie z podróżą.
+- Najkrótsza trasa minimalizuje długość; najszybsza przewidywany czas, z kolejkami i oczekiwaniem na sygnał.
+- Przeliczanie tras przy istotnych zmianach oraz z minimalną korzyścią wymaganą do zmiany, aby auta nie zmieniały ciągle decyzji.
+- Poza trasowaniem potrzebne są zasady przepuszczania na skrzyżowaniach, kolejki i blokowanie wjazdu na zajęte skrzyżowanie.
+- Początkowo kolizja jako kontrolowany scenariusz: blokada odcinka, zgłoszenie, przydział patrolu, dojazd, obsługa, udrożnienie.
+- Mandat jest wynikiem ustalonego wykroczenia w scenariuszu, nie automatycznym skutkiem każdej kolizji.
+- Ambulans i urazy to osobna, opcjonalna rozbudowa; użytkownik na razie wymienił szpital i reakcję policji.
+- Fizycznych zderzeń nie trzeba wykonywać: scenariusz można odtworzyć zatrzymaniem pojazdów i logiczną blokadą.
+- Przyspieszony zegar cyfrowego miasta i tempo fizycznego ruchu trzeba rozdzielić i ustalić ich relację.
+
+5. ROBOCZA KOLEJNOŚĆ ETAPÓW
+A. Uzgodnić charakter demonstratora, liczbę jednocześnie poruszających się aut i sposób przedstawienia miasta.
+B. Zaprojektować małą mapę i kontrakt danych między rdzeniem, widokiem oraz przyszłym sprzętem.
+C. Zrobić pionowy wycinek: jeden samochód, dwa cele, skrzyżowanie i sygnalizacja.
+D. Dodać 20–30 aut, parkingi, harmonogramy, kolejki oraz alternatywne trasy.
+E. Dodać kontrolowaną kolizję i pełny cykl obsługi przez policję; sprawdzić dłuższy przebieg dnia.
+F. Przed produkcją docelowej makiety sprawdzić fizycznie jeden pojazd, zakręt, zatrzymanie, detekcję położenia i przejazd przez skrzyżowanie.
+G. Na podstawie prototypu dobrać mechanikę, zasilanie, elektronikę, skalę i modele do druku.
+To etapy koncepcyjne. Szczegółowy plan kodowania powstanie po ustaleniu i zatwierdzeniu projektu.
+
+6. KRYTERIA PRZYDATNOŚCI PIERWSZEJ WERSJI — PROPOZYCJE
+- Mieszkańcy wyjeżdżają do celów i wracają, a liczba pojazdów w ruchu zmienia się w ciągu dnia.
+- Powtarzalny scenariusz z określonym ziarnem losowości pozwala odtworzyć błąd.
+- Wymuszona blokada wpływa na kolejki i wybór objazdu; można wyjaśnić decyzję konkretnego auta.
+- Auta respektują sygnalizację, pierwszeństwo i dostępne miejsce za skrzyżowaniem.
+- Kolizja uruchamia patrol, obsługę i przywrócenie przejazdu.
+- Rdzeń można uruchomić bez widoku; zatrzymanie renderowania nie zmienia reguł symulacji.
+- Metryki: czas podróży, długości kolejek, zakończone podróże i wykryte zakleszczenia.
+
+7. PYTANIA OTWARTE, W KOLEJNOŚCI WPŁYWU
+- Czy użytkownik przede wszystkim obserwuje autonomiczne miasto, czy aktywnie zarządza ruchem?
+- Widok cyfrowy: 2D z góry, uproszczone 3D czy inna preferencja?
+- Czy piesi mają poruszać się także fizycznie, czy tylko w symulacji?
+- Czy dopuszczalne są prowadnice lub inne widoczne uproszczenia mechaniki?
+- Jaki orientacyjny budżet i które dokładnie modele płytek są dostępne?
+
+8. GRANICE OBECNYCH USTALEŃ
+- Proponowana nazwa repozytorium: townloop; użytkownik jeszcze jej nie zatwierdził.
+- Brak wybranych bibliotek, skali modelarskiej, napędu i protokołu łączności.
+- Brak zweryfikowanego zestawienia zakupów lub wyceny.
+- Nie rozpoczęto implementacji, generowania modeli ani tworzenia repozytorium.
