@@ -1,0 +1,16 @@
+{
+  "stage": "bootstrap",
+  "components": {
+    "controller": {"status": "planned", "files": []},
+    "firmware": {"status": "planned", "files": []},
+    "layout": {"status": "planned", "files": []},
+    "fabrication": {"status": "planned", "files": []},
+    "hardware": {"status": "planned", "files": []},
+    "guide": {"status": "planned", "files": []},
+    "licensing": {"status": "planned", "files": []},
+    "project-docs": {
+      "status": "available",
+      "files": ["README.md", "docs/PROJECT.md", "docs/RELEASING.md"]
+    }
+  }
+}

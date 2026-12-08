@@ -10,6 +10,17 @@ Najpierw symulacja webowa, potem fizyczna makieta około 1 × 1 m.
 - [Decyzje](docs/DECISIONS.md) i [stan prac](docs/STATUS.md)
 - [Instrukcje dla agentów](AGENTS.md)
 - [Propozycje skilli](docs/SKILLS.md)
+- [Publikacja i zawartość wydań](docs/RELEASING.md)
+- [Strona projektu](https://rtcoder.github.io/townloop/) i [wydania](https://github.com/rtcoder/townloop/releases)
 
 Wymagania narzędzi repozytorium: Python 3.10+ i Git. Stos właściwej aplikacji
 zostanie wybrany osobno.
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 scripts/package_release.py --version local-check
+```
+
+Pages publikuje `site/` po pushu do `main`. Każdy wypchnięty tag uruchamia
+pakowanie wydania. Obecne paczki są rozwojowe i jawnie wymieniają brakujące
+komponenty; nie zawierają jeszcze gotowego produktu.
