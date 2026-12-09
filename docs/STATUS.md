@@ -42,8 +42,18 @@ Pozostają niezweryfikowane tolerancje pakietu i wtyku, przekładnia kątowa,
 zwrotnice, mocowanie serwa i własna PCB. To koncepcja, nie gotowa lista zakupów.
 Mapa pozostaje bez zmian; jej poprzednie wyniki nie obejmują większego auta.
 
-Następny krok: pomiar jednego kompletu części i makieta montażowa podwozia,
-dobór przekładni do koła, sprawdzenie pełnego skrętu i zasilania na stole.
+Aktualne dopracowanie: [mechanika v02](research/vehicle-60-v02/README.md).
+Wybrano do próby G90M (komplet z silnikiem i osią), przednią oś 31153 i tylne
+koła 31155 Ø8,5. Kontrola wybranych obrysów daje luzy kół około 1,2–1,3 mm
+po odjęciu budżetu błędu 0,3 mm. Nie potwierdzono pełnej kinematyki, uszu/orczyka
+serwa, położenia tylnej osi względem obudowy i tolerancji całego napędu.
+Szacowany szczyt gałęzi zasilania wzrasta do około 0,78 A; G90M wymaga
+oddzielnej szyny silnika (propozycja 3 V), bo karta ogranicza zasilanie do 4 V.
+Sztywna tylna oś wymaga sprawdzenia poślizgu i oporów przy skręcie.
+
+Następny krok: pomiar jednego kompletu G90M/31153/31155 i serwa, zamknięcie
+wymiarów zaczepu oraz popychacza, makieta montażowa i próba na stole.
+Nie zatwierdzać jeszcze pełnego spasowania ani zakupów całej floty.
 Program powstanie po ustaleniu mapy. Docelowy układ cyfrowy i fizyczny ma być wspólny.
 
 Utworzono cztery skille projektowe w `.agents/skills/`: symulacja, elektronika,

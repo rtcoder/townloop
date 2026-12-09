@@ -1,0 +1,33 @@
+{
+  "wheel_envelope": [
+    11.673160677998187,
+    23.326839322001817,
+    -11.646958448965238,
+    11.646958448965238
+  ],
+  "nominal_clearances": {
+    "servo_mount": 1.4731606779981874,
+    "motor": 1.6318418780869461,
+    "gear_case": 16.27662622062215
+  },
+  "wall_clearance": 1.5530415510347613,
+  "steering_degrees": [
+    -40,
+    40
+  ],
+  "kingpin_half_spacing_assumed": [
+    5.5,
+    7
+  ],
+  "states": 49662,
+  "units": "mm",
+  "revision": "vehicle-60-v02",
+  "front_axle_x": 17.5,
+  "rear_axle_x_target": 52,
+  "wheel_diameter": 8.5,
+  "wheel_width_derived": 2.5,
+  "wheel_track": 16.5,
+  "shared_pair_error_budget": 0.3,
+  "scope": "tyre envelopes versus selected stationary outlines; not full steering kinematics",
+  "physical_test": "not_performed"
+}

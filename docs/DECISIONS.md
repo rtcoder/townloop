@@ -129,3 +129,26 @@
   komponenty sprzętowe wydania pozostają `planned`. Nie zamawiano części.
 - Mapa v04 zachowuje poprzednie parametry. Auto 60 mm zajmuje pełną długość
   stanowiska 60 mm; później konieczna ponowna kontrola parkowania i manewrów.
+
+## 2026-12-09 — dopracowanie przekładni i skrętu w obrysie 60 mm
+
+- Użytkownik zlecił konkretny dobór części i kontrolę sensownych luzów
+  w 60 × 28 × 25 mm, nadal bez programowania i bez zmiany mapy.
+- Propozycja asystenta v02: SOL-EXPERT G90M zamiast Pololu 2359 z dodatkową
+  przekładnią kątową; przednia oś 31153, tylne koła 31155, koła Ø8,5 i rozstaw
+  16,5. Zachowane serwo PA030120-01 i akumulator EFLB1501S25.
+- G90M zawiera gotowe zazębienie i łożyskowanie osi. Długość katalogowa około
+  15 mm nie obejmuje silnika; przyjęto konserwatywnie 31,2 mm bez przewodów.
+- Tylne koła sztywno połączone, bez dyferencjału: jawna zmiana względem sugestii
+  jednego koła swobodnego z v01. Sprawdzić tarcie i powtarzalność toru.
+- Osie roboczo X=17,5 i X=52; elektronika Z=12…15, ogniwo Z=17…22,5.
+  Pozycja tylnej osi względem obudowy wymaga potwierdzenia na egzemplarzu.
+- Sprawdzono obwiednie opon przy ±40° i zakresie położeń sworzni. Wybrane luzy
+  po wspólnym budżecie błędu 0,3 mm wynoszą około 1,2–1,3 mm. To nie dowód
+  osiągania ±40° ani kompletnej kinematyki fabrycznej osi i popychacza.
+- G90M: limit karty 4,0 V, dlatego pełne 4,2 V LiPo nie jest zatwierdzone.
+  Propozycja szyny silnika 3,0 V; orientacyjny szczyt gałęzi około 0,78 A.
+- Dobór i rysunek zapisano w `docs/research/vehicle-60-v02/`. Pozostają do
+  pomiaru uszy/orczyk serwa, drążek, zaczepy i tolerancje zmontowanego napędu.
+  Brak testu fizycznego, CAD, PCB i plików produkcyjnych; komponenty wydania
+  nadal `planned`. Zachowano v01 i mapę v04.

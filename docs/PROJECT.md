@@ -67,6 +67,13 @@ ciągły limit 3,75 A. Warstwy: napęd, własna PCB, wyjmowany akumulator.
 Mechanika przekładni i skrętu, rzeczywiste luzy, PCB i złącza wymagają próby.
 Obrys większego auta nie jest zatwierdzoną zmianą geometrii miasta.
 
+[Dopracowanie mechaniki v02](research/vehicle-60-v02/README.md) proponuje kompletny
+napęd SOL-EXPERT G90M, oś skrętną 31153 i tylne koła 31155 Ø8,5. Zachowuje serwo
+i ogniwo v01, podnosi elektronikę/tackę i przesuwa osie. Wybrane luzy kół po
+roboczej rezerwie 0,3 mm wynoszą około 1,2–1,3 mm. Pełne pasowanie, kinematyka
+cięgna i promień pozostają niepotwierdzone. G90M wymaga zasilania do 4,0 V;
+proponowana szyna silnika 3,0 V. Tył sztywny, bez dyferencjału, wymaga próby tarcia.
+
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?
