@@ -20,7 +20,8 @@ około 1 × 1 m wykorzystująca wspólny rdzeń zachowań i sterowania.
 - Wybór najkrótszej lub najszybszej drogi zależnie od ruchu i świateł.
 - Kolizje uruchamiają reakcję policji i obsługę zdarzenia, w tym mandat.
 - Wersja fizyczna obejmuje ruch samochodów, światła uliczne i oświetlenie domów.
-- Prowadzenie pojazdów, napęd i łączność zostaną dobrane później.
+- Napęd i aktywny skręt znajdują się w każdym aucie (decyzja 2026-12-09).
+  Konkretna mechanika, lokalizacja i łączność pozostają do doboru.
 - Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
   Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
 - Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach
@@ -58,18 +59,20 @@ muszą zostać sprawdzone na prototypie. Wymiary nie są jeszcze zatwierdzoną
 specyfikacją sprzętu. SVG i PNG są dokumentacją mapy, nie aplikacją.
 
 [Przegląd podzespołów i architektur ruchu](research/2026-12-09-vehicle-feasibility.md)
-nie potwierdził jeszcze kompletnego zestawu w 45 × 22 mm. Rekomendowany kierunek
-asystenta to napęd i aktywny skręt w każdym aucie; mechanika, ogniwo, lokalizacja
-oraz łączność pozostają do doboru. Wspólny napęd łańcuchowy pod makietą nie spełnia
-sam wymagań niezależnego ruchu. Alternatywny obrys 60 × 28 × 25 mm to propozycja
-próby montażowej, nie zatwierdzona zmiana geometrii miasta.
+nie potwierdził jeszcze kompletnego zestawu w 45 × 22 mm. Użytkownik następnie
+wybrał napęd i aktywny skręt w każdym aucie oraz zlecił
+[rozmieszczenie dla 60 × 28 × 25 mm](research/vehicle-60-v01/README.md).
+Kandydat na ogniwo: EFLB1501S25, 150 mAh 1S, nominalnie 37,5 × 12,2 × 5,5 mm,
+ciągły limit 3,75 A. Warstwy: napęd, własna PCB, wyjmowany akumulator.
+Mechanika przekładni i skrętu, rzeczywiste luzy, PCB i złącza wymagają próby.
+Obrys większego auta nie jest zatwierdzoną zmianą geometrii miasta.
 
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?
 - Widok 2D czy 3D, język i biblioteki aplikacji?
 - Czy piesi mają poruszać się także fizycznie?
-- Skala, gabaryty aut, promienie skrętu, prowadnice i rodzaj napędu?
+- Skala, finalne gabaryty aut, promienie skrętu i szczegóły mechaniki napędu i skrętu?
 - Dokładne modele posiadanych płytek, budżet i protokół komunikacji?
 - Licencja kodu, dokumentacji i modeli przed dystrybucją do ponownego użycia?
 

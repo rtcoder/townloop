@@ -110,3 +110,22 @@
   kontrola mapy. Nie zamawiano części, nie projektowano PCB ani firmware.
 - Źródła, ograniczenia i procedurę następnej próby zapisano w
   `docs/research/2026-12-09-vehicle-feasibility.md` wraz z porównaniem obrysów części.
+
+## 2026-12-09 — napęd i skręt w aucie, obrys montażowy 60 mm
+
+- Decyzja użytkownika: napęd i aktywny skręt w każdym aucie. Przygotować układ
+  części dla 60 × 28 × 25 mm i sprawdzić odpowiedni akumulator; bez programowania
+  i bez zmiany mapy.
+- Propozycja asystenta: warstwy napęd / własna PCB / wyjmowany akumulator;
+  serwo z przodu, silnik wzdłużny i rezerwa na przekładnię przy tylnej osi.
+- Kandydat na ogniwo E-flite EFLB1501S25: 150 mAh 1S, nominalnie
+  37,5 × 12,2 × 5,5 mm, deklarowane 3,75 A ciągle. Prądowo odpowiada
+  szacowanemu szczytowi 0,56 A; tolerancje i pasujące złącze wymagają pomiaru.
+- Układ i części nie są zatwierdzonym projektem produkcyjnym. Nie dobrano jeszcze
+  kompletnej przekładni kątowej, zwrotnic, mocowań ani własnej PCB.
+- Koła Ø10 × 2,5, rozstaw osi 32 i kół 18 mm to propozycje do próby.
+  R55 jest celem geometrycznym, nie zmierzonym promieniem tego samochodu.
+- Rzuty i raport: `docs/research/vehicle-60-v01/`. To dokumentacja koncepcyjna;
+  komponenty sprzętowe wydania pozostają `planned`. Nie zamawiano części.
+- Mapa v04 zachowuje poprzednie parametry. Auto 60 mm zajmuje pełną długość
+  stanowiska 60 mm; później konieczna ponowna kontrola parkowania i manewrów.

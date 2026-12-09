@@ -21,7 +21,8 @@ ani rzeczywistego sprzętu. Auto musi cofać; w jednej alejce manewruje jedno au
 To propozycja do oceny użytkownika, nie zatwierdzona specyfikacja produkcyjna.
 
 Nie istnieją jeszcze aplikacja sterująca, symulator, firmware, wykonywalna mapa,
-modele do druku ani schematy. Nie wybrano stosu aplikacji i mechaniki pojazdów.
+modele do druku ani schematy wykonawcze. Nie wybrano stosu aplikacji; architektura
+pojazdów to własny napęd i aktywny skręt, z mechaniką do dopracowania.
 Strona Pages jest informacją o projekcie, nie symulatorem.
 
 Przegląd sprzętu: [wykonalność samochodu i porównanie napędów](research/2026-12-09-vehicle-feasibility.md).
@@ -32,8 +33,17 @@ własny napęd i aktywny skręt w każdym aucie. Wspólny łańcuch pod makietą
 niezależnego ruchu; osobne wózki wymagają bardziej złożonej infrastruktury.
 Obrys 60 × 28 × 25 mm jest tylko alternatywą do próby, nie nowym wymiarem mapy.
 
-Następny krok: uzgodnić architekturę ruchu i przygotować montażowy rzut/przekrój
-jednego podwozia z konkretnymi częściami, następnie potwierdzić je próbą fizyczną.
+Nowsze ustalenie: użytkownik wybrał napęd i aktywny skręt w każdym aucie.
+Powstał [układ części 60 × 28 × 25 mm v01](research/vehicle-60-v01/README.md):
+rzuty warstw, widok boczny, współrzędne, luzy i bilans zasilania.
+Kandydat E-flite EFLB1501S25 (150 mAh 1S, 37,5 × 12,2 × 5,5 mm, 3,75 A)
+spełnia nominalny gabaryt i szacowany prąd szczytowy około 0,56 A.
+Pozostają niezweryfikowane tolerancje pakietu i wtyku, przekładnia kątowa,
+zwrotnice, mocowanie serwa i własna PCB. To koncepcja, nie gotowa lista zakupów.
+Mapa pozostaje bez zmian; jej poprzednie wyniki nie obejmują większego auta.
+
+Następny krok: pomiar jednego kompletu części i makieta montażowa podwozia,
+dobór przekładni do koła, sprawdzenie pełnego skrętu i zasilania na stole.
 Program powstanie po ustaleniu mapy. Docelowy układ cyfrowy i fizyczny ma być wspólny.
 
 Utworzono cztery skille projektowe w `.agents/skills/`: symulacja, elektronika,

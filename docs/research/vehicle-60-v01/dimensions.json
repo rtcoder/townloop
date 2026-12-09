@@ -1,0 +1,38 @@
+{
+  "revision": "vehicle-60-v01",
+  "units": "mm",
+  "status": "concept_not_manufacturing",
+  "body": [
+    60,
+    28,
+    25
+  ],
+  "wall": 0.8,
+  "wheel_diameter": 10,
+  "wheel_width": 2.5,
+  "track_centres": 18,
+  "axle_x": [
+    16,
+    48
+  ],
+  "wheelbase": 32,
+  "target_rear_axle_radius": 55,
+  "ideal_inner_steer_deg": 34.824489156956794,
+  "ideal_outer_steer_deg": 26.565051177077994,
+  "wheel_max_abs_y": 12.881453943224857,
+  "wheel_to_inner_wall_clearance": 0.31854605677514236,
+  "battery_nominal": [
+    37.5,
+    12.2,
+    5.5
+  ],
+  "battery_bay": [
+    39,
+    14.2,
+    7.5
+  ],
+  "battery_mpn": "EFLB1501S25",
+  "battery_continuous_A": 3.75,
+  "estimated_peak_A": 0.56,
+  "physical_test": "not_performed"
+}
