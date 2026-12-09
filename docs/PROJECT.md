@@ -57,6 +57,13 @@ manewrów w czasie. Gabaryt elektroniki, mechanika i dokładność prowadzenia
 muszą zostać sprawdzone na prototypie. Wymiary nie są jeszcze zatwierdzoną
 specyfikacją sprzętu. SVG i PNG są dokumentacją mapy, nie aplikacją.
 
+[Przegląd podzespołów i architektur ruchu](research/2026-12-09-vehicle-feasibility.md)
+nie potwierdził jeszcze kompletnego zestawu w 45 × 22 mm. Rekomendowany kierunek
+asystenta to napęd i aktywny skręt w każdym aucie; mechanika, ogniwo, lokalizacja
+oraz łączność pozostają do doboru. Wspólny napęd łańcuchowy pod makietą nie spełnia
+sam wymagań niezależnego ruchu. Alternatywny obrys 60 × 28 × 25 mm to propozycja
+próby montażowej, nie zatwierdzona zmiana geometrii miasta.
+
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?

@@ -90,3 +90,23 @@
   dla zmierzonych wymiarów, promienia i błędu prowadzenia.
 - Zachować warianty 01–03. Nowy rzut techniczny, obwiednie, parametry i wyniki
   zapisano w `layouts/concepts/v04/`; bez kodu aplikacji i wyboru elektroniki.
+
+## 2026-12-09 — przegląd wykonalności samochodu przed zatwierdzeniem wymiarów
+
+- Użytkownik zlecił sprawdzenie upakowania napędu, skrętu, zasilania i sterowania
+  w 45 × 22 mm oraz porównanie z prowadzeniem pod makietą; nadal bez programowania.
+- Analiza katalogowa nie potwierdza kompletnego zestawu. Mały MCU/radio i mostek H
+  są dostępne, lecz pozostają skręt, przekładnia do osi, wysokość, połączenia i ogniwo.
+  TinyCircuits 70 mAh o limicie 70 mA odpada dla badanego napędu i serwa;
+  wstępny bilans jednoczesnego rozruchu/blokady wynosi około 560 mA.
+- Rekomendacja asystenta, nie decyzja użytkownika: własny napęd i aktywny skręt
+  w autach, centralne planowanie i zewnętrzna lokalizacja. Rozważyć większy obrys
+  60 × 28 × 25 mm do próby montażowej, bez automatycznego zatwierdzania tego wymiaru.
+- Porównano też napęd własny z prowadzeniem drutem, wspólny łańcuch magnetyczny
+  i niezależne wózki/głowice pod płytą. Wspólny łańcuch ogranicza niezależność;
+  niezależne głowice przenoszą złożoność do infrastruktury pod makietą.
+- Wariant 04 pozostaje bez zmian geometrii i bez zatwierdzenia produkcyjnego.
+  Najpierw montaż jednego podwozia, dobór prądowy ogniwa i pomiary; potem ponowna
+  kontrola mapy. Nie zamawiano części, nie projektowano PCB ani firmware.
+- Źródła, ograniczenia i procedurę następnej próby zapisano w
+  `docs/research/2026-12-09-vehicle-feasibility.md` wraz z porównaniem obrysów części.

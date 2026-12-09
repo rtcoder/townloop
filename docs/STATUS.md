@@ -24,7 +24,16 @@ Nie istnieją jeszcze aplikacja sterująca, symulator, firmware, wykonywalna map
 modele do druku ani schematy. Nie wybrano stosu aplikacji i mechaniki pojazdów.
 Strona Pages jest informacją o projekcie, nie symulatorem.
 
-Następny krok: dopracować rozmieszczenie na rzucie na podstawie uwag użytkownika.
+Przegląd sprzętu: [wykonalność samochodu i porównanie napędów](research/2026-12-09-vehicle-feasibility.md).
+Nie zatwierdzać jeszcze 45 × 22 mm: małe części istnieją, ale nie dobrano kompletnej
+mechaniki i ogniwa o odpowiednim prądzie. Sprawdzony LiPo 70 mAh / 70 mA odpada
+przy badanym silniku i serwie (wstępny szczyt około 560 mA). Rekomendacja asystenta:
+własny napęd i aktywny skręt w każdym aucie. Wspólny łańcuch pod makietą nie zapewnia
+niezależnego ruchu; osobne wózki wymagają bardziej złożonej infrastruktury.
+Obrys 60 × 28 × 25 mm jest tylko alternatywą do próby, nie nowym wymiarem mapy.
+
+Następny krok: uzgodnić architekturę ruchu i przygotować montażowy rzut/przekrój
+jednego podwozia z konkretnymi częściami, następnie potwierdzić je próbą fizyczną.
 Program powstanie po ustaleniu mapy. Docelowy układ cyfrowy i fizyczny ma być wspólny.
 
 Utworzono cztery skille projektowe w `.agents/skills/`: symulacja, elektronika,
