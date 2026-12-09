@@ -1,0 +1,1269 @@
+{
+  "vehicle": {
+    "length": 45,
+    "width": 22,
+    "wheelbase": 27,
+    "rear_overhang": 9,
+    "front_overhang": 9,
+    "margin": 3,
+    "rear_axle_R": 55,
+    "steering_deg": 26.146841235580894,
+    "outer_buffered_R": 79.25906888173743
+  },
+  "static": [
+    {
+      "id": 1,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 2,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 3,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 4,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 5,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 6,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 7,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 8,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 9,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 10,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 11,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 12,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 13,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 19,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 14,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 20,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 15,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 21,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 16,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 22,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 17,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 23,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 18,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 24,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 25,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 30,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 26,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 31,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 27,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 32,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 28,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 33,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 29,
+      "fits": true,
+      "building_overlap": 0.0
+    },
+    {
+      "id": 34,
+      "fits": true,
+      "building_overlap": 0.0
+    }
+  ],
+  "checks": [
+    {
+      "name": "park-01",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "entry-01",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "exit-01",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-02",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "entry-02",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "exit-02",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-03",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 21.142,
+      "pass_check": true
+    },
+    {
+      "name": "entry-03",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-03",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-04",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 21.142,
+      "pass_check": true
+    },
+    {
+      "name": "entry-04",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-04",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-05",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 21.142,
+      "pass_check": true
+    },
+    {
+      "name": "entry-05",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-05",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-06",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 21.142,
+      "pass_check": true
+    },
+    {
+      "name": "entry-06",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-06",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-07",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "entry-07",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "exit-07",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-08",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "entry-08",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "exit-08",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-09",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 21.142,
+      "pass_check": true
+    },
+    {
+      "name": "entry-09",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-09",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-10",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 21.142,
+      "pass_check": true
+    },
+    {
+      "name": "entry-10",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-10",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-11",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 21.142,
+      "pass_check": true
+    },
+    {
+      "name": "entry-11",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-11",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-12",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 21.142,
+      "pass_check": true
+    },
+    {
+      "name": "entry-12",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-12",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-13",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-13",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 22.019,
+      "pass_check": true
+    },
+    {
+      "name": "exit-13",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-19",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-19",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "exit-19",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-14",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-14",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-14",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-20",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-20",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-20",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-15",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-15",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-15",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-21",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-21",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-21",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-16",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-16",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-16",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-22",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-22",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-22",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-17",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-17",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-17",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-23",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-23",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-23",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-18",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 10.943,
+      "pass_check": true
+    },
+    {
+      "name": "entry-18",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-18",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-24",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 10.943,
+      "pass_check": true
+    },
+    {
+      "name": "entry-24",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-24",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-25",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-25",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "exit-25",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-30",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-30",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 22.541,
+      "pass_check": true
+    },
+    {
+      "name": "exit-30",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-26",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-26",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-26",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-31",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-31",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-31",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-27",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-27",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-27",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-32",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-32",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-32",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-28",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-28",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-28",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-33",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 3.432,
+      "pass_check": true
+    },
+    {
+      "name": "entry-33",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-33",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-29",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 10.943,
+      "pass_check": true
+    },
+    {
+      "name": "entry-29",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-29",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.48,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "park-34",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.98,
+      "clearance_after_margin_mm": 10.943,
+      "pass_check": true
+    },
+    {
+      "name": "entry-34",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.4,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "exit-34",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": 21.98,
+      "pass_check": true
+    },
+    {
+      "name": "loop-inner",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "loop-outer",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 3.373,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "central-right",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "central-left",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 4.866,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-left-R100",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 1.993,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-right-R55",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-entry-right-R55",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-entry-left-R100",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 1.994,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "central-right-rot1",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "central-right-rot2",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "central-right-rot3",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "central-left-rot1",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 4.866,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "central-left-rot2",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 4.866,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "central-left-rot3",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 4.866,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-left-R100-rot1",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 1.993,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-left-R100-rot2",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 1.993,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-left-R100-rot3",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 1.993,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-right-R55-rot1",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-right-R55-rot2",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-right-R55-rot3",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-entry-right-R55-rot1",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-entry-right-R55-rot2",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-entry-right-R55-rot3",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 5.293,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-entry-left-R100-rot1",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 1.994,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-entry-left-R100-rot2",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 1.994,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "top-T-entry-left-R100-rot3",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 1.994,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "loop-inner-rot1",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "loop-inner-rot2",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "loop-inner-rot3",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 8.399,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "loop-outer-rot1",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 3.373,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "loop-outer-rot2",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 3.373,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "loop-outer-rot3",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 3.373,
+      "clearance_after_margin_mm": null,
+      "pass_check": true
+    },
+    {
+      "name": "garage-apron",
+      "outside_mm2": 0.0,
+      "collision_mm2": 0.0,
+      "curb_clearance_after_margin_mm": 15.98,
+      "clearance_after_margin_mm": 11.721,
+      "pass_check": true
+    }
+  ],
+  "passing_gap_after_both_margins": 9.643271380581625,
+  "description": "Townloop v04; static geometry check, not an executable simulation map. Millimetres; assumptions and paths described in README.md."
+}

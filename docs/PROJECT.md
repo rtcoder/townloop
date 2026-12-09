@@ -46,6 +46,17 @@ następnie objazdy oraz obsługa kolizji. Przed produkcją makiety potrzebny jes
 fizyczny prototyp jednego samochodu z zakrętem, zatrzymaniem i pomiarem położenia.
 Fizyczne kolizje można odwzorować logiczną blokadą i zatrzymaniem aut.
 
+## Robocze wymiary — propozycja wariantu 04
+
+[Plan wymiarowy i warunki kontroli](../layouts/concepts/v04/README.md): płyta
+1000 × 1000 mm, auto 45 × 22 mm, rozstaw osi 27 mm, minimalny promień toru
+tylnej osi 55 mm. Jezdnie 90 mm, stanowiska 60 × 36 mm, alejki 100 mm.
+Zachowano 34 miejsca (30 ogólnych + 4 służbowe). Kontrola geometryczna jest
+pozytywna dla przyjętych obrysów i torów; wymaga cofania oraz rozdzielania
+manewrów w czasie. Gabaryt elektroniki, mechanika i dokładność prowadzenia
+muszą zostać sprawdzone na prototypie. Wymiary nie są jeszcze zatwierdzoną
+specyfikacją sprzętu. SVG i PNG są dokumentacją mapy, nie aplikacją.
+
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?

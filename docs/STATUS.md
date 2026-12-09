@@ -8,13 +8,17 @@ Testy lokalne obejmują sumy kontrolne, odtwarzalność paczki, pomijanie lokaln
 zmian i kontrolę kompletności. Workflow release wymaga pierwszego rzeczywistego
 tagu do potwierdzenia publikacji na GitHub; nie utworzono testowego wydania.
 
-Aktualny obraz to [wariant 03 — pojemność parkingów](../layouts/concepts/v03/README.md).
-Ma 34 ponumerowane miejsca: 12 przy domach, 12 przy warsztacie/sklepie,
-6 przy szpitalu i 4 przy policji. Łącznie 30 ogólnych i 4 służbowe.
-Duże parkingi mają przelotowe alejki i osobne wjazdy/wyjazdy; przy domach
-wydzielono place manewrowe. Zachowano główną sieć ulic, lokalnie zmniejszono
-budynki i zieleń. Wariant pozostaje do oceny; poprawność fizycznych skrętów
-wymaga wymiarów i możliwości manewrowych przyszłych pojazdów.
+Aktualny plan to [wariant 04 — wymiary i manewry](../layouts/concepts/v04/README.md).
+Rzut techniczny 1000 × 1000 mm ma 34 miejsca: 12 przy domach, 12 przy pracy,
+6 szpitalnych i 4 policyjne; razem 30 ogólnych + 4 służbowe. Propozycja robocza:
+auto 45 × 22 mm, rozstaw osi 27 mm, minimalny promień tylnej osi R55,
+jezdnie 90 mm, stanowiska 60 × 36 mm, alejki 100 mm. Zewnętrzne lewoskręty R100.
+Dwa wspólne parkingi osiedlowe zastąpiły sześć indywidualnych podjazdów;
+wszystkie parkingi mają wjazd północny i wyjazd południowy.
+Sprawdzono 34 stanowiska i 135 przebiegów z obrysem powiększonym o 3 mm;
+wszystkie mieszczą się przy zadanych warunkach. Nie sprawdzono dynamiki ruchu
+ani rzeczywistego sprzętu. Auto musi cofać; w jednej alejce manewruje jedno auto.
+To propozycja do oceny użytkownika, nie zatwierdzona specyfikacja produkcyjna.
 
 Nie istnieją jeszcze aplikacja sterująca, symulator, firmware, wykonywalna mapa,
 modele do druku ani schematy. Nie wybrano stosu aplikacji i mechaniki pojazdów.

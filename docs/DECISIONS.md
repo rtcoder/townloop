@@ -69,3 +69,24 @@
   w szeregu. Zmniejszenie części zieleni i lokalne korekty budynków służą uzyskaniu miejsca.
 - Pojemność całego miasta nie gwarantuje wolnego miejsca pod każdym celem podróży.
   Potwierdzenie fizycznych manewrów wymaga później gabarytów i promienia skrętu aut.
+
+## 2026-12-09 — robocze wymiary i geometria wariantu 04
+
+- Użytkownik zlecił ustalenie roboczych wymiarów samochodzików i sprawdzenie dróg,
+  parkingów oraz zakrętów na makiecie 1 × 1 m. Nadal wyłącznie mapa, bez programu.
+- Propozycja asystenta: auto 45 × 22 mm, rozstaw osi 27 mm, zwisy po 9 mm,
+  minimalny promień toru tylnej osi R55, obrys ruchu z marginesem 3 mm.
+- Jezdnia 90 mm, stanowisko 60 × 36 mm, alejka 100 mm; nadal 34 stanowiska.
+  Dwa parkingi osiedlowe po 6 miejsc zastępują osobne place przy domach.
+  Parking służb otrzymuje wjazd od północy i wyjazd na południe, jak pozostałe.
+- Narożniki obwodowej: promień osi 110 mm, tory pojazdów R87,5 / R132,5.
+  Lewe skręty na zewnętrznych skrzyżowaniach T: R100, ponieważ ciasny R55
+  naruszał przyjęty margines krawędzi. Centralne skręty i prawe włączenia: R55.
+- 34 kontrole postojowe i 135 kontroli torów z powiększonym obrysem dały wynik
+  dodatni. To numeryczna geometria przy zadanych warunkach, nie sprawdzony sprzęt
+  ani dowód bezkolizyjności dowolnego jednoczesnego ruchu.
+- Układ wymaga cofania, możliwości ustawienia skrętu podczas zatrzymania
+  i rozdzielenia manewrów w jednej alejce. Po prototypie powtórzyć kontrolę
+  dla zmierzonych wymiarów, promienia i błędu prowadzenia.
+- Zachować warianty 01–03. Nowy rzut techniczny, obwiednie, parametry i wyniki
+  zapisano w `layouts/concepts/v04/`; bez kodu aplikacji i wyboru elektroniki.
