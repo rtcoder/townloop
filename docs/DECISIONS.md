@@ -44,3 +44,14 @@
 - Wariant 01 asystenta: obwodowa pętla z dwoma łącznikami przez środek, sześć domów,
   warsztat, sklep, szpital i policja. Centralne skrzyżowanie z sygnalizacją,
   pozostałe włączenia z oznaczonym pierwszeństwem. To propozycja, nie zatwierdzony plan.
+
+## 2026-12-09 — dojazdy w wariancie 02
+
+- Użytkownik ocenił ogólny układ wariantu 01 jako sensowny i zlecił dopracowanie
+  dojazdów do wszystkich domów i parkingów, aby samochody mogły wyjeżdżać na ulice.
+- Nadal wyłącznie mapa, bez programowania. Zachować poprzednią wersję obrazu.
+- Proponowany podział: cztery górne domy z podjazdami do północnej obwodowej,
+  dwa dolne domy do poziomego łącznika; wspólny plac warsztatu i sklepu z wyjazdem
+  na południe oraz połączone parkingi szpitala i policji z wyjazdem na wschód.
+- Czytelne połączenie na rzucie nie jest jeszcze potwierdzeniem promieni skrętu
+  i szerokości dla docelowych samochodzików.

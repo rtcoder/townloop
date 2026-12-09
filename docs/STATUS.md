@@ -8,9 +8,11 @@ Testy lokalne obejmują sumy kontrolne, odtwarzalność paczki, pomijanie lokaln
 zmian i kontrolę kompletności. Workflow release wymaga pierwszego rzeczywistego
 tagu do potwierdzenia publikacji na GitHub; nie utworzono testowego wydania.
 
-Powstał [pierwszy rzut koncepcyjny PNG](../layouts/concepts/v01/README.md)
-z sześcioma domami, warsztatem, sklepem, szpitalem, policją i siecią ulic.
-To wariant do poprawiania przez użytkownika, nie zatwierdzona geometria.
+Aktualny obraz to [wariant 02 — dojazdy](../layouts/concepts/v02/README.md).
+Sześć domów D1–D6 ma widoczne podjazdy; warsztat i sklep wspólny plac z wyjazdem
+na południe, szpital i policja połączone parkingi z wyjazdem na wschód.
+Użytkownik pozytywnie ocenił ogólny układ wariantu 01. Wariant 02 pozostaje do oceny;
+widoczne połączenia nie są jeszcze zweryfikowaną geometrią manewrów.
 
 Nie istnieją jeszcze aplikacja sterująca, symulator, firmware, wykonywalna mapa,
 modele do druku ani schematy. Nie wybrano stosu aplikacji i mechaniki pojazdów.
