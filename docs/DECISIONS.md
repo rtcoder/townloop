@@ -32,3 +32,15 @@
 - Wybór organizacyjny asystenta: krótkie, samodzielne instrukcje z odnośnikami
   do istniejącej dokumentacji, bez dodatkowych pluginów, pustych szablonów
   i powielania narzędzi pakowania. Utrzymać katalog skilli w `docs/SKILLS.md`.
+
+## 2026-12-09 — mapa przed programem
+
+- Użytkownik zlecił pierwszy prosty rzut miasta w PNG/JPG do wspólnego poprawiania.
+- Rozmieszczenie elementów w późniejszej aplikacji i fizycznej makiecie ma być takie
+  samo. Po uzgodnieniu mapy potrzebne będzie jedno źródło geometrii i identyfikatorów
+  elementów dla obu wersji; sam obraz koncepcyjny jeszcze nim nie jest.
+- Dopiero po dopracowaniu mapy tworzymy program; platforma web/desktop pozostaje
+  otwarta, aplikacja mobilna jest celem późniejszym.
+- Wariant 01 asystenta: obwodowa pętla z dwoma łącznikami przez środek, sześć domów,
+  warsztat, sklep, szpital i policja. Centralne skrzyżowanie z sygnalizacją,
+  pozostałe włączenia z oznaczonym pierwszeństwem. To propozycja, nie zatwierdzony plan.

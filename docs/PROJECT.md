@@ -5,6 +5,12 @@ około 1 × 1 m wykorzystująca wspólny rdzeń zachowań i sterowania.
 
 ## Wymagania użytkownika
 
+- Najpierw wspólnie dopracowujemy mapę jako prosty PNG/JPG, potem tworzymy program.
+- Układ cyfrowy i fizyczny ma odpowiadać sobie 1:1: te same pozycje i orientacje
+  budynków, dróg, skrzyżowań i wyposażenia. Nie chodzi o skalę 1:1 względem realnego miasta.
+- Pierwszy rzut ma pokazywać budynki, drogi, światła, przejścia i znaki, w tym
+  pierwszeństwo i STOP. Układ jest propozycją do kolejnych poprawek użytkownika.
+- Web lub desktop pozostają otwarte. Docelowo także aplikacja mobilna, poza obecnym zakresem.
 - Niska zabudowa, osiedle, miejsce pracy, komisariat i szpital; kilka ulic,
   sygnalizacja i przejście dla pieszych.
 - Cała flota liczy około 20–30 samochodów. Tylko część jest jednocześnie w ruchu;
