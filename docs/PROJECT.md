@@ -60,7 +60,7 @@ Fizyczne kolizje można odwzorować logiczną blokadą i zatrzymaniem aut.
 | Mapy i kalibracja makiet | `layouts/` | Przy pierwszym formacie mapy |
 | Schematy, BOM i montaż | `hardware/` | Przy prototypie fizycznym |
 | Modele źródłowe i eksporty do druku | `fabrication/` | Przy pierwszych modelach |
-| Skille projektowe | `.agents/skills/` | Po zleceniu stworzenia |
+| Skille projektowe | `.agents/skills/` | Utworzone: symulacja, elektronika, druk i wydania |
 
 Szczegóły wcześniejszego brainstormingu zachowano w
 [notatkach wejściowych](planning/2026-12-08-brainstorming.txt). Aktualny stan

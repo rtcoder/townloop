@@ -50,4 +50,21 @@ Odpowiadaj po polsku, konkretnie i technicznie. Oddzielaj ustalenia użytkownika
 - Kontrola whitespace: `git diff --check`.
 - Budowa paczki z ostatniego commita: `python3 scripts/package_release.py --version local-check`.
 - Po wyborze stosu aplikacji dodaj tutaj rzeczywiste komendy jej budowy i testów.
-- Skille projektowe, jeśli użytkownik zleci ich stworzenie: `.agents/skills/<nazwa>/SKILL.md`.
+
+## Skille projektowe
+
+Dobierz skill do zadania i przeczytaj jego `SKILL.md` przed pracą. Nie ładuj
+wszystkich czterech do każdej zmiany. Gdy katalog skilli sesji ich nie pokazuje,
+można odczytać je bezpośrednio przez poniższe ścieżki.
+
+- [townloop-simulation](.agents/skills/townloop-simulation/SKILL.md) — ruch, trasy,
+  harmonogramy, zdarzenia i testy symulacji.
+- [townloop-hardware](.agents/skills/townloop-hardware/SKILL.md) — elektronika,
+  firmware, zasilanie, komunikacja i kalibracja.
+- [townloop-fabrication](.agents/skills/townloop-fabrication/SKILL.md) — modele,
+  wymiary, tolerancje, eksport i weryfikacja druku.
+- [townloop-release](.agents/skills/townloop-release/SKILL.md) — paczki, kompletność,
+  tagi i publikacja wydań; nie zwykły commit/push ani sama strona Pages.
+
+Skille są instrukcjami pracy, nie dowodem, że opisane komponenty już istnieją.
+Aktualny zakres i rozstrzygnięte technologie sprawdzaj w dokumentacji projektu.

@@ -1,6 +1,6 @@
 # Stan projektu
 
-Aktualizacja: 2026-12-08.
+Aktualizacja: 2026-12-09.
 
 Projekt jest na etapie projektowania. Przygotowano infrastrukturę repozytorium:
 instrukcje agentów, trwałą dokumentację, workflow Pages, CI i pakowanie wydań.
@@ -15,4 +15,6 @@ Strona Pages jest informacją o projekcie, nie symulatorem.
 Następny krok: wrócić do projektowania miasta — ustalić zakres ingerencji
 użytkownika, sposób wizualizacji i pierwszy pionowy wycinek symulacji.
 
-Propozycje skilli projektowych są w [SKILLS.md](SKILLS.md).
+Utworzono cztery skille projektowe w `.agents/skills/`: symulacja, elektronika,
+modele do druku i wydania. Zakres i odnośniki są w [SKILLS.md](SKILLS.md)
+oraz `AGENTS.md`. Ich istnienie nie zmienia etapu implementacji produktu.

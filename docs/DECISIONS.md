@@ -22,3 +22,13 @@
 - Wczesne tagi tworzą prerelease z jawną listą braków. Dopiero kompletna,
   sprawdzona dystrybucja może być wydaniem stabilnym.
 - Prerelease nie zastępuje wymogu kompletności docelowego produktu.
+
+## 2026-12-09 — skille projektowe na zlecenie użytkownika
+
+- Utworzyć `townloop-simulation`, `townloop-hardware`, `townloop-fabrication`
+  i `townloop-release` w `.agents/skills/`, zapisać commit i push.
+- Po przygotowaniu skilli wracamy do planowania miasta; to zlecenie nie obejmuje
+  rozpoczęcia implementacji symulatora ani wyboru technologii.
+- Wybór organizacyjny asystenta: krótkie, samodzielne instrukcje z odnośnikami
+  do istniejącej dokumentacji, bez dodatkowych pluginów, pustych szablonów
+  i powielania narzędzi pakowania. Utrzymać katalog skilli w `docs/SKILLS.md`.

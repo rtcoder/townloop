@@ -1,21 +1,31 @@
 # Skille dla Townloop
 
-Poniższe skille projektowe są propozycjami; nie zostały jeszcze stworzone.
-Docelowe miejsce: `.agents/skills/<nazwa>/SKILL.md`.
+Utworzone 2026-12-09 na zlecenie użytkownika. Każdy skill jest osobnym,
+samodzielnym `SKILL.md` w `.agents/skills/`; nie wymaga prywatnych ścieżek autora
+ani zainstalowanych pluginów z jego sesji.
 
-| Proponowany skill | Zakres | Kiedy warto go stworzyć |
-| --- | --- | --- |
-| `townloop-release` | Budowa kompletu, zgodność wersji, kontrola manifestu, instrukcje od zera, publikacja | Po ustaleniu pierwszych artefaktów aplikacji |
-| `townloop-simulation` | Reguły ruchu, powtarzalne scenariusze, harmonogramy, diagnostyka zakleszczeń | Po zatwierdzeniu modelu symulacji |
-| `townloop-hardware` | Kontrakty sterowania, piny, zasilanie, BOM, kalibracja i utrata łączności | Po wyborze mechaniki i płytek |
-| `townloop-fabrication` | Skala, tolerancje, źródła CAD, eksport STL/3MF i zgodność z mapą | Przy pierwszych modelach do druku |
+| Skill | Kiedy używać |
+| --- | --- |
+| [townloop-simulation](../.agents/skills/townloop-simulation/SKILL.md) | Ruch, trasy, harmonogramy, zdarzenia i powtarzalne scenariusze |
+| [townloop-hardware](../.agents/skills/townloop-hardware/SKILL.md) | Elektronika, firmware, zasilanie, protokoły i kalibracja |
+| [townloop-fabrication](../.agents/skills/townloop-fabrication/SKILL.md) | Modele do produkcji, jednostki, tolerancje i sprawdzenie eksportów |
+| [townloop-release](../.agents/skills/townloop-release/SKILL.md) | Kompletowanie, kontrola i publikacja paczki wydania |
 
-Dostępne w obecnej sesji ogólne skille obejmują brainstorming, planowanie,
-debugowanie, testowanie, weryfikację, tworzenie skilli oraz produkcję i przygotowanie
-assetów 3D. Specjalistyczne skille Three.js/Phaser można rozważyć po wyborze stosu.
-Nie ma obecnie dostępnego dedykowanego skilla Townloop ani kompletnego workflow
-projektowania elektroniki i walidacji wydruków mechanicznych. Narzędzie Blender
-jest dostępne, ale samo nie zastępuje kontroli tolerancji, druku i montażu.
+Dobieraj je do zadania zamiast uruchamiać wszystkie naraz. Instrukcje są
+podlinkowane z `AGENTS.md`, więc można odczytać je bezpośrednio nawet wtedy,
+gdy interfejs bieżącej sesji jeszcze nie pokazuje nowych skilli.
 
-Nie kopiować wszystkich ogólnych skilli do repo. Projektowe powinny opisywać
-konkretne kontrakty, komendy i kryteria Townloop, gdy zostaną już ustalone.
+Przykłady zadań:
+
+- „Użyj townloop-simulation do zaprojektowania testu objazdu zablokowanej ulicy”.
+- „Użyj townloop-hardware do przygotowania kontraktu sterowania pierwszym autem”.
+- „Użyj townloop-fabrication do sprawdzenia modelu koła przed eksportem”.
+- „Użyj townloop-release do lokalnego sprawdzenia paczki, bez publikacji”.
+
+Skille nie wybierają za użytkownika stosu aplikacji, płytek, skali ani mechaniki.
+Zawierają kryteria pracy i odbioru; aktualne decyzje nadal mieszkają w `docs/`.
+Sprawdzenie plików nie zastępuje testu na fizycznym sprzęcie ani próbnego wydruku.
+Zgoda na commit/push nie uruchamia automatycznie tagowania i tworzenia release.
+
+Ogólne skille środowiska można stosować dodatkowo, gdy są dostępne i pasują do
+zadania, ale te cztery nie wymagają ich jako zależności.
