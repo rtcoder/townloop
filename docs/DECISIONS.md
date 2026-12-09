@@ -55,3 +55,17 @@
   na południe oraz połączone parkingi szpitala i policji z wyjazdem na wschód.
 - Czytelne połączenie na rzucie nie jest jeszcze potwierdzeniem promieni skrętu
   i szerokości dla docelowych samochodzików.
+
+## 2026-12-09 — pojemność i manewry w wariancie 03
+
+- Użytkownik zlecił sprawdzenie miejsc dla całej floty 20–30 aut i dopracowanie
+  przestrzeni manewrowej. Nadal wyłącznie mapa, bez programowania.
+- Propozycja asystenta: 34 ponumerowane miejsca — po 2 przy każdym domu (12),
+  12 przy warsztacie/sklepie, 6 przy szpitalu, 4 przy policji.
+- W tej sumie są 4 miejsca służbowe (29, 30, 33, 34); pozostałe 30 jest ogólnych.
+  Nie ustalono liczby pojazdów służbowych ani nie zwiększono floty.
+- Duże parkingi mają otrzymać osobne wjazdy i wyjazdy oraz wolne alejki między
+  rzędami; przy domach dwa niezależne stanowiska i plac manewrowy zamiast parkowania
+  w szeregu. Zmniejszenie części zieleni i lokalne korekty budynków służą uzyskaniu miejsca.
+- Pojemność całego miasta nie gwarantuje wolnego miejsca pod każdym celem podróży.
+  Potwierdzenie fizycznych manewrów wymaga później gabarytów i promienia skrętu aut.

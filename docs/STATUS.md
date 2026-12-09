@@ -8,11 +8,13 @@ Testy lokalne obejmują sumy kontrolne, odtwarzalność paczki, pomijanie lokaln
 zmian i kontrolę kompletności. Workflow release wymaga pierwszego rzeczywistego
 tagu do potwierdzenia publikacji na GitHub; nie utworzono testowego wydania.
 
-Aktualny obraz to [wariant 02 — dojazdy](../layouts/concepts/v02/README.md).
-Sześć domów D1–D6 ma widoczne podjazdy; warsztat i sklep wspólny plac z wyjazdem
-na południe, szpital i policja połączone parkingi z wyjazdem na wschód.
-Użytkownik pozytywnie ocenił ogólny układ wariantu 01. Wariant 02 pozostaje do oceny;
-widoczne połączenia nie są jeszcze zweryfikowaną geometrią manewrów.
+Aktualny obraz to [wariant 03 — pojemność parkingów](../layouts/concepts/v03/README.md).
+Ma 34 ponumerowane miejsca: 12 przy domach, 12 przy warsztacie/sklepie,
+6 przy szpitalu i 4 przy policji. Łącznie 30 ogólnych i 4 służbowe.
+Duże parkingi mają przelotowe alejki i osobne wjazdy/wyjazdy; przy domach
+wydzielono place manewrowe. Zachowano główną sieć ulic, lokalnie zmniejszono
+budynki i zieleń. Wariant pozostaje do oceny; poprawność fizycznych skrętów
+wymaga wymiarów i możliwości manewrowych przyszłych pojazdów.
 
 Nie istnieją jeszcze aplikacja sterująca, symulator, firmware, wykonywalna mapa,
 modele do druku ani schematy. Nie wybrano stosu aplikacji i mechaniki pojazdów.

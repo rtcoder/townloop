@@ -15,6 +15,8 @@ około 1 × 1 m wykorzystująca wspólny rdzeń zachowań i sterowania.
   sygnalizacja i przejście dla pieszych.
 - Cała flota liczy około 20–30 samochodów. Tylko część jest jednocześnie w ruchu;
   pozostałe mogą parkować. Mieszkańcy mają rytm dnia i dojeżdżają do pracy.
+- Mapa ma zapewniać postój całej floty, także 30 aut, oraz osobną przestrzeń
+  do manewrowania i wyjazdu bez stałego zastawiania się samochodów.
 - Wybór najkrótszej lub najszybszej drogi zależnie od ruchu i świateł.
 - Kolizje uruchamiają reakcję policji i obsługę zdarzenia, w tym mandat.
 - Wersja fizyczna obejmuje ruch samochodów, światła uliczne i oświetlenie domów.
