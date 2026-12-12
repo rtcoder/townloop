@@ -2,6 +2,18 @@
 
 Aktualizacja: 2026-12-12.
 
+**Aktualny kierunek pracy: [miasteczko TR-01 — same drogi](../layouts/concepts/town-roads/v01/README.md).**
+Użytkownik zlecił syntezę trzech map: nieregularne ulice, ronda, światła,
+pierwszeństwo i jednokierunkowe łączniki, z rezerwami pod późniejsze elementy.
+Propozycja 2400 × 1800 mm: 3 ronda, 5 sygnalizacji, 3 skrzyżowania
+z pierwszeństwem, 4 wloty STOP, 4 ulice jednokierunkowe i 10 wolnych obszarów.
+Graf 15 węzłów / 24 odcinków jest silnie spójny także po każdym pojedynczym
+zamknięciu odcinka. Brak przypadkowych przecięć osi; rezerwy wnętrza około 1,13 m².
+Powstały PNG/SVG dróg i rezerw oraz JSON koncepcji. Brak budynków, parkingów,
+dojazdów i programu. Nie potwierdzono obwiedni aut, torów skrętów ani faz świateł.
+Następny krok: ocena przebiegu ulic, potem wloty i tory, następnie kolejne warstwy.
+Wcześniejsze koncepcje opisane niżej pozostają dostępne bez zmian.
+
 Projekt jest na etapie projektowania. Przygotowano infrastrukturę repozytorium:
 instrukcje agentów, trwałą dokumentację, workflow Pages, CI i pakowanie wydań.
 Testy lokalne obejmują sumy kontrolne, odtwarzalność paczki, pomijanie lokalnych

@@ -102,6 +102,20 @@ Parkingi, organizacja ruchu i wymiary są dodatkami Townloop, nie inwentaryzacj�
 obecnego miasta. Bez skali geograficznej i bez weryfikacji fizycznych manewrów.
 Pierwsze miasto i Manhattan Grid pozostają bez zmian. Nadal tylko statyczne mapy.
 
+## Aktualna koncepcja miasteczka — najpierw sieć dróg
+
+Użytkownik zlecił nową mapę łączącą doświadczenia trzech wcześniejszych:
+nieregularne ulice i skrzyżowania, ronda, sygnalizację, pierwszeństwo i ruch
+jednokierunkowy. **Na razie tylko drogi**, z miejscem na późniejsze osiedla,
+obiekty publiczne i parkingi; bez ich rozmieszczania i bez implementacji programu.
+
+[TR-01](../layouts/concepts/town-roads/v01/README.md) to propozycja asystenta:
+2400 × 1800 mm, 3 ronda, 5 skrzyżowań ze światłami, 3 z pierwszeństwem,
+4 jednokierunkowe ulice i 10 wolnych obszarów między drogami. Sieć zamknięta
+na płycie ma trzy odrębne korytarze zachód–wschód. Starsze mapy zachowano.
+Wymiar płyty, geometria i organizacja ruchu pozostają do oceny; test grafu
+nie zatwierdza jeszcze fizycznych skrętów ani pojemności parkingowej.
+
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?

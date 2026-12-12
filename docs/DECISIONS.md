@@ -190,3 +190,22 @@
   bieżącej organizacji ruchu w Piotrkowie. Ucięte ulice to zamknięte granice modelu.
 - Materiały w `layouts/concepts/piotrkow/v01/`: PNG/SVG planu i tras, opis,
   dane koncepcyjne. Wydanie nadal nie zawiera gotowej mapy wykonywalnej.
+
+## 2026-12-12 — synteza doświadczeń: miasteczko TR-01, etap dróg
+
+- Użytkownik zlecił mocniejszą mapę miasteczka z nieregularnymi ulicami,
+  skrzyżowaniami, rondami, światłami, pierwszeństwem i drogami jednokierunkowymi.
+  Teraz wyłącznie drogi; zostawić miejsce na osiedla, obiekty publiczne i parkingi.
+- Propozycja asystenta TR-01: 2400 × 1800 mm, 3 ronda, 5 skrzyżowań ze światłami,
+  3 z pierwszeństwem (4 wloty STOP), 4 ulice jednokierunkowe. Jezdnie 110/100/70 mm.
+  To wymiary robocze, nie zatwierdzona specyfikacja makiety ani sprawdzony tor auta.
+- Łagodne krzywe i różne kąty wlotów zastępują regularną siatkę. Sieć zamknięta
+  na płycie, bez terminali; trzy odrębne korytarze R1–R2 dają objazdy.
+- Sprawdzono graf 15 węzłów / 24 odcinków: wszystkie 225 par osiągalne,
+  również po każdym pojedynczym zamknięciu odcinka. Nie ma przypadkowych przecięć
+  osi. Sprawdzono obrys płyty, wolne obszary i próbki krzywizny odcinków.
+- 10 obszarów rezerwy, łącznie około 1,13 m² wnętrza po odjęciu rezerw dróg.
+  Trzy mieszczą prostokąt co najmniej 240 × 254 mm; nie oznacza to gotowych
+  parkingów. Dojazdy, manewry i postój całej floty 20–30 aut do zaprojektowania.
+- Starszych map nie zmieniono. Materiały w `layouts/concepts/town-roads/v01/`.
+  Nadal bez aplikacji, firmware, zabudowy i mapy wykonywalnej w wydaniu.
