@@ -1,6 +1,6 @@
 # Stan projektu
 
-Aktualizacja: 2026-12-09.
+Aktualizacja: 2026-12-12.
 
 Projekt jest na etapie projektowania. Przygotowano infrastrukturę repozytorium:
 instrukcje agentów, trwałą dokumentację, workflow Pages, CI i pakowanie wydań.
@@ -8,7 +8,7 @@ Testy lokalne obejmują sumy kontrolne, odtwarzalność paczki, pomijanie lokaln
 zmian i kontrolę kompletności. Workflow release wymaga pierwszego rzeczywistego
 tagu do potwierdzenia publikacji na GitHub; nie utworzono testowego wydania.
 
-Aktualny plan to [wariant 04 — wymiary i manewry](../layouts/concepts/v04/README.md).
+Aktualny plan pierwszego miasta to [wariant 04 — wymiary i manewry](../layouts/concepts/v04/README.md).
 Rzut techniczny 1000 × 1000 mm ma 34 miejsca: 12 przy domach, 12 przy pracy,
 6 szpitalnych i 4 policyjne; razem 30 ogólnych + 4 służbowe. Propozycja robocza:
 auto 45 × 22 mm, rozstaw osi 27 mm, minimalny promień tylnej osi R55,
@@ -51,10 +51,21 @@ Szacowany szczyt gałęzi zasilania wzrasta do około 0,78 A; G90M wymaga
 oddzielnej szyny silnika (propozycja 3 V), bo karta ogranicza zasilanie do 4 V.
 Sztywna tylna oś wymaga sprawdzenia poślizgu i oporów przy skręcie.
 
-Następny krok: pomiar jednego kompletu G90M/31153/31155 i serwa, zamknięcie
+Następny krok sprzętowy: pomiar jednego kompletu G90M/31153/31155 i serwa, zamknięcie
 wymiarów zaczepu oraz popychacza, makieta montażowa i próba na stole.
 Nie zatwierdzać jeszcze pełnego spasowania ani zakupów całej floty.
 Program powstanie po ustaleniu mapy. Docelowy układ cyfrowy i fizyczny ma być wspólny.
+
+Nowa, niezależna koncepcja: [Manhattan Grid MG-01](../layouts/concepts/manhattan-grid/v01/README.md).
+Propozycja płyty 1,8 × 1,8 m, siatka 5 × 5 węzłów, 21 skrzyżowań,
+8 sygnalizacji, 6 skrzyżowań ze STOP i 7 z pierwszeństwem. Ulice wewnętrzne
+jednokierunkowe, obwodnica dwukierunkowa, 36 miejsc parkingowych.
+Powstały dwa rysunki PNG/SVG (plan i trasy) oraz dane koncepcyjnego grafu.
+Wszystkie 625 par węzłów są osiągalne; najkrótsza trasa 1 km zajmuje 5:28
+w zadanym scenariuszu zatoru, szybszy objazd 1,5 km zajmuje 3:00.
+To statyczne obliczenia, nie działająca symulacja. Brak kontroli obwiedni
+większego auta i manewrów parkingowych na nowej mapie. Pierwszej mapy nie zmieniono.
+Następny krok mapy: ocena układu, następnie tory skrętów, parkingi i fazy świateł.
 
 Utworzono cztery skille projektowe w `.agents/skills/`: symulacja, elektronika,
 modele do druku i wydania. Zakres i odnośniki są w [SKILLS.md](SKILLS.md)

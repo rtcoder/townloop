@@ -2,6 +2,8 @@
 
 Małe żyjące miasteczko: najpierw symulacja webowa, następnie fizyczna makieta
 około 1 × 1 m wykorzystująca wspólny rdzeń zachowań i sterowania.
+Od 2026-12-12 rozwijamy też osobną, większą mapę z siatką ulic i objazdami;
+nie zastępuje ona pierwszego miasteczka.
 
 ## Wymagania użytkownika
 
@@ -73,6 +75,21 @@ i ogniwo v01, podnosi elektronikę/tackę i przesuwa osie. Wybrane luzy kół po
 roboczej rezerwie 0,3 mm wynoszą około 1,2–1,3 mm. Pełne pasowanie, kinematyka
 cięgna i promień pozostają niepotwierdzone. G90M wymaga zasilania do 4,0 V;
 proponowana szyna silnika 3,0 V. Tył sztywny, bez dyferencjału, wymaga próby tarcia.
+
+## Druga mapa — Manhattan Grid
+
+Użytkownik zlecił dodatkowy, niezależny układ inspirowany siatką ulic NYC:
+liczne skrzyżowania, ulice jednokierunkowe, kilka sygnalizacji, pierwszeństwo,
+STOP i wybór między trasą najkrótszą a najszybszą zależnie od korków.
+Rozmiar nowej makiety pozostawił do zaproponowania; pierwsza mapa ma pozostać.
+
+[Koncepcja MG-01](../layouts/concepts/manhattan-grid/v01/README.md): 1800 × 1800 mm,
+25 węzłów (21 skrzyżowań + 4 narożniki), 8 sygnalizacji, 6 skrzyżowań ze STOP
+na wlocie i 7 z pierwszeństwem, dwukierunkowa obwodnica. 36 miejsc parkingowych
+dla niezmienionej floty 20–30 aut. Niska zabudowa, nie kopia rzeczywistego NYC.
+Przykład A–B: umowne 1 km / 5:28 przez zator albo 1,5 km / 3:00 objazdem.
+Odległości i czasy scenariusza są oddzielone od wymiarów i zegara fizycznego.
+Sprawdzono graf kierunków; łuki i parkowanie nie są jeszcze zweryfikowane.
 
 ## Otwarte decyzje
 

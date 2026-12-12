@@ -1,0 +1,1169 @@
+{
+  "layout_id": "manhattan-grid-v01",
+  "date": "2026-12-12",
+  "status": "concept_not_physical_validation",
+  "board_mm": [
+    1800,
+    1800
+  ],
+  "vehicle_envelope_mm": [
+    60,
+    28,
+    25
+  ],
+  "street_axes_mm": [
+    180,
+    540,
+    900,
+    1260,
+    1620
+  ],
+  "one_way_width_mm": 70,
+  "two_way_width_mm": 110,
+  "junction_reserve_mm": [
+    140,
+    140
+  ],
+  "virtual_m_per_block": 250,
+  "virtual_scale_is_not_model_scale": true,
+  "nodes": {
+    "A1": {
+      "x_mm": 180,
+      "y_mm": 180,
+      "grid": [
+        0,
+        0
+      ],
+      "control": "bend"
+    },
+    "A2": {
+      "x_mm": 180,
+      "y_mm": 540,
+      "grid": [
+        0,
+        1
+      ],
+      "control": "priority_perimeter"
+    },
+    "A3": {
+      "x_mm": 180,
+      "y_mm": 900,
+      "grid": [
+        0,
+        2
+      ],
+      "control": "stop_minor"
+    },
+    "A4": {
+      "x_mm": 180,
+      "y_mm": 1260,
+      "grid": [
+        0,
+        3
+      ],
+      "control": "priority_perimeter"
+    },
+    "A5": {
+      "x_mm": 180,
+      "y_mm": 1620,
+      "grid": [
+        0,
+        4
+      ],
+      "control": "bend"
+    },
+    "B1": {
+      "x_mm": 540,
+      "y_mm": 180,
+      "grid": [
+        1,
+        0
+      ],
+      "control": "priority_perimeter"
+    },
+    "B2": {
+      "x_mm": 540,
+      "y_mm": 540,
+      "grid": [
+        1,
+        1
+      ],
+      "control": "signal"
+    },
+    "B3": {
+      "x_mm": 540,
+      "y_mm": 900,
+      "grid": [
+        1,
+        2
+      ],
+      "control": "signal"
+    },
+    "B4": {
+      "x_mm": 540,
+      "y_mm": 1260,
+      "grid": [
+        1,
+        3
+      ],
+      "control": "signal"
+    },
+    "B5": {
+      "x_mm": 540,
+      "y_mm": 1620,
+      "grid": [
+        1,
+        4
+      ],
+      "control": "stop_minor"
+    },
+    "C1": {
+      "x_mm": 900,
+      "y_mm": 180,
+      "grid": [
+        2,
+        0
+      ],
+      "control": "stop_minor"
+    },
+    "C2": {
+      "x_mm": 900,
+      "y_mm": 540,
+      "grid": [
+        2,
+        1
+      ],
+      "control": "signal"
+    },
+    "C3": {
+      "x_mm": 900,
+      "y_mm": 900,
+      "grid": [
+        2,
+        2
+      ],
+      "control": "priority_vertical"
+    },
+    "C4": {
+      "x_mm": 900,
+      "y_mm": 1260,
+      "grid": [
+        2,
+        3
+      ],
+      "control": "signal"
+    },
+    "C5": {
+      "x_mm": 900,
+      "y_mm": 1620,
+      "grid": [
+        2,
+        4
+      ],
+      "control": "priority_perimeter"
+    },
+    "D1": {
+      "x_mm": 1260,
+      "y_mm": 180,
+      "grid": [
+        3,
+        0
+      ],
+      "control": "priority_perimeter"
+    },
+    "D2": {
+      "x_mm": 1260,
+      "y_mm": 540,
+      "grid": [
+        3,
+        1
+      ],
+      "control": "signal"
+    },
+    "D3": {
+      "x_mm": 1260,
+      "y_mm": 900,
+      "grid": [
+        3,
+        2
+      ],
+      "control": "signal"
+    },
+    "D4": {
+      "x_mm": 1260,
+      "y_mm": 1260,
+      "grid": [
+        3,
+        3
+      ],
+      "control": "signal"
+    },
+    "D5": {
+      "x_mm": 1260,
+      "y_mm": 1620,
+      "grid": [
+        3,
+        4
+      ],
+      "control": "stop_minor"
+    },
+    "E1": {
+      "x_mm": 1620,
+      "y_mm": 180,
+      "grid": [
+        4,
+        0
+      ],
+      "control": "bend"
+    },
+    "E2": {
+      "x_mm": 1620,
+      "y_mm": 540,
+      "grid": [
+        4,
+        1
+      ],
+      "control": "stop_minor"
+    },
+    "E3": {
+      "x_mm": 1620,
+      "y_mm": 900,
+      "grid": [
+        4,
+        2
+      ],
+      "control": "priority_perimeter"
+    },
+    "E4": {
+      "x_mm": 1620,
+      "y_mm": 1260,
+      "grid": [
+        4,
+        3
+      ],
+      "control": "stop_minor"
+    },
+    "E5": {
+      "x_mm": 1620,
+      "y_mm": 1620,
+      "grid": [
+        4,
+        4
+      ],
+      "control": "bend"
+    }
+  },
+  "edges": [
+    {
+      "from": "A1",
+      "to": "B1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "B1",
+      "to": "A1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "B1",
+      "to": "C1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "C1",
+      "to": "B1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "C1",
+      "to": "D1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "D1",
+      "to": "C1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "D1",
+      "to": "E1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E1",
+      "to": "D1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A2",
+      "to": "B2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "B2",
+      "to": "C2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "C2",
+      "to": "D2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 180
+    },
+    {
+      "from": "D2",
+      "to": "E2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 4,
+      "congestion_s": 0
+    },
+    {
+      "from": "B3",
+      "to": "A3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 4,
+      "congestion_s": 0
+    },
+    {
+      "from": "C3",
+      "to": "B3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "D3",
+      "to": "C3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 3,
+      "congestion_s": 0
+    },
+    {
+      "from": "E3",
+      "to": "D3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "A4",
+      "to": "B4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "B4",
+      "to": "C4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "C4",
+      "to": "D4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "D4",
+      "to": "E4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 4,
+      "congestion_s": 0
+    },
+    {
+      "from": "A5",
+      "to": "B5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "B5",
+      "to": "A5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "B5",
+      "to": "C5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "C5",
+      "to": "B5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "C5",
+      "to": "D5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "D5",
+      "to": "C5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "D5",
+      "to": "E5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E5",
+      "to": "D5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A1",
+      "to": "A2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A2",
+      "to": "A1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A2",
+      "to": "A3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A3",
+      "to": "A2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A3",
+      "to": "A4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A4",
+      "to": "A3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A4",
+      "to": "A5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "A5",
+      "to": "A4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "B1",
+      "to": "B2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "B2",
+      "to": "B3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "B3",
+      "to": "B4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "B4",
+      "to": "B5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 4,
+      "congestion_s": 0
+    },
+    {
+      "from": "C2",
+      "to": "C1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 4,
+      "congestion_s": 0
+    },
+    {
+      "from": "C3",
+      "to": "C2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "C4",
+      "to": "C3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "C5",
+      "to": "C4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "D1",
+      "to": "D2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "D2",
+      "to": "D3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "D3",
+      "to": "D4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 8,
+      "congestion_s": 0
+    },
+    {
+      "from": "D4",
+      "to": "D5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 4,
+      "congestion_s": 0
+    },
+    {
+      "from": "E1",
+      "to": "E2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E2",
+      "to": "E1",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E2",
+      "to": "E3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E3",
+      "to": "E2",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E3",
+      "to": "E4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E4",
+      "to": "E3",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E4",
+      "to": "E5",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    },
+    {
+      "from": "E5",
+      "to": "E4",
+      "physical_length_mm": 360,
+      "virtual_length_m": 250,
+      "free_drive_s": 30,
+      "assumed_control_wait_s": 0,
+      "congestion_s": 0
+    }
+  ],
+  "parking": [
+    {
+      "id": "P1",
+      "label": "P1 / OSIEDLE",
+      "spaces": [
+        {
+          "x_mm": 240,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 280,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 320,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 360,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 400,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 440,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        }
+      ],
+      "aisle_mm": 110,
+      "flow": "west_entry_east_exit",
+      "entry_mm": [
+        180,
+        402
+      ],
+      "exit_mm": [
+        540,
+        402
+      ],
+      "connection_width_mm": 70
+    },
+    {
+      "id": "P2",
+      "label": "P2 / OSIEDLE",
+      "spaces": [
+        {
+          "x_mm": 240,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 280,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 320,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 360,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 400,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 440,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        }
+      ],
+      "aisle_mm": 110,
+      "flow": "west_entry_east_exit",
+      "entry_mm": [
+        180,
+        1122
+      ],
+      "exit_mm": [
+        540,
+        1122
+      ],
+      "connection_width_mm": 70
+    },
+    {
+      "id": "P3",
+      "label": "P3 / PRACA",
+      "spaces": [
+        {
+          "x_mm": 600,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 640,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 680,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 720,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 760,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 800,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        }
+      ],
+      "aisle_mm": 110,
+      "flow": "west_entry_east_exit",
+      "entry_mm": [
+        540,
+        1482
+      ],
+      "exit_mm": [
+        900,
+        1482
+      ],
+      "connection_width_mm": 70
+    },
+    {
+      "id": "P4",
+      "label": "P4 / SKLEPY",
+      "spaces": [
+        {
+          "x_mm": 960,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1000,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1040,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1080,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1120,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1160,
+          "y_mm": 275,
+          "width_mm": 40,
+          "length_mm": 72
+        }
+      ],
+      "aisle_mm": 110,
+      "flow": "west_entry_east_exit",
+      "entry_mm": [
+        900,
+        402
+      ],
+      "exit_mm": [
+        1260,
+        402
+      ],
+      "connection_width_mm": 70
+    },
+    {
+      "id": "P5",
+      "label": "P5 / SZPITAL",
+      "spaces": [
+        {
+          "x_mm": 1320,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1360,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1400,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1440,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1480,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1520,
+          "y_mm": 995,
+          "width_mm": 40,
+          "length_mm": 72
+        }
+      ],
+      "aisle_mm": 110,
+      "flow": "west_entry_east_exit",
+      "entry_mm": [
+        1260,
+        1122
+      ],
+      "exit_mm": [
+        1620,
+        1122
+      ],
+      "connection_width_mm": 70
+    },
+    {
+      "id": "P6",
+      "label": "P6 / POLICJA",
+      "spaces": [
+        {
+          "x_mm": 1320,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1360,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1400,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1440,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1480,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        },
+        {
+          "x_mm": 1520,
+          "y_mm": 1355,
+          "width_mm": 40,
+          "length_mm": 72
+        }
+      ],
+      "aisle_mm": 110,
+      "flow": "west_entry_east_exit",
+      "entry_mm": [
+        1260,
+        1482
+      ],
+      "exit_mm": [
+        1620,
+        1482
+      ],
+      "connection_width_mm": 70
+    }
+  ],
+  "routes": {
+    "shortest": {
+      "nodes": [
+        "A2",
+        "B2",
+        "C2",
+        "D2",
+        "E2"
+      ],
+      "virtual_m": 1000,
+      "physical_mm_on_graph": 1440,
+      "free_time_s": 148,
+      "congested_time_s": 328
+    },
+    "fastest_with_jam": {
+      "nodes": [
+        "A2",
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "E2"
+      ],
+      "virtual_m": 1500,
+      "physical_mm_on_graph": 2160,
+      "free_time_s": 180,
+      "congested_time_s": 180
+    },
+    "fastest_without_jam": {
+      "nodes": [
+        "A2",
+        "B2",
+        "C2",
+        "D2",
+        "E2"
+      ],
+      "virtual_m": 1000,
+      "physical_mm_on_graph": 1440,
+      "free_time_s": 148,
+      "congested_time_s": 328
+    },
+    "after_closure": {
+      "nodes": [
+        "A2",
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "E2"
+      ],
+      "virtual_m": 1500,
+      "physical_mm_on_graph": 2160,
+      "free_time_s": 180,
+      "congested_time_s": 180
+    },
+    "northern_alternative": {
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "E3",
+        "E2"
+      ],
+      "virtual_m": 2000,
+      "physical_mm_on_graph": 2880,
+      "free_time_s": 268,
+      "congested_time_s": 268
+    }
+  },
+  "checks": {
+    "all_625_ordered_pairs_reachable": true,
+    "directed_edges": 56,
+    "signal_junctions": 8,
+    "stop_minor_junctions": 6,
+    "priority_junctions": 7,
+    "corner_bends": 4,
+    "parking_spaces": 36,
+    "physical_turns_checked": false,
+    "parking_maneuvers_checked": false,
+    "traffic_simulation_run": false
+  }
+}

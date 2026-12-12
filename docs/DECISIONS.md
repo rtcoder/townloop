@@ -152,3 +152,24 @@
   pomiaru uszy/orczyk serwa, drążek, zaczepy i tolerancje zmontowanego napędu.
   Brak testu fizycznego, CAD, PCB i plików produkcyjnych; komponenty wydania
   nadal `planned`. Zachowano v01 i mapę v04.
+
+## 2026-12-12 — druga, niezależna makieta z siatką ulic
+
+- Użytkownik zlecił dodatkową mapę inspirowaną skrzyżowaniami NYC. Ma istnieć
+  obok pierwszej, nie zamiast niej. Rozmiar może być większy, dobór pozostawił
+  asystentowi. Cel: wiele tras A–B, ruch jednokierunkowy, światła w kilku
+  miejscach, pierwszeństwo, STOP i wloty do ulic; objazd może być dłuższy i szybszy.
+- Propozycja asystenta MG-01: 1800 × 1800 mm, 16 kwartałów i 25 węzłów
+  (21 skrzyżowań, 4 narożniki). 8 sygnalizacji, 6 skrzyżowań ze STOP na kończącym
+  się wlocie, 7 z pierwszeństwem; dwukierunkowa obwodnica, środek jednokierunkowy.
+- Zachować niską zabudowę i flotę 20–30 aut; sześć parkingów po sześć miejsc.
+  Wymiary robocze: jezdnie 70/110 mm, stanowiska 72 × 40, alejki 110 mm,
+  odstępy osi ulic 360 mm, rezerwy węzłów 140 × 140. Nie zatwierdzać jeszcze
+  fizycznych łuków ani manewrów auta 60 × 28 mm.
+- Umowny odcinek 250 m nie ustala skali modelarskiej. Przykład A2–E2:
+  najkrótsza 1 km / 2:28 bez korka i 5:28 z dodatkowym zatorem 180 s;
+  objazd południowy 1,5 km / 3:00, alternatywa północna 2 km / 4:28.
+- Sprawdzono skierowany graf 25 węzłów i 56 krawędzi oraz trasy przy zamknięciu
+  odcinka. Brak działającego symulatora, faz świateł, torów i testów fizycznych.
+- Osobny katalog `layouts/concepts/manhattan-grid/v01/`; stare warianty bez zmian.
+  Wydanie nadal nie ma gotowego komponentu mapy wykonywalnej (`planned`).
