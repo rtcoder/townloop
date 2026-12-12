@@ -180,6 +180,60 @@ Odstęp zatrzymania musi też uwzględniać timeout, opóźnienie i rzeczywiste 
 przepuszczającej IR albo wybrać badanie aktywnego znacznika magnetycznego.
 Żaden z tych wariantów nie jest jeszcze potwierdzonym rozwiązaniem dla TR-02.
 
+## Dodatkowy wariant użytkownika: osiem punktów pomiaru odległości
+
+Użytkownik zaproponował punkty w czterech narożnikach i środkach czterech boków
+planszy. To propozycja do porównania, nie decyzja o zakupie ani zmianie mapy.
+Pomiar odległości to trilateracja, przy nadmiarowych punktach multilateracja;
+triangulacja opiera się na kątach. Dla znanej wysokości znacznika rozwiązujemy
+pozycję 2D z odległości przestrzennych do znanych współrzędnych kotwic.
+
+Trzy poprawne odległości od niekoliniowych punktów wystarczają w idealnym 2D;
+osiem zapewnia nadmiarowość, lepszą geometrię i możliwość odrzucania pomiarów
+odstających. Pomiary rzeczywiste nie przecinają się dokładnie: potrzebne jest
+ważone dopasowanie i ocena niepewności, z uwzględnieniem czasu pobrania próbki.
+Więcej czujników nie usuwa automatycznie błędów anten, odbić, przesłonięć ani
+błędnych współrzędnych kotwic. Czujniki na obwodzie mogą być zasłaniane przez
+zabudowę lub inne auta, zależnie od wybranej technologii.
+
+Przykład analityczny, nie test Townloop: osiem kierunków o idealnej geometrii
+izotropowej, niezależnych i nieobciążonych pomiarach o odchyleniu standardowym
+sigma daje w liniowym przybliżeniu sigma/2 na każdą współrzędną. Dla sigma
+odległości 10 mm otrzymujemy około 5 mm na współrzędną i 7,1 mm RMS pozycji 2D,
+nie 10/8 = 1,25 mm. Nie jest to gwarantowany błąd maksymalny. Rzeczywista
+prostokątna plansza, zwłaszcza przy krawędziach, ma inną geometrię błędu.
+
+Najbliższy gotowy wariant radiowy to UWB z adresowanym znacznikiem w każdym
+aucie. Kotwice muszą odczytywać sygnał konkretnego ID, a nie odległość do
+najbliższej przeszkody. Qorvo DWM3001C obsługuje TWR i TDoA; producent podaje
+lokalizację <15 cm w 2D i <30 cm w 3D [7]. To nie potwierdza 3 mm na naszej
+planszy, ale też nie stanowi dowodu, że każdy specjalizowany układ UWB ma taki
+sam nieprzekraczalny limit. Bluetooth Channel Sounding również nie daje tu
+obietnicy milimetrów: Bluetooth SIG opisuje pierwsze implementacje około ±20 cm [8].
+
+W TWR mierzy się czas wymiany wiadomości między znacznikiem a kotwicą. TDoA
+wykorzystuje różnice czasów odbioru, wymaga odpowiedniej synchronizacji kotwic
+oraz może lepiej skalować liczbę znaczników [9]. Żaden z wariantów nie wymaga nawigacji
+w aucie: wyniki i decyzje mogą trafiać do centrali. Przykładowe pełne TWR dla
+30 aut × 8 kotwic × 20 aktualizacji/s to 4800 pomiarów odległości/s, z wieloma
+ramkami na pomiar; to obciążenie do weryfikacji, nie zadeklarowana wydajność.
+Nie wszystkie auta muszą być mierzone z taką samą częstotliwością.
+
+Jeden znacznik pozycji nie określa orientacji samochodu stojącego w miejscu.
+Potrzebny jest dodatkowy pomiar orientacji lub dwa rozdzielone punkty na aucie.
+Krótka baza na samochodzie 60 mm zwiększa wpływ błędów obu pozycji na kąt.
+Wektor ruchu nie zastępuje kierunku ustawienia auta, szczególnie przy cofaniu.
+DWM3001C ma 27 × 19,13 × 3,2 mm [7]: nie traktować go jako gotowego zamiennika
+ANNA-B112 w dotychczasowym budżecie PCB z całym osprzętem. Potrzebny byłby nowy
+bilans miejsca, anteny i zasilania; nie wybrano modułu do samochodu.
+
+Wniosek: układ ośmiu kotwic jest sensowną architekturą pomiarową. Nie ma jeszcze
+podstaw, by zatwierdzić ją jako jedyne źródło prowadzenia i parkowania w TR-02.
+Następny możliwy krok to próba jednego znacznika w znanych punktach, na postoju
+oraz w ruchu, z przesłonięciami; pomiar błędu, skoków i wieku danych. Dopiero
+wynik uzasadnia rozwijanie floty lub dołożenie pomiaru dokładnego. Żadna z metod
+IR/magnetycznej/UWB nie została przez tę analizę zatwierdzona wykonawczo.
+
 ## Źródła producentów, sprawdzone 2026-12-12
 
 1. [TI, Linear Hall-Effect Sensor Array Design, Rev. B](https://www.ti.com/lit/an/slya051b/slya051b.pdf).
@@ -188,6 +242,9 @@ przepuszczającej IR albo wybrać badanie aktywnego znacznika magnetycznego.
 4. [u-blox, ANNA-B112 Product Summary, UBX-18006008 R16](https://content.u-blox.com/sites/default/files/ANNA-B112_ProductSummary_UBX-18006008.pdf).
 5. [Nordic, S140 SoftDevice Specification](https://docs.nordicsemi.com/r/bundle/sds_s140/page/sds/s1xx/s140.html).
 6. [Espressif, ESP-NOW — ESP32, ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/network/esp_now.html).
+7. [Qorvo, DWM3001C — parametry i tryby pomiarowe](https://www.qorvo.com/products/p/DWM3001C).
+8. [Bluetooth SIG, Channel Sounding — oczekiwana dokładność](https://www.bluetooth.com/learn-about-bluetooth/feature-enhancements/channel-sounding/).
+9. [Qorvo, Getting Back to Basics with UWB](https://www.qorvo.com/-/media/files/qorvopublic/white-papers/qorvo-getting-back-to-basics-with-ultra-wideband-uwb-white-paper.pdf).
 
 Źródła potwierdzają opisane własności elementów/protokołów. Architekturę,
 wnioski o skali i warunki prób opracowano dla Townloop; nie są wynikami testów sprzętu.

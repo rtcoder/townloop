@@ -14,6 +14,11 @@ Nie potwierdzono dokładności 3 mm, pokrycia całej planszy, identyfikacji
 wyłączonych aut ani gabarytu dodatkowych nadajników. Bez zmian mapy i bez kodu.
 
 
+Użytkownik zaproponował też osiem punktów pomiaru odległości na obwodzie.
+Analiza multilateracji dopisana do dokumentu: nadmiarowość pomaga, lecz nie
+potwierdza milimetrowej dokładności. UWB jest kandydatem do badania; pojedynczy
+znacznik nie określa orientacji stojącego auta. Brak decyzji o technologii.
+
 **Aktualny kierunek: [TR-02 — zabudowa, parkingi i dojazdy](../layouts/concepts/town-roads/v02/README.md).**
 Użytkownik zaakceptował zestaw obiektów i roboczą płytę **2800 × 2100 mm**,
 aby zachować 13 budynków i 40 miejsc. Dodano dwa osiedla, zakład, centrum,

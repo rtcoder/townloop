@@ -275,3 +275,15 @@
 - Analiza i ograniczenia: `docs/research/2026-12-12-vehicle-board-communication.md`.
   Wymagany test próbki, kilku aut i docelowego obciążenia, zanim zatwierdzimy
   dokładność, rozstaw czujników, pełne pokrycie oraz zakupy całej floty.
+
+## 2026-12-12 — propozycja ośmiu kotwic lokalizacyjnych
+
+- Źródło: użytkownik zaproponował pomiar odległości auta od ośmiu czujników
+  na obwodzie: narożniki i środki boków. To wariant do oceny, nie zatwierdzony wybór.
+- Analiza: multilateracja umożliwia obliczenie pozycji; osiem punktów poprawia
+  nadmiarowość, ale nie gwarantuje błędu 3 mm. UWB z ID jest kandydatem do pomiarów,
+  a parametry przykładowego DWM3001C (<15 cm 2D) nie potwierdzają potrzebnej precyzji.
+- Nadal wymagany osobny pomiar orientacji na postoju, walidacja przesłonięć,
+  opóźnień, wydajności dla 30 aut oraz gabarytu i zasilania znacznika.
+- Porównanie i źródła dopisano do analizy komunikacji. Brak zmian mapy, kodu,
+  wyboru czujników i deklaracji, że wcześniejsze IR lub magnetyka są sprawdzone.
