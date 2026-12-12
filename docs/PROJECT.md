@@ -60,6 +60,11 @@ BLE z dwiema bramkami dla floty. To propozycje do próby, nie zatwierdzone czę�
 Samo RFID na skrzyżowaniach i pasywne magnesy z podtrzymywaniem śladu nie
 spełniają automatycznego rozpoznania po przestawieniu w dowolne miejsce.
 
+[Analiza aktywnej lokalizacji magnetycznej ML-01](research/magnetic-localization-v01/README.md)
+zawiera kandydatów cewek/sterowników, rezerwy w aucie, odbiorniki i skalowanie
+30 aut. Nie potwierdza dokładności 1–3 mm, działania wybranej cewki jako anteny
+ani pełnego montażu. Propozycja prototypu; bez zatwierdzenia zakupów całej floty.
+
 ## Robocze wymiary — propozycja wariantu 04
 
 [Plan wymiarowy i warunki kontroli](../layouts/concepts/v04/README.md): płyta

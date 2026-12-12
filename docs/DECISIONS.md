@@ -300,3 +300,20 @@
   rozdzielczość PSD nie jest dokładnością lokalizacji na całej płycie.
 - Dokument: `docs/research/2026-12-12-localization-options.md`. Bez implementacji,
   wyboru części, zmian mapy i obietnicy zmierzonej precyzji. Najpierw próba fragmentu.
+
+## 2026-12-12 — rozwinięcie wariantu magnetycznego ML-01
+
+- Źródło: użytkownik zlecił sprawdzenie części, gabarytu i celu 1–3 mm dla 30 aut,
+  bez programowania. Nie oznacza to zatwierdzenia technologii ani zakupu floty.
+- Analiza: aktywne cewki F/R z identyfikacją powiązaną z radiem; odbiorniki
+  indukcyjne lokalnie w planszy. Osiem odbiorników na obwodzie nie jest zalecaną
+  architekturą dla małych cewek i tej dokładności. Wyłączone auto pozostaje niewidoczne.
+- Propozycje: Coilcraft 1812LS-105XJRC, DRV8210DSGR, dwie boczne PCB 32 × 4,6 mm.
+  Minimalny policzony luz po budżecie 0,3 mm to 0,45 mm; pełny montaż niepotwierdzony.
+  Zewnętrzne pole 1812LS wymaga pomiaru — katalogowa indukcyjność go nie gwarantuje.
+- Dokładność 1–3 mm dla 30 aut niepotwierdzona. Publikacja dla sześciu nadajników
+  osiąga medianę 3,1 mm, ale P95 7,1 mm; nie przenosić wyniku na nasz zestaw.
+  Zapas 3 mm w geometrii mapy dotyczy całego obrysu, nie wyłącznie pomiaru XY.
+- Materiały: `docs/research/magnetic-localization-v01/`. Następny krok proponowany:
+  tor TX/RX, próbka ośmiu odbiorników i jedno auto, następnie trzy i obciążenie 30.
+  Nie dodano kodu, schematu wykonawczego, nowych komponentów wydania ani zmian mapy.

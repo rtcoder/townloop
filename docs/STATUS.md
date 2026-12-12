@@ -2,6 +2,16 @@
 
 Aktualizacja: 2026-12-12.
 
+**Rozwinięcie magnetyki: [ML-01 — części, gabaryty i dokładność](research/magnetic-localization-v01/README.md).**
+Dwie cewki 1812LS i dwa mostki DRV8210 to kandydaci do próby; mieszczą się
+w sprawdzonych rezerwach nowych płytek bocznych, minimalny luz po budżecie 0,45 mm.
+Nie potwierdzono wiązki, montażu, pola cewki ani dokładności 1–3 mm dla 30 aut.
+Potrzebne lokalne odbiorniki indukcyjne w planszy; pełna przykładowa siatka co
+50 mm oznacza 2451 punktów. Prosty odczyt kolejny jest za wolny; wariant pięciu
+nośnych daje teoretycznie 60 ms/ramkę przed narzutem. Następny krok proponowany:
+jedna cewka i tor RX, potem próbka ośmiu odbiorników i jeden kompletny samochód.
+Bez programowania, zmian mapy, zakupów i zatwierdzenia technologii.
+
 **Nowy temat: [komunikacja auto–plansza i lokalizacja](research/2026-12-12-vehicle-board-communication.md).**
 Użytkownik ustalił centralne decyzje, wykonawcze auta z unikalnym ID, czujniki
 w planszy i samoczynne rozpoznanie po przestawieniu. Odrzucił kamery nad makietą

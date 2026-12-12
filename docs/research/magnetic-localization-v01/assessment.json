@@ -1,0 +1,54 @@
+{
+  "revision": "ML-01",
+  "date": "2026-12-12",
+  "physical_test": "not_performed",
+  "units": "mm unless specified",
+  "source_geometry": "vehicle-60-v02",
+  "carrier_size": [
+    32,
+    4.6,
+    0.6
+  ],
+  "coil_centres_xy": [
+    [
+      27,
+      10.15
+    ],
+    [
+      53,
+      10.15
+    ]
+  ],
+  "clearances": {
+    "carrier_to_battery": 0.75,
+    "carrier_to_wall": 0.75,
+    "minimum_after_0_3_budget": 0.45,
+    "carrier_to_main_pcb": 1,
+    "coil_to_roof": 4.017999999999997
+  },
+  "coil_top_z": 20.182000000000002,
+  "baseline": 26,
+  "heading_sigma_deg_for_point_sigma_0_5": 1.558239777964222,
+  "body_lever_example": 47,
+  "body_error_from_heading_example": 1.27823148906799,
+  "timing": {
+    "integration_ms": 4,
+    "guard_ms_assumed": 1,
+    "tdma_frame_ms": 300,
+    "five_car_fdma_frame_ms": 60,
+    "fdma_hz_before_overhead": 16.666666666666668,
+    "movement_at_40_mm_s": 2.4
+  },
+  "grid_points": {
+    "pitch_50": 2451,
+    "pitch_100": 638
+  },
+  "raw_data_Gbit_s_at_50_mm_grid": 1.882368,
+  "power": {
+    "resistor_min_ohm": 148.5,
+    "coil_current_upper_bound_A": 0.028282828282828285,
+    "resistor_power_upper_bound_W": 0.11878787878787879,
+    "illustrative_current_A": 0.018974358974358976,
+    "illustrative_average_A": 0.00252991452991453
+  }
+}
