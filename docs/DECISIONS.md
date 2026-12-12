@@ -353,3 +353,15 @@
   zasilania, synchronizacji, kalibracji i opóźnień pozostaje do wykonania.
 - Analiza w `docs/research/2026-12-12-localization-options.md`; bez kodu,
   zakupów i zmian mapy. Brak zgody na kamery nad makietą.
+
+## 2026-12-12 — ponowne rozważenie kamer nad makietą
+
+- Źródło: użytkownik poprosił o opis wcześniej odrzuconego wariantu z kamerą.
+  To zlecenie analizy, nie zatwierdzenie montażu ani zastąpienia UWB.
+- Opisano pasywne znaczniki AprilTag/ArUco, pozycję i orientację z jednego kodu,
+  optykę, kalibrację wysokości dachu, widoczność, opóźnienia oraz obciążenie 30 aut.
+- Propozycja asystenta: jedna kamera do próby; porównać pełny kadr z kilkoma
+  mniejszymi polami. Przykład czterech kamer 4K nie jest gotowym BOM ani dowodem
+  dokładności 1–3 mm. Zakrytego znacznika nie da się wiarygodnie odczytać.
+- Dokument: `docs/research/2026-12-12-overhead-camera-localization.md`.
+  Bez kodu, zakupów i zmian mapy. Poprzedni wariant UWB pozostaje udokumentowany.

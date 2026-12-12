@@ -34,6 +34,8 @@ nie zastępuje ona pierwszego miasteczka.
   Najnowsza propozycja użytkownika: dwa znaczniki `{uid}-front`/`{uid}-back`
   nieco nad dachem każdego auta; 16 kotwic (8 na krawędziach i 8 na budynkach,
   sygnalizacji, latarniach). Wariant do weryfikacji, dokładność niepotwierdzona.
+  Następnie użytkownik zlecił [ponowną analizę kamer nad makietą](research/2026-12-12-overhead-camera-localization.md);
+  nie zatwierdził jeszcze zmiany wcześniejszego ograniczenia ani rezygnacji z UWB.
 - Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
   Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
 - Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach

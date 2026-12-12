@@ -2,6 +2,14 @@
 
 Aktualizacja: 2026-12-12.
 
+**Aktualny temat: [kamery nad makietą](research/2026-12-12-overhead-camera-localization.md).**
+Użytkownik poprosił o opis wcześniej odrzuconego wariantu; nie zatwierdził zmiany
+z UWB. AprilTag/ArUco na dachu pozwala odczytać ID i kierunek z jednego znacznika,
+także bez zasilania auta. Analiza obejmuje jedną kamerę vs cztery obszary,
+rozdzielczość, wysokość dachu, zasłanianie i opóźnienia. Asystent rekomenduje
+próbę optyki, jeśli użytkownik dopuści stelaż i nadruki. Brak sprzętowego wyniku
+1–3 mm, wyboru kamer, kodu i zmian mapy.
+
 **Najnowsza propozycja użytkownika: dwa znaczniki UWB na auto i 16 kotwic.**
 `{uid}-front` / `{uid}-back` nieco nad dachem; osiem kotwic na krawędziach,
 osiem na budynkach, sygnalizacji i latarniach. [Ocena](research/2026-12-12-localization-options.md)
