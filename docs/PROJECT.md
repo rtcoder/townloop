@@ -91,6 +91,17 @@ Przykład A–B: umowne 1 km / 5:28 przez zator albo 1,5 km / 3:00 objazdem.
 Odległości i czasy scenariusza są oddzielone od wymiarów i zegara fizycznego.
 Sprawdzono graf kierunków; łuki i parkowanie nie są jeszcze zweryfikowane.
 
+## Trzecia mapa — Piotrków Trybunalski
+
+Użytkownik zlecił dodatkową, uproszczoną mapę Piotrkowa, przekazując zrzut
+fragmentu przy Rondzie Sulejowskim. [Koncepcja PT-01](../layouts/concepts/piotrkow/v01/README.md)
+zachowuje wybrane powiązania ulic, Strawę, Zamek i Mediatekę. Propozycja
+asystenta: płyta 2000 × 1600 mm, trzy ronda, trzy lokalizacje świateł,
+36 stanowisk i trzy trasy między Curie / Garbarską a Sulejowską / Wyzwolenia.
+Parkingi, organizacja ruchu i wymiary są dodatkami Townloop, nie inwentaryzacją
+obecnego miasta. Bez skali geograficznej i bez weryfikacji fizycznych manewrów.
+Pierwsze miasto i Manhattan Grid pozostają bez zmian. Nadal tylko statyczne mapy.
+
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?

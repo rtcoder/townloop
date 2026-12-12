@@ -173,3 +173,20 @@
   odcinka. Brak działającego symulatora, faz świateł, torów i testów fizycznych.
 - Osobny katalog `layouts/concepts/manhattan-grid/v01/`; stare warianty bez zmian.
   Wydanie nadal nie ma gotowego komponentu mapy wykonywalnej (`planned`).
+
+## 2026-12-12 — trzecia mapa: uproszczony Piotrków Trybunalski
+
+- Użytkownik poprosił o dodatkową mapę Piotrkowa, dopuszczając uproszczenie,
+  i przekazał zrzut okolicy Ronda Sulejowskiego. Zachować obie wcześniejsze mapy.
+- Propozycja asystenta PT-01: 2000 × 1600 mm, trzy ronda, główne ulice i Strawa,
+  schematyczne Zamek Królewski oraz Mediateka; bez jednej skali geograficznej.
+- Parkingi P1–P3 po 12 miejsc, trzy lokalizacje sygnalizacji, dwukierunkowość
+  ulic i wymiary to nasze dodatki do scenariusza, nie potwierdzone dane miejskie.
+  Flota nadal 20–30 aut. Jezdnie 110/90 mm, stanowiska 40 × 72, alejki 110 mm.
+- Trzy warianty A–B: przez Rondo Sulejowskie, Bugajską lub Garbarską.
+  Bez deklaracji rzeczywistych kilometrów/czasów i bez rankingu najkrótszej trasy.
+- Graf 20 węzłów / 23 odcinków jest spójny. Parkingi mieszczą się poza jezdniami
+  i rzeką. Nie sprawdzono torów skrętu, parkowania, fizycznych nawrotów ani
+  bieżącej organizacji ruchu w Piotrkowie. Ucięte ulice to zamknięte granice modelu.
+- Materiały w `layouts/concepts/piotrkow/v01/`: PNG/SVG planu i tras, opis,
+  dane koncepcyjne. Wydanie nadal nie zawiera gotowej mapy wykonywalnej.

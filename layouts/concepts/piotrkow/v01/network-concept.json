@@ -1,0 +1,504 @@
+{
+  "layout_id": "piotrkow-v01",
+  "date": "2026-12-12",
+  "status": "schematic_proposal_not_as_built",
+  "board_mm": [
+    2000,
+    1600
+  ],
+  "geographic_scale": null,
+  "vehicle_envelope_mm": [
+    60,
+    28,
+    25
+  ],
+  "nodes_mm": {
+    "R1": [
+      950,
+      740
+    ],
+    "R2": [
+      1420,
+      650
+    ],
+    "R3": [
+      330,
+      170
+    ],
+    "K": [
+      420,
+      880
+    ],
+    "W": [
+      100,
+      950
+    ],
+    "G": [
+      440,
+      1100
+    ],
+    "J": [
+      720,
+      1100
+    ],
+    "JN": [
+      790,
+      1470
+    ],
+    "MN": [
+      1000,
+      1470
+    ],
+    "A": [
+      1000,
+      1200
+    ],
+    "M": [
+      1000,
+      1000
+    ],
+    "WG": [
+      1450,
+      1160
+    ],
+    "WB": [
+      1450,
+      950
+    ],
+    "GE": [
+      1870,
+      1090
+    ],
+    "E": [
+      1880,
+      570
+    ],
+    "SL": [
+      610,
+      410
+    ],
+    "KS": [
+      210,
+      420
+    ],
+    "SW": [
+      250,
+      70
+    ],
+    "WI": [
+      1130,
+      110
+    ],
+    "RO": [
+      1320,
+      260
+    ]
+  },
+  "road_segments": [
+    {
+      "from": "W",
+      "to": "K",
+      "street": "al. Mikołaja Kopernika",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "K",
+      "to": "R1",
+      "street": "al. Mikołaja Kopernika",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "MN",
+      "to": "A",
+      "street": "Marii Skłodowskiej-Curie",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "A",
+      "to": "M",
+      "street": "Marii Skłodowskiej-Curie",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "M",
+      "to": "R1",
+      "street": "Marii Skłodowskiej-Curie",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "JN",
+      "to": "J",
+      "street": "Jerozolimska",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "J",
+      "to": "R1",
+      "street": "Jerozolimska",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "R1",
+      "to": "R2",
+      "street": "Sulejowska",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "R2",
+      "to": "E",
+      "street": "Sulejowska",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "R1",
+      "to": "SL",
+      "street": "Śląska",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "SL",
+      "to": "R3",
+      "street": "Śląska",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "R3",
+      "to": "SW",
+      "street": "Śląska",
+      "width_mm": 110,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "G",
+      "to": "K",
+      "street": "Krakowskie Przedmieście",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "K",
+      "to": "KS",
+      "street": "Krakowskie Przedmieście",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "KS",
+      "to": "R3",
+      "street": "Krakowskie Przedmieście",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "G",
+      "to": "J",
+      "street": "Garncarska",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "A",
+      "to": "WG",
+      "street": "Garbarska",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "WG",
+      "to": "GE",
+      "street": "Garbarska",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "M",
+      "to": "WB",
+      "street": "Bugajska",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "WG",
+      "to": "WB",
+      "street": "Wyzwolenia",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "WB",
+      "to": "R2",
+      "street": "Wyzwolenia",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "SL",
+      "to": "WI",
+      "street": "Wiślana",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    },
+    {
+      "from": "R2",
+      "to": "RO",
+      "street": "Różana",
+      "width_mm": 90,
+      "bidirectional_proposal": true
+    }
+  ],
+  "roundabouts_outer_inner_radius_mm": {
+    "R1": [
+      150,
+      90
+    ],
+    "R2": [
+      110,
+      50
+    ],
+    "R3": [
+      95,
+      35
+    ]
+  },
+  "river_polyline_mm": [
+    [
+      510,
+      1550
+    ],
+    [
+      565,
+      1320
+    ],
+    [
+      605,
+      1120
+    ],
+    [
+      625,
+      930
+    ],
+    [
+      655,
+      685
+    ],
+    [
+      755,
+      480
+    ],
+    [
+      1040,
+      280
+    ],
+    [
+      1370,
+      110
+    ]
+  ],
+  "bridges": [
+    {
+      "edge": [
+        "K",
+        "R1"
+      ],
+      "xy": [
+        638.1794667727816,
+        822.3676880222841
+      ]
+    },
+    {
+      "edge": [
+        "R1",
+        "SL"
+      ],
+      "xy": [
+        731.5822784810126,
+        528.006329113924
+      ]
+    },
+    {
+      "edge": [
+        "G",
+        "J"
+      ],
+      "xy": [
+        607.1052631578947,
+        1100.0
+      ]
+    }
+  ],
+  "proposed_parking": [
+    {
+      "id": "P1",
+      "xy": [
+        100,
+        1190
+      ],
+      "access": [
+        [
+          440,
+          1100
+        ],
+        [
+          400,
+          1317
+        ],
+        [
+          340,
+          1317
+        ]
+      ],
+      "anchor": "G",
+      "spaces": 12,
+      "bay_mm": [
+        40,
+        72
+      ],
+      "aisle_mm": 110,
+      "envelope_mm": [
+        240,
+        254
+      ]
+    },
+    {
+      "id": "P2",
+      "xy": [
+        1640,
+        1240
+      ],
+      "access": [
+        [
+          1450,
+          1160
+        ],
+        [
+          1560,
+          1160
+        ],
+        [
+          1560,
+          1367
+        ],
+        [
+          1640,
+          1367
+        ]
+      ],
+      "anchor": "WG",
+      "spaces": 12,
+      "bay_mm": [
+        40,
+        72
+      ],
+      "aisle_mm": 110,
+      "envelope_mm": [
+        240,
+        254
+      ]
+    },
+    {
+      "id": "P3",
+      "xy": [
+        1530,
+        180
+      ],
+      "access": [
+        [
+          1750,
+          592.61
+        ],
+        [
+          1820,
+          500
+        ],
+        [
+          1820,
+          307
+        ],
+        [
+          1770,
+          307
+        ]
+      ],
+      "anchor_edge": [
+        "R2",
+        "E"
+      ],
+      "spaces": 12,
+      "bay_mm": [
+        40,
+        72
+      ],
+      "aisle_mm": 110,
+      "envelope_mm": [
+        240,
+        254
+      ]
+    }
+  ],
+  "example_routes": [
+    {
+      "id": "1",
+      "name": "Przez Rondo Sulejowskie",
+      "nodes": [
+        "A",
+        "M",
+        "R1",
+        "R2"
+      ],
+      "color": "#d26336"
+    },
+    {
+      "id": "2",
+      "name": "Przez Bugajską",
+      "nodes": [
+        "A",
+        "M",
+        "WB",
+        "R2"
+      ],
+      "color": "#8c58af"
+    },
+    {
+      "id": "3",
+      "name": "Przez Garbarską",
+      "nodes": [
+        "A",
+        "WG",
+        "WB",
+        "R2"
+      ],
+      "color": "#007b8b"
+    }
+  ],
+  "proposed_signal_nodes": [
+    "A",
+    "M",
+    "WB"
+  ],
+  "checks": {
+    "all_ordered_node_pairs_connected": 400,
+    "routes_topologically_valid": 3,
+    "parking_spaces": 36,
+    "parking_envelopes_clear_of_roads_and_river": true,
+    "physical_turns_checked": false,
+    "parking_maneuvers_checked": false,
+    "current_real_traffic_rules_verified": false
+  },
+  "notes": [
+    "All non-roundabout edges are bidirectional ONLY in the proposed Townloop scenario.",
+    "Roundabouts are macro nodes: no lane paths or travel distance through their centres are defined.",
+    "Parking and controls are fictional additions, not mapped real facilities.",
+    "Boundary stubs are closed model limits, not functioning fleet entry/exit portals."
+  ]
+}

@@ -67,6 +67,16 @@ To statyczne obliczenia, nie działająca symulacja. Brak kontroli obwiedni
 większego auta i manewrów parkingowych na nowej mapie. Pierwszej mapy nie zmieniono.
 Następny krok mapy: ocena układu, następnie tory skrętów, parkingi i fazy świateł.
 
+Trzecia, niezależna mapa: [Piotrków PT-01](../layouts/concepts/piotrkow/v01/README.md).
+Na podstawie zrzutu użytkownika i historycznej dokumentacji ronda powstał
+schemat 2000 × 1600 mm: trzy ronda, Strawa, charakterystyczne obiekty,
+36 proponowanych miejsc, trzy sygnalizacje oraz trzy możliwości przejazdu A–B.
+Sprawdzono spójność abstrakcyjnego grafu 20 węzłów i 23 odcinków oraz obrysy
+parkingów względem jezdni i rzeki. Nie potwierdzono aktualnej organizacji ruchu
+w mieście, fizycznych manewrów ani obsługi uciętych końców ulic. Brak skali
+geograficznej; parkowanie i światła są propozycją Townloop. Poprzednie mapy bez zmian.
+Następny krok: ocena szkicu i dopiero potem tory jazdy oraz granice modelu.
+
 Utworzono cztery skille projektowe w `.agents/skills/`: symulacja, elektronika,
 modele do druku i wydania. Zakres i odnośniki są w [SKILLS.md](SKILLS.md)
 oraz `AGENTS.md`. Ich istnienie nie zmienia etapu implementacji produktu.
