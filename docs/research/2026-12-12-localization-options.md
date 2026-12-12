@@ -269,3 +269,86 @@ Jeśli pomiary nie zamkną budżetu prowadzenia, konieczny dodatkowy pomiar/loka
 utrzymywanie toru albo zmiana mechaniki/skali. Nie zatwierdzamy takiej zmiany
 w imieniu użytkownika. Na tym etapie wybrano powrót do oceny radia, nie gotową
 architekturę UWB, gwarancję precyzji czy implementację.
+
+## 2026-12-12 — propozycja użytkownika: F/R nad dachem, 16 kotwic
+
+Użytkownik proponuje dwa znaczniki na każde auto: `{uid}-front` i `{uid}-back`,
+nieco powyżej dachu, oraz 16 kotwic: osiem na krawędziach planszy i osiem na
+budynkach, sygnalizacji i latarniach. Zapisujemy jako wariant do weryfikacji,
+nie potwierdzony projekt wykonawczy lub deklarację osiągniętej dokładności.
+Nad dachem dopuszczono znaczniki radiowe; zakaz kamer nad makietą pozostaje.
+
+Ocena: rozróżniona para F/R pozwala wyznaczyć kierunek na postoju bez jazdy
+identyfikacyjnej. Znaczniki muszą mieć stałe pozycje względem podwozia, a nie
+elastyczne maszty. Kalibrujemy pozycje anten w układzie auta i punkt sterowania
+(np. środek tylnej osi); środek pary nie musi być tym punktem. Wspólne dopasowanie
+sztywnego modelu auta do pomiarów jest lepszą propozycją niż dwa niezależne
+filtry i bezwarunkowe odejmowanie ich pozycji. Odczyty F/R mają wspólny czas
+odniesienia; niesynchroniczne próbki w ruchu wymagają kompensacji.
+
+### Krótka baza a niepewność kąta — obliczenie ilustracyjne
+
+Roboczo L=50 mm między centrami pomiarowymi anten, nie zatwierdzony gabaryt
+modułów. Dla niezależnych, jednakowych błędów poprzecznych o odchyleniu σ:
+`σ_kąta ≈ sqrt(2) × σ / L` w radianach (przybliżenie małych błędów).
+
+| σ każdego punktu [mm] | Przybliżone σ kąta [°] |
+| ---: | ---: |
+| 1 | 1,62 |
+| 3 | 4,86 |
+| 5 | 8,10 |
+| 10 | 16,21 |
+
+To nie wyniki UWB ani błędy maksymalne. Dla dużego błędu przybliżenie słabnie.
+Przy L=50 mm i celu σ kąta 1° potrzeba σ punktu około 0,62 mm w tym modelu.
+Błędy wspólne obu punktów mogą częściowo znosić się w kącie, ale nadal przesuwają
+całe auto; błędy zależne od anteny i kierunku nie muszą się znosić. Znany rozstaw
+pomaga odrzucać złe wyniki, nie gwarantuje prawidłowej pozycji i kąta.
+Zapas 3 mm mapy nadal obejmuje cały obrys, sterowanie i opóźnienie.
+
+### Rozmieszczenie i gabaryt
+
+Propozycja asystenta dla ośmiu kotwic zewnętrznych: cztery narożniki i cztery
+środki boków. Osiem wewnętrznych rozłożyć na różnych kierunkach względem ulic,
+z pokryciem rond, parkingów i środka mapy. Dokładne obiekty/XYZ wybrać po ocenie
+geometrii i pomiarach. Nie ustalono zmian mapy. Kotwice muszą być sztywno
+zamocowane; przestawienie budynku lub ugięcie latarni zmienia kalibrację.
+Znane XYZ i wysokość anten auta; zasilanie i transmisja kotwic przewodowe są
+propozycją. Synchronizacja TDoA wymaga osobnego rozwiązania sprzętowego/radiowego;
+sam przewód danych lub zwykły Ethernet jej nie gwarantuje.
+
+Wyniesienie anten może poprawić widoczność i odsunąć je od baterii/napędu.
+Nie oznacza, że cała elektronika przestaje zajmować miejsce: pozostają zasilanie,
+połączenia i strefy wolne wokół anten. Cały DWM3001C ma 27 × 19,13 × 3,2 mm;
+dwa takie moduły nie są dwiema drobnymi antenkami. To przykład gabarytu,
+nie wybór części. Źródło: [Qorvo DWM3001C](https://www.qorvo.com/products/p/DWM3001C).
+Własna konstrukcja z antenami zewnętrznymi wymaga doboru RF; przeniesienie
+samej anteny na przewodzie nie jest dowolną modyfikacją gotowego modułu.
+Wysokość auta wzrośnie ponad dotychczasowe 25 mm — do przyszłej kontroli kolizji.
+
+### 60 znaczników i obciążenie
+
+30 aut daje 60 logicznych znaczników. Każdy ma niepowtarzalny adres radiowy,
+a rejestr wiąże go z UID auta, rolą F/R i sesją. Nazwa tekstowa nie zastępuje
+unikalności i kontroli restartu/duplikatów. Nie wolno mieszać próbek różnych sesji.
+Utrata jednego znacznika oznacza utratę pełnego świeżego pomiaru orientacji;
+bez potwierdzonego trybu awaryjnego blokować ruch i ponawiać akwizycję.
+
+Pełny TWR 60 × 16 = 960 pomiarów par na ramkę; przy przykładowych 20 Hz
+19 200 pomiarów par/s, każdy z wymianą pakietów. To rachunek obciążenia,
+nie zmierzona przepustowość ani stwierdzenie niemożliwości wszystkich protokołów.
+W uplink TDoA pojedynczy pakiet może odbierać wiele kotwic jednocześnie:
+60 × 20 Hz = 1200 pakietów znaczników/s przed narzutem i synchronizacją.
+Dobór PHY, długości pakietu, przerw, kolizji i opóźnień musi potwierdzić taki cel.
+Proponowane TDoA dla pełnej konfiguracji; TWR z wybranymi kotwicami do wczesnej próby.
+Nie mnożyć emisji TDoA przez 16, choć rośnie liczba odczytów i strumień do centrali.
+
+16 kotwic daje redundancję i potencjalnie lepszą geometrię. Nie zapewnia
+16-krotnie lepszej dokładności ani usunięcia błędów systematycznych. Wybierać
+lub ważyć odczyty według jakości i geometrii; nie tylko według odległości.
+
+Następny krok proponowany: jeden samochód z dwoma sztywnymi znacznikami,
+porównanie 4/8/16 kotwic na tych samych punktach, oddzielne metryki pozycji i kąta,
+obroty na postoju i jazda, potem kilka aut oraz obciążenie 60 znaczników.
+Wymagany test złożonego auta i zabudowanej planszy. Nadal brak potwierdzenia
+1–3 mm, pinoutu, BOM, poboru mocy, gabarytów nowych znaczników i firmware.

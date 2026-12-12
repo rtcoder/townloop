@@ -2,14 +2,15 @@
 
 Aktualizacja: 2026-12-12.
 
-**Najnowszy kierunek: powrót do lokalizacji radiowej z ID.** Użytkownik dopuszcza
-podniesione kotwice na obwodzie i dodatkowe przy drogach; makieta prawdopodobnie
-drukowana 3D. [Ocena UWB, TWR/TDoA i kalibracji](research/2026-12-12-localization-options.md)
-oddziela poprawę geometrii od gwarancji 1–3 mm. Propozycja: najpierw 4 kotwice
-+ 1 auto, następnie 6–8 i lokalne uzupełnienia według pomiarów. Orientacja na
-postoju i pełne prowadzenie pozostają nierozwiązane. Bez wyboru części i kodu.
-Wcześniejszy ML-01 odrzucony; czujniki w jezdni ocenione jako zbyt rozbudowane
-przez użytkownika, obecnie nie są rozwijanym kierunkiem.
+**Najnowsza propozycja użytkownika: dwa znaczniki UWB na auto i 16 kotwic.**
+`{uid}-front` / `{uid}-back` nieco nad dachem; osiem kotwic na krawędziach,
+osiem na budynkach, sygnalizacji i latarniach. [Ocena](research/2026-12-12-localization-options.md)
+obejmuje krótki rozstaw i obciążenie 60 znaczników. Para umożliwia pomiar kierunku
+na postoju, lecz jego dokładność niepotwierdzona: przy bazie 50 mm i niezależnym
+σ poprzecznym 3 mm/punkt przybliżone σ kąta to 4,86°. TDoA to propozycja dla
+pełnej konfiguracji; nie wybrano modułów ani protokołu. Następny krok proponowany:
+jedno auto z parą znaczników i porównanie 4/8/16 kotwic. Bez kodu i zmian mapy.
+ML-01 odrzucony; rozbudowane czujniki w jezdni obecnie nie są rozwijanym kierunkiem.
 
 **Historyczna analiza magnetyki (wariant odrzucony przez użytkownika): [ML-01 — części, gabaryty i dokładność](research/magnetic-localization-v01/README.md).**
 Dwie cewki 1812LS i dwa mostki DRV8210 to kandydaci do próby; mieszczą się

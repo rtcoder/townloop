@@ -340,3 +340,16 @@
 - Kalibracja i większa liczba kotwic nie zatwierdzają 1–3 mm ani pomiaru kierunku
   na postoju. Nadal bez wyboru modułu, zakupów, kodu i zmian mapy.
 - Analiza w `docs/research/2026-12-12-localization-options.md`.
+
+## 2026-12-12 — dwa znaczniki nad dachem i 16 kotwic
+
+- Źródło: propozycja użytkownika: `{uid}-front` i `{uid}-back` na każdym aucie,
+  nieco nad dachem; osiem kotwic na krawędziach oraz osiem na budynkach,
+  sygnalizacji i latarniach. Nie wybiera to modułu ani nie potwierdza dokładności.
+- Para rozstrzyga sposób pomiaru orientacji na postoju, ale krótka baza jest
+  ograniczeniem precyzji. Robocze 50 mm nie jest zatwierdzonym wymiarem montażu.
+- 30 aut = 60 znaczników. Asystent proponuje ocenę TDoA i wspólnego modelu
+  sztywnego auta; 16 kotwic nie daje automatycznie milimetrów. Kontrola gabarytów,
+  zasilania, synchronizacji, kalibracji i opóźnień pozostaje do wykonania.
+- Analiza w `docs/research/2026-12-12-localization-options.md`; bez kodu,
+  zakupów i zmian mapy. Brak zgody na kamery nad makietą.

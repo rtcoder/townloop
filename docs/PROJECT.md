@@ -31,6 +31,9 @@ nie zastępuje ona pierwszego miasteczka.
   Późniejsze doprecyzowanie: powrót do oceny radia; dopuszczone podniesione kotwice
   na obwodzie i dodatkowe przy drogach. Makieta prawdopodobnie drukowana 3D.
   To rozszerzenie montażu kotwic radiowych, nie zgoda na kamery nad makietą.
+  Najnowsza propozycja użytkownika: dwa znaczniki `{uid}-front`/`{uid}-back`
+  nieco nad dachem każdego auta; 16 kotwic (8 na krawędziach i 8 na budynkach,
+  sygnalizacji, latarniach). Wariant do weryfikacji, dokładność niepotwierdzona.
 - Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
   Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
 - Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach
