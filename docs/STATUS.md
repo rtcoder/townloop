@@ -19,6 +19,12 @@ Analiza multilateracji dopisana do dokumentu: nadmiarowość pomaga, lecz nie
 potwierdza milimetrowej dokładności. UWB jest kandydatem do badania; pojedynczy
 znacznik nie określa orientacji stojącego auta. Brak decyzji o technologii.
 
+[Porównanie sześciu opcji lokalizacji](research/2026-12-12-localization-options.md)
+obejmuje UWB, ultradźwięki, IR/fotodetektory/PSD, kamery od spodu, aktywne EM
+oraz hybrydę. Kamery wewnątrz planszy są osobną, niezatwierdzoną opcją;
+kamery nad makietą nadal odrzucone. Żadna metoda nie ma potwierdzonej dokładności
+na naszej makiecie. Następny krok: wybór technologii i próbka pomiarowa.
+
 **Aktualny kierunek: [TR-02 — zabudowa, parkingi i dojazdy](../layouts/concepts/town-roads/v02/README.md).**
 Użytkownik zaakceptował zestaw obiektów i roboczą płytę **2800 × 2100 mm**,
 aby zachować 13 budynków i 40 miejsc. Dodano dwa osiedla, zakład, centrum,

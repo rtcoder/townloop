@@ -287,3 +287,16 @@
   opóźnień, wydajności dla 30 aut oraz gabarytu i zasilania znacznika.
 - Porównanie i źródła dopisano do analizy komunikacji. Brak zmian mapy, kodu,
   wyboru czujników i deklaracji, że wcześniejsze IR lub magnetyka są sprawdzone.
+
+## 2026-12-12 — porównanie metod lokalizacji
+
+- Użytkownik poprosił o różne opcje lokalizacji; nie wybrał jeszcze technologii.
+- Porównano sześć rodzin: UWB, ultradźwięki, kodowane IR z fotodetektorami/PSD,
+  kamery od spodu, aktywne EM oraz hybrydę pomiaru zgrubnego i dokładnego.
+- Kamery pod powierzchnią są jedynie nową opcją do oceny; nie zakładać ich akceptacji
+  ani wracać do odrzuconych kamer nad makietą. Optyka wymaga transmisji przez jezdnię.
+- Rekomendacje asystenta są warunkowe względem materiału nawierzchni i akceptacji
+  kamer wewnętrznych. Profesjonalne systemy EM nie dowodzą wykonalności własnych cewek;
+  rozdzielczość PSD nie jest dokładnością lokalizacji na całej płycie.
+- Dokument: `docs/research/2026-12-12-localization-options.md`. Bez implementacji,
+  wyboru części, zmian mapy i obietnicy zmierzonej precyzji. Najpierw próba fragmentu.
