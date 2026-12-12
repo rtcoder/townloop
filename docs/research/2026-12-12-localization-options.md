@@ -1,7 +1,8 @@
 # Townloop — porównanie opcji lokalizacji
 
 2026-12-12. Propozycje na prośbę użytkownika; żadna technologia nie została
-zatwierdzona. Rozwinięcie [analizy komunikacji](2026-12-12-vehicle-board-communication.md).
+zatwierdzona. Późniejsze ustalenie: użytkownik odrzucił wariant ML-01;
+porównanie poniżej zachowuje historię rozważań. Rozwinięcie [analizy komunikacji](2026-12-12-vehicle-board-communication.md).
 Bez kodu, zakupów, zmian mapy i obietnicy potwierdzonej dokładności sprzętu.
 
 ## Kryteria
@@ -158,3 +159,52 @@ Aktywne znaczniki wymagają zasilania; odczyt wyłączonego auta nie jest zapewn
 Oceny nakładu i przydatności są wnioskami projektowymi, nie deklaracjami
 producentów ani wynikami testów Townloop. Specyfikacji różnych urządzeń nie
 należy porównywać jako identycznych metryk błędu w identycznych warunkach.
+
+## 2026-12-12 — czujniki bezpośrednio w jezdni zamiast ML-01
+
+Użytkownikowi nie odpowiada rozwinięty wariant magnetyczny; pyta o stopień
+skomplikowania czujników w drodze. Nie wybrał jeszcze rodzaju czujnika.
+ML-01 także zakładał odbiorniki w planszy: nowa alternatywa musi określić
+technologię i sposób pokrycia, a nie tylko inne miejsce montażu.
+
+| Wariant | Co zapewnia | Złożoność i brakujące funkcje |
+| --- | --- | --- |
+| Punktowy czujnik odbiciowy IR | Obecność lub przejazd nad punktem | Niska dla jednej sztuki; średnia dla sieci. Sam nie odczytuje ID ani ciągłego XY/kąta |
+| Punkty odczytujące kod IR spod auta | ID w znanej strefie, również na postoju w jej zasięgu | Średnia. Między punktami brak niezależnego pomiaru pozycji i skrętu |
+| Pokrywające trasę matryce analogowych fotodetektorów + dwa kodowane emitery | Kandydat do XY, orientacji i ID | Wysoka. Kalibracja, optyka, nakładanie pól widzenia, granice modułów, rozdzielenie aut; 1–3 mm niepotwierdzone |
+
+Przykład prostego elementu: TCRT5000 zawiera emiter IR i fototranzystor;
+producent podaje maksimum odpowiedzi przy 2,5 mm, nie dokładność pozycjonowania
+2,5 mm. To przykład detekcji odbicia, nie wybrana część docelowa.
+[Dokumentacja Vishay](https://www.vishay.com/docs/83760/tcrt5000.pdf).
+BPW34 to przykład fotodiody do próby odbioru światła spod auta; potrzebuje
+wzmacniacza i układu odczytu, nie dostarcza sama cyfrowego ID ani współrzędnych.
+[Dokumentacja Vishay](https://www.vishay.com/docs/81521/bpw34.pdf).
+
+Rekomendacja asystenta do oceny: powtarzalne moduły drogowe z odbiornikami IR,
+lokalną akwizycją i wspólną magistralą do centrali. Dwa emitery pod autem
+wysyłają rozróżnialne ID/F/R; samochód nadal nie planuje trasy. Odczyt czasu
+emisji musi być zsynchronizowany i odporny na kolizje sygnałów sąsiednich aut.
+Nawierzchnia i oznakowanie muszą przepuszczać wybrane IR albo zawierać okna;
+zwykła pomalowana płyta nie jest z założenia przezroczysta. Otwory punktowe mogą
+pozostawiać martwe pola i łatwo się brudzą. Mały prześwit utrudnia uzyskanie
+wspólnego pola widzenia kilku detektorów — rozstaw wynika z próby optycznej.
+
+Nie wystarczy jeden rząd detektorów: trzeba obserwować również odchylenie
+poprzeczne, dwa znaczniki, łuki, rozjazdy i całą powierzchnię manewrów parkingowych.
+Ilustracja skali, nie dobór rozstawu: trzy rzędy co 10 mm wzdłuż drogi to około
+300 punktów na metr, 3000 na hipotetyczne 10 m; nie jest to policzona długość
+TR-02 ani dowód dokładności. Ograniczenie do ulic i parkingów nie zapewnia
+identyfikacji po odstawieniu poza nimi. Wymagania użytkownika nie zostały poluzowane.
+
+Rzadkie punkty mogłyby wystarczyć do nadzoru ruchu przy dodatkowym prowadzeniu
+mechanicznym albo lokalnym śledzeniu linii przez auto, ale byłaby to zmiana
+obecnej koncepcji. Nie zakładamy zgody na tę zmianę. Przy obecnych wymaganiach
+30 aut można obsługiwać pomiarowo w wielu modułach równolegle; problemem są
+pokrycie, sąsiednie auta i opóźnienie całej pętli, nie tylko liczba adresów.
+
+Proponowana następna próba po wyborze kierunku: odcinek jezdni 20–30 cm z jej
+rzeczywistym materiałem, jeden samochód, granica modułów i drugi nadajnik obok.
+Sprawdzić identyfikację na postoju, po przestawieniu i podczas jazdy, błąd XY/kąta,
+martwe strefy, światło otoczenia oraz zabrudzenie. Bez implementacji i bez obietnicy
+1–3 mm. Aktywne emitery nie identyfikują auta bez zasilania.

@@ -2,7 +2,14 @@
 
 Aktualizacja: 2026-12-12.
 
-**Rozwinięcie magnetyki: [ML-01 — części, gabaryty i dokładność](research/magnetic-localization-v01/README.md).**
+**Najnowsze ustalenie:** użytkownik odrzucił ML-01 i pyta o czujniki w jezdni.
+[Ocena złożoności](research/2026-12-12-localization-options.md) rozróżnia detekcję
+przejazdu, punktowy odczyt ID i ciągłe pokrycie optyczne. Propozycja asystenta:
+moduły z fotodetektorami i kodowane emitery IR pod autami. Technologia, materiał
+nawierzchni i dokładność niezatwierdzone; wymaganie automatycznego ID pozostaje.
+Kolejny krok do rozważenia: próbka jezdni 20–30 cm. Brak kodu i zmian mapy.
+
+**Historyczna analiza magnetyki (wariant odrzucony przez użytkownika): [ML-01 — części, gabaryty i dokładność](research/magnetic-localization-v01/README.md).**
 Dwie cewki 1812LS i dwa mostki DRV8210 to kandydaci do próby; mieszczą się
 w sprawdzonych rezerwach nowych płytek bocznych, minimalny luz po budżecie 0,45 mm.
 Nie potwierdzono wiązki, montażu, pola cewki ani dokładności 1–3 mm dla 30 aut.

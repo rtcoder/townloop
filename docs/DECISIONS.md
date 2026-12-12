@@ -317,3 +317,14 @@
 - Materiały: `docs/research/magnetic-localization-v01/`. Następny krok proponowany:
   tor TX/RX, próbka ośmiu odbiorników i jedno auto, następnie trzy i obciążenie 30.
   Nie dodano kodu, schematu wykonawczego, nowych komponentów wydania ani zmian mapy.
+
+## 2026-12-12 — odrzucenie ML-01, ocena czujników w jezdni
+
+- Źródło: użytkownikowi nie odpowiada wariant magnetyczny; poprosił o ocenę
+  złożoności czujników w drodze. ML-01 zachowujemy jako analizę historyczną.
+- To nie zatwierdza IR ani ograniczenia pokrycia do punktów. Nadal wymagane ID
+  po ręcznym przestawieniu, pomiar z planszy i centralne sterowanie.
+- Propozycja asystenta: moduły optyczne w drodze + dwa kodowane emitery IR pod autem.
+  Punktowy czujnik obecności nie zastępuje odczytu ID ani ciągłego pomiaru XY/kąta.
+- Dopisano ocenę w `docs/research/2026-12-12-localization-options.md`; rozstaw,
+  koszt i 1–3 mm wymagają prób. Bez kodu, zakupów i zmian mapy.

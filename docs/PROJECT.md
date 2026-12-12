@@ -63,7 +63,9 @@ spełniają automatycznego rozpoznania po przestawieniu w dowolne miejsce.
 [Analiza aktywnej lokalizacji magnetycznej ML-01](research/magnetic-localization-v01/README.md)
 zawiera kandydatów cewek/sterowników, rezerwy w aucie, odbiorniki i skalowanie
 30 aut. Nie potwierdza dokładności 1–3 mm, działania wybranej cewki jako anteny
-ani pełnego montażu. Propozycja prototypu; bez zatwierdzenia zakupów całej floty.
+ani pełnego montażu. Użytkownik następnie odrzucił ten wariant i zlecił ocenę
+czujników w jezdni; [porównanie](research/2026-12-12-localization-options.md)
+oddziela proste punkty detekcji od pełnego pomiaru optycznego. Brak wyboru technologii.
 
 ## Robocze wymiary — propozycja wariantu 04
 
