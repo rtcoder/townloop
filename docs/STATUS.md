@@ -2,12 +2,14 @@
 
 Aktualizacja: 2026-12-12.
 
-**Najnowsze ustalenie:** użytkownik odrzucił ML-01 i pyta o czujniki w jezdni.
-[Ocena złożoności](research/2026-12-12-localization-options.md) rozróżnia detekcję
-przejazdu, punktowy odczyt ID i ciągłe pokrycie optyczne. Propozycja asystenta:
-moduły z fotodetektorami i kodowane emitery IR pod autami. Technologia, materiał
-nawierzchni i dokładność niezatwierdzone; wymaganie automatycznego ID pozostaje.
-Kolejny krok do rozważenia: próbka jezdni 20–30 cm. Brak kodu i zmian mapy.
+**Najnowszy kierunek: powrót do lokalizacji radiowej z ID.** Użytkownik dopuszcza
+podniesione kotwice na obwodzie i dodatkowe przy drogach; makieta prawdopodobnie
+drukowana 3D. [Ocena UWB, TWR/TDoA i kalibracji](research/2026-12-12-localization-options.md)
+oddziela poprawę geometrii od gwarancji 1–3 mm. Propozycja: najpierw 4 kotwice
++ 1 auto, następnie 6–8 i lokalne uzupełnienia według pomiarów. Orientacja na
+postoju i pełne prowadzenie pozostają nierozwiązane. Bez wyboru części i kodu.
+Wcześniejszy ML-01 odrzucony; czujniki w jezdni ocenione jako zbyt rozbudowane
+przez użytkownika, obecnie nie są rozwijanym kierunkiem.
 
 **Historyczna analiza magnetyki (wariant odrzucony przez użytkownika): [ML-01 — części, gabaryty i dokładność](research/magnetic-localization-v01/README.md).**
 Dwie cewki 1812LS i dwa mostki DRV8210 to kandydaci do próby; mieszczą się

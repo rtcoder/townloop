@@ -28,6 +28,9 @@ nie zastępuje ona pierwszego miasteczka.
   i wykonuje polecenia. Lokalizacja ma pochodzić z czujników w planszy,
   bez kamer nad makietą. Plansza ma samoczynnie odzyskiwać ID po przestawieniu
   auta, bez obowiązkowego stanowiska rejestracji. Technologia pomiaru otwarta.
+  Późniejsze doprecyzowanie: powrót do oceny radia; dopuszczone podniesione kotwice
+  na obwodzie i dodatkowe przy drogach. Makieta prawdopodobnie drukowana 3D.
+  To rozszerzenie montażu kotwic radiowych, nie zgoda na kamery nad makietą.
 - Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
   Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
 - Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach

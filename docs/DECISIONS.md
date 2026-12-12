@@ -328,3 +328,15 @@
   Punktowy czujnik obecności nie zastępuje odczytu ID ani ciągłego pomiaru XY/kąta.
 - Dopisano ocenę w `docs/research/2026-12-12-localization-options.md`; rozstaw,
   koszt i 1–3 mm wymagają prób. Bez kodu, zakupów i zmian mapy.
+
+## 2026-12-12 — powrót do radia i rozszerzenie miejsc montażu kotwic
+
+- Źródło: użytkownik chce wrócić do radia z ID i odległościami; dopuszcza kotwice
+  wyżej na obwodzie i dodatkowe blisko dróg. Makieta prawdopodobnie drukowana 3D.
+- Dopuszczenie kotwic radiowych nad poziomem płyty aktualizuje wcześniejszy wymóg
+  czujników w planszy. Nie zmienia odrzucenia kamer nad makietą.
+- Propozycja asystenta: UWB, próba TWR 4 kotwice + 1 znacznik, porównanie do
+  6–8 kotwic i lokalnych uzupełnień. TDoA to alternatywa z synchronizacją kotwic.
+- Kalibracja i większa liczba kotwic nie zatwierdzają 1–3 mm ani pomiaru kierunku
+  na postoju. Nadal bez wyboru modułu, zakupów, kodu i zmian mapy.
+- Analiza w `docs/research/2026-12-12-localization-options.md`.

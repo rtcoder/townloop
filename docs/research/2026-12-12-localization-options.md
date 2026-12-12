@@ -208,3 +208,64 @@ rzeczywistym materiałem, jeden samochód, granica modułów i drugi nadajnik ob
 Sprawdzić identyfikację na postoju, po przestawieniu i podczas jazdy, błąd XY/kąta,
 martwe strefy, światło otoczenia oraz zabrudzenie. Bez implementacji i bez obietnicy
 1–3 mm. Aktywne emitery nie identyfikują auta bez zasilania.
+
+## 2026-12-12 — powrót do radia, podniesione i lokalne kotwice
+
+Użytkownik chce wrócić do lokalizacji radiowej z ID auta i pomiarami względem
+znanych odbiorników, dopuszczając także odwrotny kierunek transmisji. Makieta
+prawdopodobnie drukowana 3D. Dopuszcza kotwice powyżej planszy na obwodzie oraz
+dodatkowe przy drogach. To aktualizacja wcześniejszego ograniczenia montażu
+czujników w planszy; nie oznacza zgody na kamery nad makietą.
+
+Kandydat: UWB mierzące czas propagacji. Samo nadawanie ID ani RSSI zwykłego
+radia nie dostarcza precyzyjnej odległości. Dwa sposoby do porównania:
+
+- TWR: auto i kotwice wymieniają pakiety, uzyskując odległości; prostszy początek
+  próby bez wspólnej precyzyjnej podstawy czasu wszystkich kotwic. Wyniki można
+  przekazywać centrali; samochód nie musi sam wyznaczać współrzędnych.
+- Uplink TDoA: auto nadaje pakiet ID, wiele kotwic znacznikuje czas odbioru.
+  Centrala wykorzystuje różnice czasów (różnice odległości), nie bezpośrednio
+  odległość do każdej kotwicy. Mniej wymian z autem, lecz kotwice wymagają
+  precyzyjnej synchronizacji. Zwykła synchronizacja zegara Raspberry Pi nie wystarczy.
+
+Źródło: [Qorvo, Getting Back to Basics with UWB](https://www.qorvo.com/-/media/files/qorvopublic/white-papers/qorvo-getting-back-to-basics-with-ultra-wideband-uwb-white-paper.pdf).
+
+Ocena projektu: podniesienie kotwic może ograniczyć przesłonięcia; dodatkowe
+kotwice z różnych kierunków mogą poprawić geometrię i umożliwić odrzucanie złych
+odczytów. Nie należy po prostu uśredniać wszystkich odległości. Bliskość kotwicy
+nie gwarantuje lepszej pozycji; liczą się kierunki, jakość sygnału i zasięg minimalny.
+Potrzebne współrzędne XYZ anten, wysokość anteny auta i przeliczenie skośnej
+odległości na model jezdni. Nie zakładać, że dowolnie duża wysokość pomaga XY.
+
+Kalibracja obejmuje opóźnienia anten/urządzeń, współrzędne kotwic i powtarzalne
+błędy. Osobno walidować punkty nieużyte do kalibracji, obroty auta, bliskość
+innych aut i zmiany zabudowy. Wydruki bez przewodzących dodatków są korzystniejszym
+punktem wyjścia niż metalowe budynki, ale nie usuwają odbić od stołu, baterii,
+napędu i instalacji. Konkretny filament, farba i geometria wymagają próby.
+Wpływ wielodrogowości i wysokości opisuje [Decawave APS006 v1.03](https://forum.qorvo.com/uploads/short-url/bVkGY18xEsijUq0OAm6iU64JeqF.pdf).
+
+Nie zakładać 1–3 mm po dodaniu kotwic. [Qorvo DWM3001C](https://www.qorvo.com/products/p/DWM3001C)
+podaje dokładność pozycji 2D <15 cm; to specyfikacja przykładu, nie limit fizyki
+UWB ani przewidywany wynik Townloop. Błąd nawet 30 mm jest większy niż szerokość
+auta 28 mm. Dopasowanie wyniku do osi ulicy nie stanowi pomiaru rzeczywistego
+odchylenia od niej, zwłaszcza na rozjazdach i parkingach.
+
+Pojedyncza antena nie daje orientacji stojącego auta. Dwa znaczniki oddalone
+zaledwie o kilka centymetrów nie gwarantują użytecznego kąta przy centymetrowych
+błędach lokalizacji. IMU/enkodery mogą pomagać w ruchu, ale nie zapewniają same
+absolutnego kierunku po dowolnym ręcznym przestawieniu. Problem pozostaje otwarty.
+
+Propozycja asystenta: docelowo zbadać układ 6–8 kotwic na obwodzie z regulowaną
+wysokością, dodatkowe lokalne dopiero w zmierzonych słabych strefach. Pierwszy
+test: 4 kotwice + 1 znacznik w docelowo złożonym aucie, potem porównanie do
+większej liczby kotwic. Bez zakupu całej floty i bez deklaracji gabarytu modułu
+w istniejącym aucie. Najpierw test nieruchomej planszy, narożników, obrotów,
+zabudowy i wysokości kotwic; potem jazda, kilku sąsiadów i harmonogram 30 ID.
+TWR i TDoA wymagają kontroli obciążenia/kolizji; 30 ID nie dowodzi 30 sprawnych
+pętli prowadzenia. Auto po przestawieniu może być rozpoznane bez stanowiska
+rejestracji, jeśli jest zasilane i ma dostateczną widoczność radiową.
+
+Jeśli pomiary nie zamkną budżetu prowadzenia, konieczny dodatkowy pomiar/lokalne
+utrzymywanie toru albo zmiana mechaniki/skali. Nie zatwierdzamy takiej zmiany
+w imieniu użytkownika. Na tym etapie wybrano powrót do oceny radia, nie gotową
+architekturę UWB, gwarancję precyzji czy implementację.
