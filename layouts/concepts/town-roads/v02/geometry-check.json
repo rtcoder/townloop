@@ -1,0 +1,770 @@
+{
+  "layout": "town-roads-v02",
+  "date": "2026-12-12",
+  "board_mm": [
+    2800,
+    2100
+  ],
+  "assumptions": {
+    "vehicle_length_width_mm": [
+      60,
+      28
+    ],
+    "rear_overhang_mm": 17.5,
+    "front_of_rear_axle_mm": 42.5,
+    "wheelbase_mm": 34.5,
+    "moving_body_margin_mm": 3,
+    "stationary_body_margin_mm": 3,
+    "rear_axle_turn_radius_mm": 70,
+    "max_stored_pose_step_mm": 1.42711,
+    "max_stored_heading_step_deg": 1.16813,
+    "parking_arc_step_deg": 0.5,
+    "sweep_method": "convex hull of consecutive expanded bodies plus 0.03 mm buffer",
+    "pavement_numeric_tolerance_mm": 0.1,
+    "traffic_rule": "one moving vehicle per parking facility; enter only after reserving a free bay and full route; public-road conflicts serialized"
+  },
+  "summary": {
+    "buildings": 13,
+    "parking_spaces": 40,
+    "public_or_resident_spaces": 38,
+    "reserved_emergency_spaces": 2,
+    "parking_lots": 6,
+    "dedicated_entries": 6,
+    "dedicated_exits": 6,
+    "access_sweeps_on_correct_street_lane": true,
+    "stationary_cars_checked": 40,
+    "complete_movement_checks": 80,
+    "all_complete_movement_checks_pass": true,
+    "min_clearance_to_other_expanded_cars_mm": 7.717,
+    "min_clearance_to_buildings_mm": 22.949,
+    "min_building_to_paved_parking_access_mm": 17.0,
+    "road_network_topology_changed": false,
+    "original_road_axes_scale": 1.1666666666666667,
+    "traffic_simulation_run": false,
+    "physical_vehicle_measured": false,
+    "all_city_junction_turns_checked": false,
+    "simultaneous_traffic_checked": false
+  },
+  "results": [
+    {
+      "parking": "P1",
+      "bay": "01",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 28.669,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "01",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 28.669,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "02",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "02",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "03",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "03",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "04",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "04",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "05",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "05",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "06",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "06",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "07",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "07",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "08",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "08",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "09",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "09",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "10",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "10",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "11",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 32.645,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "11",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 41.698,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "12",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 22.949,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P1",
+      "bay": "12",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 22.949,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "13",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 87.353,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "13",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 50.017,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "14",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 75.384,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "14",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 50.017,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "15",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 66.97,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "15",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 50.017,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "16",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 22.97,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "16",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 22.97,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "17",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 87.353,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "17",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 50.017,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "18",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 73.268,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "18",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 50.017,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "19",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 63.768,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "19",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 50.017,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "20",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 22.97,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P2",
+      "bay": "20",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 22.97,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "21",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 134.506,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "21",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 29.175,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "22",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 111.219,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "22",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 29.175,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "23",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 96.86,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "23",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 29.175,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "24",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 91.832,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "24",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 29.175,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "25",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 70.371,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "25",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 29.175,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "26",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 34.208,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "26",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 29.175,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "27",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 27.012,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "27",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 27.012,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "28",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 27.012,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P3",
+      "bay": "28",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 27.012,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "29",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 84.301,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "29",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 40.909,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "30",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 84.301,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "30",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 40.909,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "31",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 84.301,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "31",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 40.909,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "32",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 84.301,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "32",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 40.909,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "33",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 75.213,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "33",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 40.909,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "34",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 62.044,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P4",
+      "bay": "34",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 40.909,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P5",
+      "bay": "35",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 29.612,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P5",
+      "bay": "35",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 9.877,
+      "clearance_to_buildings_mm": 51.072,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P5",
+      "bay": "36",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 29.612,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P5",
+      "bay": "36",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 94.508,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P5",
+      "bay": "37",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 29.612,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P5",
+      "bay": "37",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 138.16,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P5",
+      "bay": "38",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 29.612,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P5",
+      "bay": "38",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 7.717,
+      "clearance_to_buildings_mm": 181.925,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P6",
+      "bay": "39",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 56.174,
+      "clearance_to_buildings_mm": 35.569,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P6",
+      "bay": "39",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 56.174,
+      "clearance_to_buildings_mm": 109.801,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P6",
+      "bay": "40",
+      "movement": "entry_and_reverse_park",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 49.663,
+      "clearance_to_buildings_mm": 35.569,
+      "outside_pavement_area_mm2": 0.0
+    },
+    {
+      "parking": "P6",
+      "bay": "40",
+      "movement": "forward_unpark_and_exit",
+      "pass": true,
+      "clearance_to_other_cars_with_3mm_margin_mm": 56.174,
+      "clearance_to_buildings_mm": 44.97,
+      "outside_pavement_area_mm2": 0.0
+    }
+  ]
+}

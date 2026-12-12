@@ -2,23 +2,28 @@
 
 Aktualizacja: 2026-12-12.
 
-**Aktualny kierunek pracy: [miasteczko TR-01 — same drogi](../layouts/concepts/town-roads/v01/README.md).**
-Użytkownik zlecił syntezę trzech map: nieregularne ulice, ronda, światła,
-pierwszeństwo i jednokierunkowe łączniki, z rezerwami pod późniejsze elementy.
-Propozycja 2400 × 1800 mm: 3 ronda, 5 sygnalizacji, 3 skrzyżowania
-z pierwszeństwem, 4 wloty STOP, 4 ulice jednokierunkowe i 10 wolnych obszarów.
-Graf 15 węzłów / 24 odcinków jest silnie spójny także po każdym pojedynczym
-zamknięciu odcinka. Brak przypadkowych przecięć osi; rezerwy wnętrza około 1,13 m².
-Powstały PNG/SVG dróg i rezerw oraz JSON koncepcji. Brak budynków, parkingów,
-dojazdów i programu. Nie potwierdzono obwiedni aut, torów skrętów ani faz świateł.
-Następny krok: ocena przebiegu ulic, potem wloty i tory, następnie kolejne warstwy.
-Wcześniejsze koncepcje opisane niżej pozostają dostępne bez zmian.
+**Aktualny kierunek: [TR-02 — zabudowa, parkingi i dojazdy](../layouts/concepts/town-roads/v02/README.md).**
+Użytkownik zaakceptował zestaw obiektów i roboczą płytę **2800 × 2100 mm**,
+aby zachować 13 budynków i 40 miejsc. Dodano dwa osiedla, zakład, centrum,
+komisariat i szpital; 6 parkingów z osobnymi wjazdami i wyjazdami. Z04 wolna.
+Osie dróg TR-01 powiększono 7/6, zachowując szerokości i topologię sieci.
+Starsze mapy pozostają bez zmian. Powstały PNG/SVG oraz statyczne dane geometrii.
 
-Na prośbę użytkownika powstała wyłącznie [pisemna propozycja obiektów](plans/2026-12-12-town-buildings-proposal.md):
-dwa osiedla, zakład pracy, lokalne centrum, komisariat, mały szpital i zieleń.
-Przydział Z01–Z10, 13 brył i cel 40 stanowisk są propozycją do dyskusji,
-bez zatwierdzenia i bez sprawdzenia wspólnego rozmieszczenia. Mapy bez zmian.
-Przed nanoszeniem obiektów: uzgodnić zestaw, potem sprawdzić parkingi i dojazdy.
+Kontrola 80 pełnych manewrów (po dwa na każde stanowisko) przeszła przy
+zajętych pozostałych 39 miejscach. Założenia: auto 60 × 28 mm, R70 tylnej osi,
+obrysy aut powiększone o 3 mm; stanowiska 76 × 44 mm, alejki 140 mm.
+Wszystkie 12 dojazdów mieści obwiednię na właściwym pasie. Minimalny dodatkowy
+odstęp od innego powiększonego auta: 7,717 mm, od budynku: 22,949 mm.
+Jeden ruchomy pojazd na parking wraz z dojazdami; konflikty z ruchem ulicznym
+wymagają rezerwacji. Służby mają własne miejsca, ale wspólne dojazdy parkingów,
+bez niezależnego pasa awaryjnego. Nie ma gwarancji natychmiastowego wyjazdu.
+
+Nie potwierdzono sprzętowo R70 ani dokładności prowadzenia. Nie sprawdzono
+jeszcze wszystkich skrętów w mieście, równoczesnego ruchu i faz świateł.
+Następnie: ocena zabudowy, chodniki/przejścia oraz tory skrzyżowań i rond.
+[Pisemna propozycja](plans/2026-12-12-town-buildings-proposal.md) pozostaje
+zapisem wcześniejszego etapu; aktualne rozmieszczenie i ograniczenia są w TR-02.
+Nadal bez aplikacji, firmware, CAD i wykonywalnej mapy.
 
 Projekt jest na etapie projektowania. Przygotowano infrastrukturę repozytorium:
 instrukcje agentów, trwałą dokumentację, workflow Pages, CI i pakowanie wydań.

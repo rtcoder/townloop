@@ -1,8 +1,11 @@
 # TR-01 — pisemna propozycja obiektów
 
-Status: propozycja asystenta do dyskusji, 2026-12-12. Użytkownik poprosił
-na razie wyłącznie o propozycję pisemną. Nie zmieniono rysunków, geometrii
-ani danych mapy. Przydział stref i liczby obiektów nie są zatwierdzone.
+Status: historyczna propozycja pisemna z 2026-12-12. Użytkownik następnie
+zaakceptował zestaw i zlecił jego naniesienie, wybierając roboczą płytę
+2800 × 2100 mm. Wynik: [TR-02](../../layouts/concepts/town-roads/v02/README.md).
+Poniższy zapis zachowuje pierwotne założenia; aktualne wymiary, dojazdy i wyniki
+kontroli są w TR-02. Osobny podjazd karetki pozostał niezrealizowany:
+ma ona wydzielone stanowisko, ale wspólny dojazd parkingu szpitalnego.
 
 ## Założenie
 

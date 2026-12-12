@@ -222,3 +222,31 @@
   Bilans nocny zakłada publiczny parking centrum dostępny dla mieszkańców.
 - Szczegóły: `docs/plans/2026-12-12-town-buildings-proposal.md`. Dopiero po
   wyborze programu sprawdzić wspólne rozmieszczenie brył, dojazdów i parkingów.
+
+## 2026-12-12 — TR-02: zabudowa i sprawdzone manewry parkingowe
+
+- Źródło: użytkownik zaakceptował propozycję obiektów i polecił nanieść budynki
+  oraz parkingi, sprawdzając miejsce, wjazdy, wyjazdy i manewry; nadal bez programu.
+- Po zgłoszeniu ciasnoty 2400 × 1800 mm użytkownik jawnie wybrał **robocze
+  2800 × 2100 mm z zachowaniem pełnych 13 budynków i 40 miejsc**.
+- Propozycja rozmieszczenia TR-02: 7 budynków mieszkalnych, 2 pracy, 2 centrum,
+  komisariat i szpital. P1–P6: 12 + 8 + 8 + 6 + 4 + 2 stanowiska.
+  Z04 pozostaje rezerwą. 38 miejsc ogólnych/mieszkańców + karetka 35 i radiowóz 39.
+- Osie dróg i ich punkty kontrolne powiększono 7/6; szerokości 110/100/70 mm
+  pozostają. Topologia i kierunki TR-01 bez zmian. Starszych map nie zmieniono.
+- Parametry propozycji: auto 60 × 28 mm, R70 tylnej osi, margines 3 mm na każdym
+  aucie; stanowiska 76 × 44 mm i alejki 140 mm. Wszystkie 80 pełnych manewrów
+  przeszło przy zajętych pozostałych 39 miejscach. Dodatkowy odstęp od
+  powiększonego sąsiedniego auta minimum 7,717 mm, od budynku 22,949 mm.
+- Sześć osobnych wjazdów i wyjazdów; 12 obwiedni dojazdowych mieści się na
+  właściwych pasach ulic. Cofanie na miejsce, wyjazd przodem. Jeden ruchomy
+  pojazd na parking i jego dojazdy, rezerwacja miejsca i konfliktów na ulicy.
+- Wariant 28 aut cywilnych + 2 służbowe może nocować: 20 osiedlowych + 8 centrum
+  + 2 służbowe. To przykład przydziału, nie zatwierdzony skład floty.
+- Karetka i radiowóz mają własne stanowiska, ale wspólne dojazdy swoich parkingów;
+  brak niezależnego pasa awaryjnego. To ograniczenie względem wcześniejszego
+  pomysłu osobnego podjazdu karetki. Priorytet służb wymaga przyszłego sterowania.
+- Nie zatwierdza to fizycznego R70, tolerancji prowadzenia, skrętów w całym
+  mieście, faz świateł ani równoczesnego ruchu. Chodniki i wyposażenie do dodania.
+- Materiały: `layouts/concepts/town-roads/v02/`. JSON to statyczna dokumentacja,
+  nie działający symulator. Komponent mapy wykonywalnej nadal `planned`.

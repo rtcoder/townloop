@@ -102,12 +102,12 @@ Parkingi, organizacja ruchu i wymiary są dodatkami Townloop, nie inwentaryzacj�
 obecnego miasta. Bez skali geograficznej i bez weryfikacji fizycznych manewrów.
 Pierwsze miasto i Manhattan Grid pozostają bez zmian. Nadal tylko statyczne mapy.
 
-## Aktualna koncepcja miasteczka — najpierw sieć dróg
+## Aktualna koncepcja miasteczka — od dróg do zabudowy
 
 Użytkownik zlecił nową mapę łączącą doświadczenia trzech wcześniejszych:
 nieregularne ulice i skrzyżowania, ronda, sygnalizację, pierwszeństwo i ruch
-jednokierunkowy. **Na razie tylko drogi**, z miejscem na późniejsze osiedla,
-obiekty publiczne i parkingi; bez ich rozmieszczania i bez implementacji programu.
+jednokierunkowy. Pierwszy etap obejmował tylko drogi z rezerwami pod osiedla,
+obiekty publiczne i parkingi, bez implementacji programu.
 
 [TR-01](../layouts/concepts/town-roads/v01/README.md) to propozycja asystenta:
 2400 × 1800 mm, 3 ronda, 5 skrzyżowań ze światłami, 3 z pierwszeństwem,
@@ -115,6 +115,19 @@ obiekty publiczne i parkingi; bez ich rozmieszczania i bez implementacji program
 na płycie ma trzy odrębne korytarze zachód–wschód. Starsze mapy zachowano.
 Wymiar płyty, geometria i organizacja ruchu pozostają do oceny; test grafu
 nie zatwierdza jeszcze fizycznych skrętów ani pojemności parkingowej.
+
+Użytkownik następnie zaakceptował program 13 budynków i zlecił naniesienie
+parkingów z kontrolą dojazdów. Wybrał **robocze powiększenie do 2800 × 2100 mm**,
+zachowując pełny zestaw i 40 miejsc. [TR-02](../layouts/concepts/town-roads/v02/README.md)
+zawiera 6 parkingów, osobne wjazdy/wyjazdy, dwa osiedla, pracę, centrum,
+komisariat i szpital. Osie dróg powiększono 7/6 przy zachowaniu szerokości.
+Z04 pozostaje wolna; flota nadal 20–30 pojazdów.
+
+Próba 80 manewrów dla auta 60 × 28 mm i R70 przeszła z marginesami obrysów
+3 mm. Założenia: stanowiska 76 × 44 mm, alejki 140 mm, jeden ruchomy pojazd
+na parking wraz z dojazdami. Służby mają własne miejsca, wspólne dojazdy.
+To geometryczna propozycja, nie potwierdzenie sprzętu ani całej organizacji ruchu.
+Chodniki, pełne tory skrzyżowań, fazy świateł i program są kolejnymi etapami.
 
 ## Otwarte decyzje
 
