@@ -2,6 +2,18 @@
 
 Aktualizacja: 2026-12-12.
 
+**Nowy temat: [komunikacja auto–plansza i lokalizacja](research/2026-12-12-vehicle-board-communication.md).**
+Użytkownik ustalił centralne decyzje, wykonawcze auta z unikalnym ID, czujniki
+w planszy i samoczynne rozpoznanie po przestawieniu. Odrzucił kamery nad makietą
+oraz obowiązkową ponowną rejestrację na wydzielonym stanowisku.
+Propozycje do porównania: kodowane IR pod autem z matrycą fotodetektorów albo
+aktywny znacznik magnetyczny. Rekomendacja asystenta: najpierw próba wykonalności
+IR na próbce nawierzchni; wybór materiału/technologii jeszcze niezatwierdzony.
+Kandydat komunikacji: BLE, dwie bramki po 15 aut; wydajność niezmierzona.
+Nie potwierdzono dokładności 3 mm, pokrycia całej planszy, identyfikacji
+wyłączonych aut ani gabarytu dodatkowych nadajników. Bez zmian mapy i bez kodu.
+
+
 **Aktualny kierunek: [TR-02 — zabudowa, parkingi i dojazdy](../layouts/concepts/town-roads/v02/README.md).**
 Użytkownik zaakceptował zestaw obiektów i roboczą płytę **2800 × 2100 mm**,
 aby zachować 13 budynków i 40 miejsc. Dodano dwa osiedla, zakład, centrum,

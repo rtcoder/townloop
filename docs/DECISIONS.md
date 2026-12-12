@@ -250,3 +250,28 @@
   mieście, faz świateł ani równoczesnego ruchu. Chodniki i wyposażenie do dodania.
 - Materiały: `layouts/concepts/town-roads/v02/`. JSON to statyczna dokumentacja,
   nie działający symulator. Komponent mapy wykonywalnej nadal `planned`.
+
+## 2026-12-12 — centralne sterowanie, ID i czujniki w planszy
+
+- Źródło: użytkownik polecił opracować komunikację; auto ma przyjmować i wykonywać
+  polecenia, plansza znać położenie każdego auta i zarządzać ruchem. Każde auto
+  ma unikalne ID. Nie zlecono implementacji programu.
+- Doprecyzowanie użytkownika: czujniki w planszy; odrzucono kamery nad makietą
+  ze znacznikami na dachach. Następnie odrzucono obowiązkowe stanowisko rejestracji
+  po ręcznym przestawieniu lub utracie śladu: ID ma być rozpoznawane automatycznie
+  w dowolnym miejscu. To wymagania, nie deklaracja osiągniętej wykonalności.
+- Z tego powodu pasywne magnesy i przypisywanie ID wyłącznie przez ciągłość śladu
+  nie wystarczają. RFID/NFC tylko w punktach nie zapewnia pełnej pozycji i orientacji.
+- Propozycja asystenta do próby: kodowane emitery IR przód/tył pod autem,
+  analogowa matryca fotodetektorów w planszy i nawierzchnia przepuszczająca IR.
+  Alternatywa: aktywny znacznik magnetyczny/indukcyjny; cewki i ich gabaryty do badań.
+  Żadnego wariantu pomiaru ani materiału nawierzchni użytkownik jeszcze nie wybrał.
+- Propozycja łączności: BLE, dwie bramki centralne po 15 aut, kandydat ANNA-B112
+  w samochodzie. Bez gwarancji wydajności, gotowego firmware, pinoutu i BOM.
+- Auto pozostaje wykonawcą: potwierdzenia, telemetria i lokalny watchdog są
+  proponowaną warstwą wykonania; trasy i pętla pozycji należą do planszy.
+- Nie utożsamiać ACK, adresu radiowego ani pozycji zadanej z fizycznym pomiarem.
+  Aktywny znacznik bez zasilania nie zapewnia odczytu ID; pomiar niepewny blokuje ruch.
+- Analiza i ograniczenia: `docs/research/2026-12-12-vehicle-board-communication.md`.
+  Wymagany test próbki, kilku aut i docelowego obciążenia, zanim zatwierdzimy
+  dokładność, rozstaw czujników, pełne pokrycie oraz zakupy całej floty.

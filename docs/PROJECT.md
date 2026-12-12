@@ -24,6 +24,10 @@ nie zastępuje ona pierwszego miasteczka.
 - Wersja fizyczna obejmuje ruch samochodów, światła uliczne i oświetlenie domów.
 - Napęd i aktywny skręt znajdują się w każdym aucie (decyzja 2026-12-09).
   Konkretna mechanika, lokalizacja i łączność pozostają do doboru.
+- Decyzja 2026-12-12: centralne zarządzanie ruchem; każde auto ma unikalne ID
+  i wykonuje polecenia. Lokalizacja ma pochodzić z czujników w planszy,
+  bez kamer nad makietą. Plansza ma samoczynnie odzyskiwać ID po przestawieniu
+  auta, bez obowiązkowego stanowiska rejestracji. Technologia pomiaru otwarta.
 - Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
   Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
 - Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach
@@ -48,6 +52,13 @@ Najpierw jeden samochód i skrzyżowanie, potem cała flota i rytm dnia,
 następnie objazdy oraz obsługa kolizji. Przed produkcją makiety potrzebny jest
 fizyczny prototyp jednego samochodu z zakrętem, zatrzymaniem i pomiarem położenia.
 Fizyczne kolizje można odwzorować logiczną blokadą i zatrzymaniem aut.
+
+[Analiza komunikacji auto–plansza](research/2026-12-12-vehicle-board-communication.md)
+oddziela radio, fizyczne ID i pomiar pozycji. Kandydaci asystenta: kodowane
+nadajniki IR pod autami i fotodetektory w planszy albo aktywne znaczniki magnetyczne;
+BLE z dwiema bramkami dla floty. To propozycje do próby, nie zatwierdzone części.
+Samo RFID na skrzyżowaniach i pasywne magnesy z podtrzymywaniem śladu nie
+spełniają automatycznego rozpoznania po przestawieniu w dowolne miejsce.
 
 ## Robocze wymiary — propozycja wariantu 04
 
