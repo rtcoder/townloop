@@ -14,6 +14,12 @@ dojazdów i programu. Nie potwierdzono obwiedni aut, torów skrętów ani faz ś
 Następny krok: ocena przebiegu ulic, potem wloty i tory, następnie kolejne warstwy.
 Wcześniejsze koncepcje opisane niżej pozostają dostępne bez zmian.
 
+Na prośbę użytkownika powstała wyłącznie [pisemna propozycja obiektów](plans/2026-12-12-town-buildings-proposal.md):
+dwa osiedla, zakład pracy, lokalne centrum, komisariat, mały szpital i zieleń.
+Przydział Z01–Z10, 13 brył i cel 40 stanowisk są propozycją do dyskusji,
+bez zatwierdzenia i bez sprawdzenia wspólnego rozmieszczenia. Mapy bez zmian.
+Przed nanoszeniem obiektów: uzgodnić zestaw, potem sprawdzić parkingi i dojazdy.
+
 Projekt jest na etapie projektowania. Przygotowano infrastrukturę repozytorium:
 instrukcje agentów, trwałą dokumentację, workflow Pages, CI i pakowanie wydań.
 Testy lokalne obejmują sumy kontrolne, odtwarzalność paczki, pomijanie lokalnych

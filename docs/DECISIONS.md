@@ -209,3 +209,16 @@
   parkingów. Dojazdy, manewry i postój całej floty 20–30 aut do zaprojektowania.
 - Starszych map nie zmieniono. Materiały w `layouts/concepts/town-roads/v01/`.
   Nadal bez aplikacji, firmware, zabudowy i mapy wykonywalnej w wydaniu.
+
+## 2026-12-12 — pisemna propozycja zabudowy TR-01
+
+- Użytkownik poprosił na razie o pisemną propozycję obiektów; nie zlecił
+  ich nanoszenia na mapę. Rysunki, geometria i dane TR-01 pozostają bez zmian.
+- Propozycja asystenta: dwa osiedla, zakład pracy, urząd z biblioteką, pawilon
+  usługowy, komisariat, mały szpital z przychodnią i zieleń. Razem 13 brył.
+- Z04 pozostawić jako rezerwę; remiza albo przedszkole są opcjami na później.
+- Cel 40 miejsc oraz skład 28 aut cywilnych + radiowóz + karetka dla wariantu
+  30 aut są propozycjami, nie zatwierdzonymi wymaganiami ani wynikiem pomiarów.
+  Bilans nocny zakłada publiczny parking centrum dostępny dla mieszkańców.
+- Szczegóły: `docs/plans/2026-12-12-town-buildings-proposal.md`. Dopiero po
+  wyborze programu sprawdzić wspólne rozmieszczenie brył, dojazdów i parkingów.
