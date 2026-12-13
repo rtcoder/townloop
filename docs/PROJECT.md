@@ -19,6 +19,8 @@ nie zastępuje ona pierwszego miasteczka.
   pozostałe mogą parkować. Mieszkańcy mają rytm dnia i dojeżdżają do pracy.
 - Mapa ma zapewniać postój całej floty, także 30 aut, oraz osobną przestrzeń
   do manewrowania i wyjazdu bez stałego zastawiania się samochodów.
+  Wyjątek wybrany 2026-12-13: nowy wariant CT-01 na płycie 1 × 1 m ma roboczo
+  20 aut i miejsca dla wszystkich; priorytetem są miasteczko i alternatywne trasy.
 - Wybór najkrótszej lub najszybszej drogi zależnie od ruchu i świateł.
 - Kolizje uruchamiają reakcję policji i obsługę zdarzenia, w tym mandat.
 - Wersja fizyczna obejmuje ruch samochodów, światła uliczne i oświetlenie domów.
@@ -164,6 +166,22 @@ Próba 80 manewrów dla auta 60 × 28 mm i R70 przeszła z marginesami obrysów
 na parking wraz z dojazdami. Służby mają własne miejsca, wspólne dojazdy.
 To geometryczna propozycja, nie potwierdzenie sprzętu ani całej organizacji ruchu.
 Chodniki, pełne tory skrzyżowań, fazy świateł i program są kolejnymi etapami.
+
+## Nowy wariant kompaktowy — 1 × 1 m
+
+Użytkownik zlecił ponowne przemyślenie miasta na płycie 1000 × 1000 mm.
+Wybrał miasteczko i trasy, **roboczo 20 aut z miejscami dla wszystkich** oraz
+mniej parkingów. Auta pozostają 60 × 28 × 25 mm. Nie pomniejszamy istniejącej
+mapy wraz z szerokościami jezdni; wcześniejsze warianty zachowujemy.
+
+[CT-01](../layouts/concepts/compact-town/v01/README.md) to propozycja asystenta:
+osiem budynków, dwa parkingi po 10 miejsc, jednokierunkowa pętla i dwa skróty,
+rondo Ø210 mm, jedno skrzyżowanie z sygnalizacją. Ulice 70 mm, miejsca 76 × 44 mm,
+alejki 140 mm. Sprawdzono obrysy i kierunki połączeń; pełne manewry nie są
+zweryfikowane. Dokładnie 20 miejsc wymaga koordynacji wyjazdów przy pełnym
+postoju. Układ i podział 18 aut ogólnych + 2 służbowe pozostają do oceny.
+Nowa powierzchnia poprawia teoretyczną gęstość pikseli kamery, ale nie potwierdza
+celu 1–3 mm ani wyboru lokalizacji. Nadal projektujemy mapę, bez programu.
 
 ## Otwarte decyzje
 

@@ -7,6 +7,7 @@ Najpierw symulacja webowa, potem fizyczna makieta około 1 × 1 m.
 **Etap: projektowanie i infrastruktura.** Aplikacja i firmware jeszcze nie istnieją.
 
 - [Opis projektu](docs/PROJECT.md)
+- [Nowa koncepcja 1 × 1 m: CT-01, 20 aut](layouts/concepts/compact-town/v01/README.md)
 - [Decyzje](docs/DECISIONS.md) i [stan prac](docs/STATUS.md)
 - [Instrukcje dla agentów](AGENTS.md)
 - [Propozycje skilli](docs/SKILLS.md)

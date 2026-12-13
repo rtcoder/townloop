@@ -2,7 +2,17 @@
 
 Aktualizacja: 2026-12-13.
 
-**Aktualny temat: [lokalizacja do 1000 zł i prędkości](research/2026-12-13-localization-budget-and-speeds.md).**
+**Aktualny temat: [CT-01 — nowa dzielnica 1 × 1 m](../layouts/concepts/compact-town/v01/README.md).**
+Użytkownik wybrał miasteczko i trasy, roboczo 20 aut 60 × 28 mm,
+miejsca dla wszystkich i mniej parkingów. Powstała osobna propozycja PNG/SVG:
+jednokierunkowa pętla, dwa skróty, rondo, jedno skrzyżowanie z sygnalizacją,
+osiem budynków i dwa parkingi po 10 miejsc. Wcześniejsze mapy zachowano.
+Sprawdzono statyczne obrysy i graf kierunków; pełne tory parkowania i skrętów
+niezweryfikowane. 20 miejsc nie daje zapasu przy postoju całej floty.
+Następnie: ocena układu, weryfikacja manewrów, dopiero później wyposażenie.
+Nie powstała aplikacja ani firmware; kamera i zakupy nadal niezatwierdzone.
+
+**Poprzedni temat: [lokalizacja do 1000 zł i prędkości](research/2026-12-13-localization-budget-and-speeds.md).**
 Użytkownik dopuścił czujniki na samochodach, ale odrzucił Lighthouse jako za drogi.
 Budżet 1000 PLN dotyczy lokalizacji całej floty 30 aut, bez napędu, akumulatorów
 i makiety. Brak potwierdzonego zestawu bez kamer z dokładnością 1–3 mm w tej kwocie.

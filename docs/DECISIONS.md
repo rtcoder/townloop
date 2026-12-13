@@ -418,3 +418,18 @@
   jakości; 4K wejścia grabbera nie musi oznaczać przechwytywania w 4K.
 - Obliczenia pełnego kadru i ograniczenia 30 fps dopisano do dokumentu budżetu
   i prędkości. Cel 1–3 mm nadal niepotwierdzony sprzętowo.
+
+## 2026-12-13 — osobna makieta 1 × 1 m i roboczo 20 aut
+
+- Źródło: użytkownik poprosił o przemyślenie miasta na płycie 1 × 1 m,
+  następnie wybrał „Miasteczko i trasy: roboczo 20 aut, miejsca dla wszystkich,
+  mniej parkingów”. Auta nadal 60 × 28 × 25 mm; starsze mapy zachowano.
+- Propozycja asystenta CT-01: osiem budynków, dwa parkingi po 10 miejsc,
+  jednokierunkowa pętla i dwa skróty, rondo Ø210 mm, jedno skrzyżowanie
+  z sygnalizacją. To szkic do oceny, nie zatwierdzona geometria wykonawcza.
+- Sprawdzono obrysy, pojemność statyczną i graf kierunków. Pełne manewry
+  nowej mapy nie są zweryfikowane; dotychczasowe próby TR-02 nie wystarczają.
+  Brak dodatkowych miejsc przy pełnym postoju wymaga koordynacji wyjazdów.
+- Dokumentacja: `layouts/concepts/compact-town/v01/README.md`, PNG/SVG,
+  geometria i ograniczony raport kontroli. Bez aplikacji, firmware i zakupów.
+  Mniejsza płyta nie oznacza zatwierdzenia kamer ani potwierdzenia 1–3 mm.

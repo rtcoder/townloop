@@ -1,0 +1,86 @@
+{
+  "scope": "Static footprints and directed topology only. Not a complete swept-path or physical validation.",
+  "board_mm": [
+    1000,
+    1000
+  ],
+  "fleet": 20,
+  "parking_bays": 20,
+  "buildings": 8,
+  "building_minimum_clearance_to_pavement_mm": {
+    "D1": 15.0,
+    "D2": 15.0,
+    "D3": 15.0,
+    "D4": 15.0,
+    "W": 18.842,
+    "S": 34.648,
+    "H": 27.231,
+    "K": 18.842
+  },
+  "parked_car_to_bay_edge_mm": 8,
+  "assumed_sweep_margin_mm": 3,
+  "parking_modules_area_m2": 0.24528,
+  "road_bounds_inside_board": true,
+  "buildings_clear_of_pavement": true,
+  "parked_cars_inside_bays": true,
+  "directed_network_strongly_connected": true,
+  "central_curve_sampled_min_radius_mm": 273.37,
+  "isolated_roundabout_rear_axle_radius_mm": 70,
+  "isolated_roundabout_expanded_vehicle_outer_radius_mm": 98.18,
+  "isolated_roundabout_outer_clearance_mm": 6.82,
+  "isolated_roundabout_inner_clearance_mm": 13,
+  "isolated_outer_loop_outer_clearance_mm": 11.119,
+  "unverified": [
+    "parking manoeuvres in this layout",
+    "roundabout entries/exits",
+    "junction turns",
+    "traffic signal phases",
+    "sidewalks and pedestrian access",
+    "signpost clearances",
+    "physical turning radius and localisation accuracy"
+  ],
+  "graph_nodes": {
+    "A": [
+      "C",
+      "RN"
+    ],
+    "C": [
+      "B",
+      "F"
+    ],
+    "B": [
+      "D"
+    ],
+    "D": [
+      "A"
+    ],
+    "F": [
+      "RE",
+      "P2"
+    ],
+    "RE": [
+      "RN"
+    ],
+    "RN": [
+      "RW"
+    ],
+    "RW": [
+      "RS",
+      "E"
+    ],
+    "RS": [
+      "RE",
+      "B"
+    ],
+    "E": [
+      "D",
+      "P1"
+    ],
+    "P1": [
+      "B"
+    ],
+    "P2": [
+      "B"
+    ]
+  }
+}
