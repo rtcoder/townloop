@@ -408,3 +408,13 @@
   hamowania nadal wymagają pomiaru; mniejsza prędkość nie usuwa stałego błędu XY.
 - Wyniki: `docs/research/2026-12-13-localization-budget-and-speeds.md`.
   Bez kodu, zakupów i zmian mapy.
+
+## 2026-12-13 — ocena propozycji kamerowej z załączonej rozmowy
+
+- Użytkownik poprosił o opinię; wypowiedzi osób na zrzucie nie są przyjętymi
+  wymaganiami. Nie zatwierdzono kamery, grabbera HDMI ani implementacji.
+- Ocena asystenta: AprilTag zamiast trenowanego detektora aut, preferowany widok
+  z góry, dobór według rzeczywistego trybu wideo i opóźnienia. HDMI nie gwarantuje
+  jakości; 4K wejścia grabbera nie musi oznaczać przechwytywania w 4K.
+- Obliczenia pełnego kadru i ograniczenia 30 fps dopisano do dokumentu budżetu
+  i prędkości. Cel 1–3 mm nadal niepotwierdzony sprzętowo.

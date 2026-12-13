@@ -10,6 +10,10 @@ Tania kamera z nadrukami to propozycja do ponownego rozważenia, nie zgoda użyt
 Obliczono propozycję prędkości: parking 10–15, łuki 20–30, ulice 40 mm/s;
 60 mm/s na prostych dopiero po pomiarach. Pierwsze próby: 20 mm/s.
 Opóźnienie, hamowanie i płynność wolnej jazdy niezmierzone. Bez kodu i zmian mapy.
+Oceniono rozmowę ze zrzutu: nadruki AprilTag są kandydatem; HDMI nie jest
+automatycznie lepsze od CSI/USB. Pełny kadr 4K daje idealnie około 0,97 mm/piksel
+i 25 pikseli dla tagu 24 mm, co nie potwierdza 1–3 mm. Kamera z góry preferowana
+ze względu na widoczność. Brak decyzji zakupowej; szczegóły w tym samym dokumencie.
 
 **Poprzednie badanie: [lokalizacja bez kamer — dokładność](research/2026-12-13-camera-free-precision-localization.md).**
 VIPER: 0,38 mm RMS na osiach w określonej konfiguracji i obszarze, ale przewodowo.

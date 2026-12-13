@@ -108,3 +108,44 @@ nawet niski residual wymaga porównania pozycji z niezależnym wzorcem.
 [Opis kalibracji](https://www.bitcraze.io/documentation/repository/crazyflie-lib-python/master/functional-areas/lighthouse/).
 
 Bez programowania, zmian mapy, zakupów i pomiarów sprzętowych.
+
+## Ocena rozmowy ze zrzutu — kamera, znaczniki i HDMI
+
+Użytkownik poprosił o opinię o załączonej rozmowie. Wypowiedzi jej uczestników
+nie są nowymi wymaganiami projektu ani zgodą na zakup lub implementację.
+
+- Kod na dachu jest właściwym kierunkiem do próby: AprilTag daje ID oraz dane
+  do wyznaczania pozycji i orientacji. Nie potrzeba trenowania modelu AI ani
+  czterech elektronicznych czujników na auto. Potrzebne są widoczne narożniki
+  znacznika i kalibracja; układ tag–nadwozie musi być znany.
+  [AprilTag, dokumentacja projektu](https://github.com/AprilRobotics/apriltag).
+- Ogólna ocena „kamery do Raspberry Pi są słabe” jest nieuzasadniona. Liczy się
+  konkretny sensor, obiektyw i tryb odczytu. Oficjalne modele obejmują 12 MP
+  Camera Module 3 oraz kamerę global shutter. Camera Module 3 ma m.in. tryb
+  2304 × 1296 przy 56 fps; to nie 12 MP przy tej samej częstotliwości.
+  [Porównanie producenta](https://www.raspberrypi.com/documentation/accessories/camera.html).
+- HDMI + grabber może mieć sens przy już posiadanej kamerze z odpowiednim
+  wyjściem. Nie daje automatycznie lepszego pomiaru niż CSI/USB. Trzeba sprawdzić
+  rzeczywisty format przechwytywania, kompresję, kolejki i opóźnienie całego toru.
+  Przykładowy [adapter Waveshare](https://www.waveshare.com/wiki/HDMI_to_USB_Adapter)
+  przyjmuje 4K, ale oddaje maksymalnie 1080p. Nie wszystkie grabbery mają ten limit.
+- Jedna kamera 4K UHD nad całą płytą 2800 × 2100 mm, bez przechyłu i marginesu:
+  pionowy wymiar planszy zajmuje 2160 pikseli, więc skala wynosi 0,972 mm/piksel.
+  Idealny znacznik szerokości 24 mm ma około 24,7 pikseli; w Full HD około 12,3.
+  To rachunek geometrii obrazu, nie dokładność lokalizacji ani gwarancja detekcji.
+  Margines kadru, białe obrzeże wydruku i perspektywa pogarszają wykorzystanie pikseli.
+  4K jest sensownym kandydatem do próby pełnej planszy; nie potwierdza jeszcze 1–3 mm.
+- Kamera z boku jest możliwa, ale zwiększa zasłanianie przez budynki, skrót
+  perspektywiczny i wrażliwość na wysokość dachu. Rekomendacja asystenta: wysoko,
+  możliwie blisko widoku z góry; uwzględnić płaszczyznę tagów, nie tylko jezdni.
+- Przy 40 mm/s i 30 fps przemieszczenie między klatkami wynosi 1,33 mm.
+  100 ms wieku pomiaru to jednak 4 mm przebytej drogi. 30 fps detekcji 30 tagów
+  na nieznanym modelu Pi wymaga pomiaru. Prędkość liczyć z pozycji i znaczników
+  czasu ekspozycji, z filtrowaniem; kierunek nadwozia brać z tagu także na postoju
+  i przy cofaniu, nie wyłącznie z kierunku ruchu.
+
+Proponowany przepływ: obraz → detekcja ID/narożników → kalibracja i XY/kąt
+→ śledzenie/prędkość/jakość → centralne reguły ruchu → polecenia radiowe.
+Ostrość i ekspozycję po ustawieniu należy kontrolować tak, aby nie zmieniały
+geometrii lub czytelności obrazu w czasie. Pełne rozpoznanie po przestawieniu
+wymaga widocznego tagu. Brak wyboru kamery i brak zmiany wymogu dokładności.
