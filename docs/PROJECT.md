@@ -41,8 +41,13 @@ nie zastępuje ona pierwszego miasteczka.
   Kolejne zlecenie: [lokalizacja bez kamer z priorytetem dokładności](research/2026-12-13-camera-free-precision-localization.md).
   Porównano profesjonalne EM, Lighthouse, radar, PSD, UWB, ultradźwięki i metrologię.
   Nie potwierdzono gotowego systemu 1–3 mm dla 30 aut; brak nowego wyboru technologii.
+  Aktualizacja 2026-12-13: użytkownik **dopuścił czujniki na autach**, a następnie
+  odrzucił Lighthouse ze względu na koszt. Budżet całej lokalizacji 30 aut wynosi
+  **1000 PLN**, bez napędu, akumulatorów i makiety. Kamery nie zostały ponownie
+  zatwierdzone. [Budżet i robocze prędkości](research/2026-12-13-localization-budget-and-speeds.md).
 - Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
-  Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
+  Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet poza
+  lokalizacją pozostaje nieustalony.
 - Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach
   nad wersją fizyczną.
 - GitHub Pages publikuje się po pushu do `main`. Push tagu tworzy release

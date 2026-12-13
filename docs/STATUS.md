@@ -2,13 +2,22 @@
 
 Aktualizacja: 2026-12-13.
 
-**Najnowsze badanie: [lokalizacja bez kamer — dokładność](research/2026-12-13-camera-free-precision-localization.md).**
+**Aktualny temat: [lokalizacja do 1000 zł i prędkości](research/2026-12-13-localization-budget-and-speeds.md).**
+Użytkownik dopuścił czujniki na samochodach, ale odrzucił Lighthouse jako za drogi.
+Budżet 1000 PLN dotyczy lokalizacji całej floty 30 aut, bez napędu, akumulatorów
+i makiety. Brak potwierdzonego zestawu bez kamer z dokładnością 1–3 mm w tej kwocie.
+Tania kamera z nadrukami to propozycja do ponownego rozważenia, nie zgoda użytkownika.
+Obliczono propozycję prędkości: parking 10–15, łuki 20–30, ulice 40 mm/s;
+60 mm/s na prostych dopiero po pomiarach. Pierwsze próby: 20 mm/s.
+Opóźnienie, hamowanie i płynność wolnej jazdy niezmierzone. Bez kodu i zmian mapy.
+
+**Poprzednie badanie: [lokalizacja bez kamer — dokładność](research/2026-12-13-camera-free-precision-localization.md).**
 VIPER: 0,38 mm RMS na osiach w określonej konfiguracji i obszarze, ale przewodowo.
 Lighthouse rozróżnia jitter poniżej milimetra od centymetrowego błędu pozycji;
 Hawkeye osiąga milimetry w pomiarze odległości, lecz test 100 tagów ma medianę
 błędu 3D 19,9 mm. PSD wymaga własnego toru i kalibracji. Żadne z tych źródeł
 nie dowodzi 1–3 mm dla całej naszej floty. Brak wyboru, kodu i zmian mapy.
-Proponowana próba Lighthouse wymaga dopuszczenia czujników na samochodzie.
+Później dopuszczono czujniki na samochodzie, ale Lighthouse odrzucono kosztowo.
 
 **Poprzednie badanie: [narzędzia do dokładnego śledzenia optycznego](research/2026-12-13-optical-tracking-tools.md).**
 Przegląd producentów: OptiTrack PrimeX 41/Motive, Vicon Vero oraz własny układ
@@ -26,7 +35,7 @@ rozdzielczość, wysokość dachu, zasłanianie i opóźnienia. Asystent rekomen
 próbę optyki, jeśli użytkownik dopuści stelaż i nadruki. Brak sprzętowego wyniku
 1–3 mm, wyboru kamer, kodu i zmian mapy.
 
-**Najnowsza propozycja użytkownika: dwa znaczniki UWB na auto i 16 kotwic.**
+**Wcześniejsza propozycja użytkownika: dwa znaczniki UWB na auto i 16 kotwic.**
 `{uid}-front` / `{uid}-back` nieco nad dachem; osiem kotwic na krawędziach,
 osiem na budynkach, sygnalizacji i latarniach. [Ocena](research/2026-12-12-localization-options.md)
 obejmuje krótki rozstaw i obciążenie 60 znaczników. Para umożliwia pomiar kierunku

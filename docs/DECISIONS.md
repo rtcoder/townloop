@@ -393,3 +393,18 @@
   Nie przywrócono odrzuconego ML-01 ani nie zatwierdzono zmiany architektury.
 - Dokument: `docs/research/2026-12-13-camera-free-precision-localization.md`.
   Bez kodu, zakupów, kontaktu z dostawcami i zmian mapy.
+
+## 2026-12-13 — czujniki na autach, odrzucenie Lighthouse i budżet 1000 PLN
+
+- Użytkownik dopuścił czujniki na autach podczas rozwijania Lighthouse.
+  Centralne planowanie i unikalne ID pozostają wymaganiami.
+- Następnie odrzucił Lighthouse ze względu na koszt i ustalił budżet 1000 PLN
+  na lokalizację całych 30 aut, bez napędu, akumulatorów i makiety.
+- Nie zatwierdzono powrotu do kamer ani innej technologii. Kamera z nadrukami
+  pozostaje propozycją asystenta do oceny w nowym budżecie.
+- Na prośbę użytkownika obliczono robocze prędkości: parking 10–15 mm/s,
+  łuki 20–30 mm/s, ulice 40 mm/s, warunkowo proste 60 mm/s. To propozycje,
+  a nie zmierzone limity; pierwsze próby 20 mm/s. Niepewność lokalizacji i droga
+  hamowania nadal wymagają pomiaru; mniejsza prędkość nie usuwa stałego błędu XY.
+- Wyniki: `docs/research/2026-12-13-localization-budget-and-speeds.md`.
+  Bez kodu, zakupów i zmian mapy.
