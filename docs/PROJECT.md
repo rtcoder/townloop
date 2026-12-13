@@ -36,6 +36,8 @@ nie zastępuje ona pierwszego miasteczka.
   sygnalizacji, latarniach). Wariant do weryfikacji, dokładność niepotwierdzona.
   Następnie użytkownik zlecił [ponowną analizę kamer nad makietą](research/2026-12-12-overhead-camera-localization.md);
   nie zatwierdził jeszcze zmiany wcześniejszego ograniczenia ani rezygnacji z UWB.
+  [Przegląd narzędzi optycznych z 2026-12-13](research/2026-12-13-optical-tracking-tools.md)
+  porównuje gotowe systemy oraz kamery przemysłowe; brak wyboru i zakupów.
 - Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
   Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
 - Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach

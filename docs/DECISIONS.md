@@ -365,3 +365,17 @@
   dokładności 1–3 mm. Zakrytego znacznika nie da się wiarygodnie odczytać.
 - Dokument: `docs/research/2026-12-12-overhead-camera-localization.md`.
   Bez kodu, zakupów i zmian mapy. Poprzedni wariant UWB pozostaje udokumentowany.
+
+## 2026-12-13 — przegląd narzędzi do dokładnej lokalizacji kamerami
+
+- Użytkownik zlecił wyszukanie w internecie narzędzi dających najlepszą dokładność;
+  w kontekście ostatniej rozmowy zbadano kamery, optykę i oprogramowanie śledzenia.
+- Gotowe systemy: OptiTrack PrimeX 41/Motive i Vicon; kandydat własny: Basler
+  a2A4096-30umPRO, Kowa LM12FC24M, AprilTag 3 i OpenCV/ChArUco. To rekomendacje
+  asystenta do oceny, nie wybór użytkownika. Nie porównywać różnych metryk błędu
+  jako identycznych i nie uznawać mm/piksel za dokładność systemu.
+- Cena katalogowa czterech par Basler/Kowa wynosi 8528 EUR netto bez reszty systemu;
+  gotowe systemy wymagają wyceny. Żadna oferta nie potwierdza jeszcze całego zadania
+  z 30 autami, ich ID, orientacją i zapasem prowadzenia. Nie wykonano zakupów,
+  kontaktu z dostawcami, implementacji ani zmian mapy.
+- Dokument: `docs/research/2026-12-13-optical-tracking-tools.md`.
