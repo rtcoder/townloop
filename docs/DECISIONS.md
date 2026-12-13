@@ -476,3 +476,22 @@
   włączania na właściwy pas, skrzyżowań, mijania na łukach ani faz świateł.
 - Wyniki w `layouts/concepts/compact-town/v03/README.md`, PNG/SVG, geometrii,
   raporcie i lokalnych torach parkowania. Starsze mapy zachowano bez zmian.
+
+## 2026-12-13 — CT-04: kontrola pełnych dojazdów i skrętów
+
+- Źródło: użytkownik zaakceptował charakter CT-03 i zlecił kontrolę dojazdów,
+  skrzyżowań oraz rond z korektami ciasnych miejsc, nadal bez programowania.
+- Przyjęty model pozostaje 60 × 28 mm, R70 tylnej osi i margines 3 mm.
+  P1 przesunięto o 20 mm wstecz wzdłuż alejki i usunięto początkowy odcinek
+  24 mm; zachowano zatoki i 100 mm za ostatnim miejscem. Poprawiono osiem
+  dojazdów i dodano około 155 cm² ulicznej nawierzchni. Ronda i budynki bez zmiany.
+- Po ponownym odczycie danych przeszło 95 torów: 30 pełnych manewrów
+  parkingowych, 24 połączenia ulic, 18 relacji rond i 23 tory pasów. Sprawdzono
+  postoje przed ulicą, brak kolizji z innymi zaparkowanymi autami oraz mijanie
+  poza obszarami podejść. 24 połączenia obejmują też 9 przejść między łukami.
+- Proponowana organizacja: parkingi tylko z prawymi skrętami, zawracanie
+  na rondach, rezerwacja przecinających się obwiedni, wspólne rezerwacje
+  przy krótkich S08/S13. Nie zatwierdza to równoczesnej jazdy po wszystkich torach.
+- Ograniczenia: założenia mechaniczne niezmierzone, brak dynamiki, oceny
+  kolejek i faz świateł. Wynik w `layouts/concepts/compact-town/v04/README.md`,
+  PNG/SVG, geometrii, torach i raportach. Bez aplikacji/firmware, starsze mapy zachowano.

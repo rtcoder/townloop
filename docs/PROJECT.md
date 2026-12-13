@@ -215,6 +215,19 @@ Geometria pozostaje propozycją do oceny. Sprawdzono 30 lokalnych manewrów
 parkingowych, obrysy i graf; nie pełne tory dojazdów i skrzyżowań. Flota 20
 nie mieści się w całości na 15 stanowiskach. Starsze mapy zachowano, bez programu.
 
+### CT-04 — dojazdy i skręty po kontroli obwiedni
+
+Użytkownik zlecił kontrolę pełnych dojazdów, skrzyżowań i rond oraz korekty
+ciasnych miejsc. [CT-04](../layouts/concepts/compact-town/v04/README.md) zachowuje
+gabaryt, 15 stanowisk i 9 budynków. Przesunięto P1 o 20 mm, usunięto jego
+początkowy odcinek 24 mm, poprawiono osiem dojazdów i lokalnie poszerzono ulice.
+Sprawdzono 30 pełnych manewrów parkowania, 24 połączenia ulic, 18 relacji rond
+i 23 tory pasów; wynik ponownie potwierdzono z zapisanych danych. Model zakłada
+R70 i margines 3 mm. Wjazdy i wyjazdy parkingowe tylko w prawo; rondo umożliwia
+zawracanie. Kolidujące manewry trzeba rezerwować, a krótkich S08/S13 nie używać
+do oczekiwania. Nadal brak próby fizycznej, dynamiki, faz świateł i wyposażenia.
+To projekt geometryczny, bez aplikacji i firmware, nie gotowa makieta do produkcji.
+
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?

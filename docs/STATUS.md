@@ -2,7 +2,21 @@
 
 Aktualizacja: 2026-12-13.
 
-**Aktualna mapa: [CT-03 — charakter TR-02 na 1,2 × 1,2 m](../layouts/concepts/compact-town/v03/README.md).**
+**Aktualna mapa: [CT-04 — pełne tory dojazdów, skrętów i rond](../layouts/concepts/compact-town/v04/README.md).**
+Na polecenie użytkownika sprawdzono model auta 60 × 28 mm, R70 tylnej osi,
+margines 3 mm. Poprawiono osiem dojazdów, przesunięto P1 o 20 mm i usunięto
+jego początkową rezerwę 24 mm, dodano około 155 cm² nawierzchni ulicznej.
+Zachowano płytę 1200 × 1200 mm, 15 miejsc, 9 budynków i oba ronda Ø210 mm.
+Ponowny odczyt potwierdził 95 torów: 30 pełnych manewrów parkowania,
+24 połączenia ulic (15 relacji skrzyżowań i 9 połączeń łuków), 18 relacji rond,
+23 tory pasów. Wyznaczono postoje STOP poza ulicą i sprawdzono mijanie poza
+obszarami podejść. Wjazdy/wyjazdy parkingowe tylko w prawo; zawracanie na rondach.
+Kolizyjne obwiednie wymagają rezerwacji, krótkie S08/S13 wspólnej rezerwacji
+sąsiednich obszarów. Wynik geometryczny nie potwierdza dynamiki ani prototypu.
+Następnie: próba fizyczna skrętu/śledzenia, fazy ruchu i kolejki, wyposażenie.
+Bez aplikacji i firmware; wcześniejsze mapy zachowano.
+
+**Poprzednia mapa: [CT-03 — charakter TR-02 na 1,2 × 1,2 m](../layouts/concepts/compact-town/v03/README.md).**
 Użytkownik rozstrzygnął gabaryt: 1200 × 1200 mm, 15 miejsc, kręte ulice,
 nieregularne skrzyżowania i kilka mniejszych parkingów. Powstał osobny PNG/SVG:
 2 ronda, 2 skrzyżowania ze światłami, ulice dwu- i jednokierunkowe, 9 budynków,

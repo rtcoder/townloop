@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "read_back_paths": 95,
+  "counts": {
+    "complete-parking": 30,
+    "junction": 24,
+    "roundabout": 18,
+    "lane": 23
+  },
+  "minimum_radius_from_sampled_pose_pairs_mm": 69.952,
+  "radius_numeric_acceptance_mm": 69.8,
+  "all_saved_envelopes_inside_saved_pavement": true,
+  "saved_geometry_holes_preserved": true,
+  "all_parking_stop_poses_clear_of_street": true,
+  "direction_aware_lane_graph_strongly_connected": true
+}

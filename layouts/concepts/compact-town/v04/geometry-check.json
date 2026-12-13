@@ -1,0 +1,87 @@
+{
+  "board_mm": [
+    1200,
+    1200
+  ],
+  "vehicle_mm": [
+    60,
+    28,
+    25
+  ],
+  "assumed_rear_axle_min_radius_mm": 70,
+  "body_margin_mm": 3,
+  "scope": "Quasi-static kinematic geometry, serialized rear-axle poses. Not a physical or concurrent traffic test.",
+  "counts": {
+    "complete_parking_entries": 15,
+    "complete_parking_exits": 15,
+    "non_roundabout_transitions": 24,
+    "roundabout_routes_including_uturns": 18,
+    "directed_lane_paths": 23,
+    "parking_bays": 15,
+    "buildings": 9
+  },
+  "all_footprints_inside_board": true,
+  "all_complete_paths_inside_pavement": true,
+  "all_street_turns_clear_of_parking_modules": true,
+  "minimum_parking_sweep_to_other_car_mm": 10.905,
+  "building_clearance_to_pavement_mm": {
+    "H1": 15.86,
+    "K1": 18.284,
+    "C2": 17.589,
+    "W1": 15.172,
+    "M1": 15.667,
+    "M2": 4.974,
+    "C1": 15.286,
+    "M3": 15.097,
+    "M4": 15.779
+  },
+  "opposite_lane_sweep_clearances_outside_junction_approaches_mm": {
+    "S01": 10.272,
+    "S02": 15.155,
+    "S03": 10.428,
+    "S04": 13.282,
+    "S05": 9.747,
+    "S06": 14.362,
+    "S07": 10.738,
+    "S08": 13.523,
+    "S09": 13.936,
+    "S10": 13.35
+  },
+  "minimum_sampled_lane_radius_mm": 82.59,
+  "new_junction_pavement_area_mm2": 15496.6,
+  "p1_translation_mm": [
+    -5.1764,
+    -19.3185
+  ],
+  "short_sections_no_waiting": [
+    {
+      "edge": "S08",
+      "free_length_mm": 62.16,
+      "rule": "No waiting between reservations; reserve the adjoining areas together."
+    },
+    {
+      "edge": "S13",
+      "free_length_mm": 21.62,
+      "rule": "No waiting between reservations; reserve the adjoining areas together."
+    }
+  ],
+  "parking_stop_clearances_mm": {
+    "P1": 7.61,
+    "P2": 12.156,
+    "P3": 10.905,
+    "P4": 11.363
+  },
+  "restrictions": [
+    "No U-turns at ordinary junctions; roundabout U-turns included.",
+    "Right-turn-only parking connections.",
+    "Reserve intersecting swept paths, including driveway/junction overlaps.",
+    "One manoeuvring car per parking including access.",
+    "No queues in sections shorter than one expanded car."
+  ],
+  "unverified": [
+    "Actual vehicle turning radius, steering rate, tyre slip, assembly tolerances",
+    "Dynamic braking and localisation error",
+    "Signal timing, queue capacity and traffic throughput",
+    "Pedestrian routes and physical signposts"
+  ]
+}
