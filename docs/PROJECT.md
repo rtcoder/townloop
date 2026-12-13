@@ -38,6 +38,9 @@ nie zastępuje ona pierwszego miasteczka.
   nie zatwierdził jeszcze zmiany wcześniejszego ograniczenia ani rezygnacji z UWB.
   [Przegląd narzędzi optycznych z 2026-12-13](research/2026-12-13-optical-tracking-tools.md)
   porównuje gotowe systemy oraz kamery przemysłowe; brak wyboru i zakupów.
+  Kolejne zlecenie: [lokalizacja bez kamer z priorytetem dokładności](research/2026-12-13-camera-free-precision-localization.md).
+  Porównano profesjonalne EM, Lighthouse, radar, PSD, UWB, ultradźwięki i metrologię.
+  Nie potwierdzono gotowego systemu 1–3 mm dla 30 aut; brak nowego wyboru technologii.
 - Dostępne: Arduino Uno, Raspberry Pi (model nieustalony), prawdopodobnie
   Arduino Nano BLE. Dopuszczalny zakup dodatkowej elektroniki; budżet nieustalony.
 - Modele 3D, pliki do druku, schematy i lista zakupów powstaną przy pracach

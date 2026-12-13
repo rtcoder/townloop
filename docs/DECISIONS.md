@@ -379,3 +379,17 @@
   z 30 autami, ich ID, orientacją i zapasem prowadzenia. Nie wykonano zakupów,
   kontaktu z dostawcami, implementacji ani zmian mapy.
 - Dokument: `docs/research/2026-12-13-optical-tracking-tools.md`.
+
+## 2026-12-13 — przegląd lokalizacji bez kamer, priorytet dokładności
+
+- Źródło: użytkownik poprosił o wyszukanie różnych czujników bez kamer, skupiając
+  się na dokładności. To zlecenie analizy, nie zatwierdzenie konkretnego systemu.
+- Porównano VIPER/LATUS, Lighthouse, Hawkeye, Hamamatsu PSD, UWB, Marvelmind,
+  interferometr i XPlanar. Oddzielono błąd pozycji od odległości, jittera,
+  powtarzalności i rozdzielczości. Nie znaleziono potwierdzenia pełnego zadania
+  30 aut 60 × 28 × 25 mm z dokładnością 1–3 mm bez kamer.
+- Propozycja asystenta: Lighthouse do próby, jeśli dopuszczone zostaną czujniki
+  w aucie; PSD/Hawkeye jako kierunki badawcze przy nieruchomych odbiornikach.
+  Nie przywrócono odrzuconego ML-01 ani nie zatwierdzono zmiany architektury.
+- Dokument: `docs/research/2026-12-13-camera-free-precision-localization.md`.
+  Bez kodu, zakupów, kontaktu z dostawcami i zmian mapy.

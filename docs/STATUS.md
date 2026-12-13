@@ -2,7 +2,15 @@
 
 Aktualizacja: 2026-12-13.
 
-**Najnowsze badanie: [narzędzia do dokładnego śledzenia optycznego](research/2026-12-13-optical-tracking-tools.md).**
+**Najnowsze badanie: [lokalizacja bez kamer — dokładność](research/2026-12-13-camera-free-precision-localization.md).**
+VIPER: 0,38 mm RMS na osiach w określonej konfiguracji i obszarze, ale przewodowo.
+Lighthouse rozróżnia jitter poniżej milimetra od centymetrowego błędu pozycji;
+Hawkeye osiąga milimetry w pomiarze odległości, lecz test 100 tagów ma medianę
+błędu 3D 19,9 mm. PSD wymaga własnego toru i kalibracji. Żadne z tych źródeł
+nie dowodzi 1–3 mm dla całej naszej floty. Brak wyboru, kodu i zmian mapy.
+Proponowana próba Lighthouse wymaga dopuszczenia czujników na samochodzie.
+
+**Poprzednie badanie: [narzędzia do dokładnego śledzenia optycznego](research/2026-12-13-optical-tracking-tools.md).**
 Przegląd producentów: OptiTrack PrimeX 41/Motive, Vicon Vero oraz własny układ
 Basler a2A4096-30umPRO + Kowa LM12FC24M + AprilTag/OpenCV/ChArUco. Rozróżniono
 specyfikacje, geometrię pikseli i rzeczywisty błąd; 1–3 mm na makiecie niepotwierdzone.
@@ -10,7 +18,7 @@ Cztery pary Basler/Kowa: 8528 EUR netto samych kamer/obiektywów według stron.
 Profesjonalne systemy wymagają wyceny i demonstracji ID 30 małych aut.
 Brak wybranego systemu, zakupów, kontaktu z dostawcami i implementacji.
 
-**Aktualny temat: [kamery nad makietą](research/2026-12-12-overhead-camera-localization.md).**
+**Wcześniejszy temat: [kamery nad makietą](research/2026-12-12-overhead-camera-localization.md).**
 Użytkownik poprosił o opis wcześniej odrzuconego wariantu; nie zatwierdził zmiany
 z UWB. AprilTag/ArUco na dachu pozwala odczytać ID i kierunek z jednego znacznika,
 także bez zasilania auta. Analiza obejmuje jedną kamerę vs cztery obszary,
