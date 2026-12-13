@@ -459,3 +459,20 @@
   w CT-01/CT-02. To interpretacja asystenta, nie dodatkowa wypowiedź użytkownika.
 - Kolejny gabaryt pozostaje do rozstrzygnięcia. Brak nowego rysunku i zmian
   geometrii istniejących map; zaktualizowano pamięć projektu.
+
+## 2026-12-13 — CT-03: charakter TR-02 na 1,2 × 1,2 m
+
+- Źródło: użytkownik wybrał odtworzenie charakteru TR-02 na 1,2 × 1,2 m,
+  z 15 miejscami, krętymi ulicami, nieregularnymi skrzyżowaniami i kilkoma
+  mniejszymi parkingami. Nadal bez programowania. Gabaryt został rozstrzygnięty.
+- Propozycja asystenta: 2 ronda, 2 skrzyżowania ze światłami, 9 budynków,
+  parkingi 4 + 4 + 4 + 3 oraz ulice dwu- i jednokierunkowe. Flota nadal 20.
+  Nie pomniejszono auta 60 × 28 × 25 mm ani stanowisk 76 × 44 mm.
+- Cztery parkingi mają pojedynczy rząd i alejkę 140 mm. Moduł ma rezerwę
+  100 mm za ostatnim miejscem i 24 mm przed pierwszym, połączone z dojazdami.
+  To zmiana względem CT-02, oparta na lokalnym modelu manewru TR-02.
+- Sprawdzono 15 lokalnych wjazdów tyłem i 15 wyjazdów przodem przy R70
+  oraz marginesie 3 mm, obrysy i graf. Nie zweryfikowano torów dojazdów,
+  włączania na właściwy pas, skrzyżowań, mijania na łukach ani faz świateł.
+- Wyniki w `layouts/concepts/compact-town/v03/README.md`, PNG/SVG, geometrii,
+  raporcie i lokalnych torach parkowania. Starsze mapy zachowano bez zmian.

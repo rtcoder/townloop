@@ -203,6 +203,18 @@ zatwierdzenie powrotu do 2800 × 2100 mm, 40 miejsc lub floty 20–30 aut.
 Przed kolejną mapą trzeba rozstrzygnąć, czy wracamy do większego gabarytu,
 czy projektujemy mniejszy układ inspirowany TR-02. Dotychczasowych map nie zmieniono.
 
+### CT-03 — odtworzenie charakteru TR-02 w małym gabarycie
+
+Użytkownik następnie wybrał **1200 × 1200 mm i 15 miejsc**, kręte ulice,
+nieregularne skrzyżowania i kilka mniejszych parkingów zamiast dwóch dużych.
+[CT-03](../layouts/concepts/compact-town/v03/README.md) proponuje dwa ronda,
+dwa skrzyżowania z sygnalizacją, dwukierunkową pętlę i ulicę środkową,
+jednokierunkowe łączniki, dziewięć budynków oraz parkingi 4 + 4 + 4 + 3.
+Auto nadal 60 × 28 × 25 mm, aleje parkingowe 140 mm, stanowiska 76 × 44 mm.
+Geometria pozostaje propozycją do oceny. Sprawdzono 30 lokalnych manewrów
+parkingowych, obrysy i graf; nie pełne tory dojazdów i skrzyżowań. Flota 20
+nie mieści się w całości na 15 stanowiskach. Starsze mapy zachowano, bez programu.
+
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?

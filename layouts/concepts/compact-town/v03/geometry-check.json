@@ -1,0 +1,136 @@
+{
+  "scope": "Static layout, abstract directional graph and local parking sweeps only.",
+  "board_mm": [
+    1200,
+    1200
+  ],
+  "parking_bays": 15,
+  "parking_split": [
+    4,
+    4,
+    4,
+    3
+  ],
+  "buildings": 9,
+  "roundabouts": 2,
+  "signalized_junctions": 2,
+  "all_pavement_inside_board": true,
+  "building_clearance_to_pavement_mm": {
+    "H1": 15.86,
+    "K1": 18.284,
+    "C2": 17.589,
+    "W1": 15.172,
+    "M1": 15.667,
+    "M2": 15.91,
+    "C1": 15.286,
+    "M3": 15.097,
+    "M4": 15.779
+  },
+  "parking_module_pavement_area_m2": 0.212,
+  "local_parking_reverse_paths_checked": 15,
+  "local_parking_forward_paths_checked": 15,
+  "assumed_rear_axle_radius_mm": 70,
+  "assumed_body_margin_mm": 3,
+  "minimum_local_sweep_to_other_parked_car_mm": 10.91,
+  "graph_strongly_connected": true,
+  "graph_adjacency": {
+    "R1": [
+      "A",
+      "F",
+      "P3-exit"
+    ],
+    "A": [
+      "P1-entry",
+      "R1"
+    ],
+    "B": [
+      "J",
+      "P1-entry",
+      "P2-exit"
+    ],
+    "C": [
+      "P2-exit",
+      "R2"
+    ],
+    "R2": [
+      "C",
+      "D",
+      "P4-entry"
+    ],
+    "D": [
+      "P4-exit",
+      "R2"
+    ],
+    "E": [
+      "P3-entry",
+      "P4-exit"
+    ],
+    "F": [
+      "P3-entry",
+      "R1"
+    ],
+    "J": [
+      "K",
+      "P1-exit",
+      "P2-entry"
+    ],
+    "K": [
+      "E"
+    ],
+    "P1-entry": [
+      "A",
+      "B",
+      "P1"
+    ],
+    "P2-exit": [
+      "B",
+      "C"
+    ],
+    "P4-exit": [
+      "D",
+      "E"
+    ],
+    "P3-entry": [
+      "E",
+      "F",
+      "P3"
+    ],
+    "P1-exit": [
+      "J",
+      "P3-exit"
+    ],
+    "P3-exit": [
+      "P1-exit",
+      "R1"
+    ],
+    "P2-entry": [
+      "J",
+      "P2",
+      "P4-entry"
+    ],
+    "P4-entry": [
+      "P2-entry",
+      "P4",
+      "R2"
+    ],
+    "P1": [
+      "P1-exit"
+    ],
+    "P2": [
+      "P2-exit"
+    ],
+    "P3": [
+      "P3-exit"
+    ],
+    "P4": [
+      "P4-exit"
+    ]
+  },
+  "unverified": [
+    "Driveway swept paths and correct lane entry/exit",
+    "All street turns and roundabout entries/exits",
+    "Signal phases and queue storage",
+    "Pedestrian access, roofs and signposts",
+    "Physical vehicle turning radius, localisation and construction tolerances"
+  ]
+}

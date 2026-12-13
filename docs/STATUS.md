@@ -2,7 +2,16 @@
 
 Aktualizacja: 2026-12-13.
 
-**Aktualna preferencja: wygląd i układ [TR-02](../layouts/concepts/town-roads/v02/README.md).**
+**Aktualna mapa: [CT-03 — charakter TR-02 na 1,2 × 1,2 m](../layouts/concepts/compact-town/v03/README.md).**
+Użytkownik rozstrzygnął gabaryt: 1200 × 1200 mm, 15 miejsc, kręte ulice,
+nieregularne skrzyżowania i kilka mniejszych parkingów. Powstał osobny PNG/SVG:
+2 ronda, 2 skrzyżowania ze światłami, ulice dwu- i jednokierunkowe, 9 budynków,
+4 parkingi po 4 + 4 + 4 + 3 miejsca. Flota nadal 20; pięć aut poza stanowiskami.
+Sprawdzono obrysy, graf i 30 lokalnych manewrów parkowania z marginesem 3 mm.
+Tory dojazdów, skrzyżowań i właściwe pasy włączenia jeszcze niezweryfikowane;
+to następny krok po ocenie mapy. Bez aplikacji, firmware i zmian starszych map.
+
+**Poprzednia preferencja: wygląd i układ [TR-02](../layouts/concepts/town-roads/v02/README.md).**
 Użytkownik pokazał ponownie TR-02 i stwierdził, że nadal woli ten obrazek.
 Nie rozstrzygnął, czy wracamy do płyty 2800 × 2100 mm, czy przenosimy charakter
 TR-02 do mniejszej mapy. Nie przywrócono automatycznie 40 miejsc ani większej floty.
@@ -11,7 +20,7 @@ TR-02 lepiej zachowuje nieregularne kwartały, rozproszone cele i alternatywne t
 Następny krok: rozstrzygnąć docelowy gabaryt przed kolejnym rysunkiem.
 W tej zmianie zapisano wyłącznie preferencję; wszystkie mapy pozostają bez zmian.
 
-**Ostatni narysowany wariant: [CT-02 — więcej ulic i 15 miejsc](../layouts/concepts/compact-town/v02/README.md).**
+**Poprzedni wariant: [CT-02 — więcej ulic i 15 miejsc](../layouts/concepts/compact-town/v02/README.md).**
 Użytkownik zlecił lekkie powiększenie, dodanie ulic i usunięcie 5 stanowisk.
 Roboczo dobrano 1200 × 1200 mm, dodano 3 połączenia i drugie skrzyżowanie
 z sygnalizacją. P1 ma 8 miejsc, P2 ma 7; auta pozostają 60 × 28 × 25 mm.
