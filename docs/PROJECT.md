@@ -195,6 +195,14 @@ Flota nadal 20; co najmniej pięć aut musi być poza miejscami (na drogach albo
 poza płytą). To jawna zmiana bilansu postoju, nie zgoda na zmniejszenie floty.
 Starsze warianty zachowano. Sprawdzono obrysy i graf; pełne manewry nadal otwarte.
 
+### Preferencja po porównaniu wariantów
+
+2026-12-13 użytkownik ponownie wskazał obraz TR-02 jako preferowany względem
+wariantów kompaktowych. To preferencja przedstawionego układu, nie jednoznaczne
+zatwierdzenie powrotu do 2800 × 2100 mm, 40 miejsc lub floty 20–30 aut.
+Przed kolejną mapą trzeba rozstrzygnąć, czy wracamy do większego gabarytu,
+czy projektujemy mniejszy układ inspirowany TR-02. Dotychczasowych map nie zmieniono.
+
 ## Otwarte decyzje
 
 - Obserwacja autonomicznego miasta czy także ręczne ingerencje w ruch?

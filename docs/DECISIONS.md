@@ -448,3 +448,14 @@
 - Sprawdzono obrysy i graf kierunków, nie pełne manewry czy fazy świateł.
   Dokumentacja: `layouts/concepts/compact-town/v02/README.md` i towarzyszące
   PNG/SVG/JSON. Nadal bez aplikacji i firmware.
+
+## 2026-12-13 — preferencja obrazu TR-02 względem map kompaktowych
+
+- Źródło: użytkownik załączył obraz TR-02 i napisał, że nadal woli ten obrazek.
+- Zapisano preferencję. Nie wywnioskowano z niej zgody na ponowne powiększenie
+  do 2800 × 2100 mm, przywrócenie 40 stanowisk ani zwiększenie floty.
+- Ocena asystenta: nieregularne kwartały, rozproszone parkingi i różnorodne
+  trasy lepiej odpowiadają charakterowi miasteczka niż dwa dominujące parkingi
+  w CT-01/CT-02. To interpretacja asystenta, nie dodatkowa wypowiedź użytkownika.
+- Kolejny gabaryt pozostaje do rozstrzygnięcia. Brak nowego rysunku i zmian
+  geometrii istniejących map; zaktualizowano pamięć projektu.
