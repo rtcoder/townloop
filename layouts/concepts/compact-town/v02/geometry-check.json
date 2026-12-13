@@ -1,0 +1,202 @@
+{
+  "scope": "Static footprints and directed topology only; no complete swept paths.",
+  "board_mm": [
+    1200,
+    1200
+  ],
+  "fleet": 20,
+  "parking_bays": 15,
+  "parking_shortfall": 5,
+  "buildings": 8,
+  "new_street_connections": 3,
+  "signalized_junctions": 2,
+  "building_minimum_clearance_to_pavement_mm": {
+    "D1": 25.0,
+    "D2": 25.0,
+    "D3": 25.0,
+    "D4": 20.0,
+    "W": 75.0,
+    "S": 55.0,
+    "H": 70.0,
+    "K": 12.923
+  },
+  "parked_car_to_bay_edge_mm": 8,
+  "assumed_sweep_margin_mm": 3,
+  "parking_modules_area_m2": 0.219584,
+  "buildings_clear_of_pavement": true,
+  "parked_cars_inside_bays": true,
+  "directed_network_strongly_connected": true,
+  "curves_sampled_min_radius_mm": {
+    "south": 303.93,
+    "new-southeast": 211.54
+  },
+  "unverified": [
+    "parking manoeuvres",
+    "all junction turns and roundabout entries/exits",
+    "traffic signal phases",
+    "pedestrian access and street furniture",
+    "physical steering radius and localisation",
+    "illustrative cars on roads: motion and headway"
+  ],
+  "graph_nodes_mm": {
+    "A": [
+      600,
+      70
+    ],
+    "N": [
+      980,
+      70
+    ],
+    "C": [
+      1130,
+      270
+    ],
+    "ER": [
+      1130,
+      820
+    ],
+    "G": [
+      930,
+      1130
+    ],
+    "B": [
+      600,
+      1130
+    ],
+    "WL": [
+      70,
+      820
+    ],
+    "D": [
+      70,
+      270
+    ],
+    "U": [
+      980,
+      270
+    ],
+    "F": [
+      894,
+      270
+    ],
+    "RE": [
+      670,
+      270
+    ],
+    "RN": [
+      600,
+      200
+    ],
+    "RW": [
+      530,
+      270
+    ],
+    "RS": [
+      600,
+      340
+    ],
+    "E": [
+      306,
+      270
+    ],
+    "P1": [
+      306,
+      538
+    ],
+    "P2": [
+      894,
+      538
+    ],
+    "L": [
+      306,
+      820
+    ],
+    "M": [
+      600,
+      820
+    ],
+    "Q": [
+      894,
+      820
+    ],
+    "T": [
+      1040,
+      820
+    ]
+  },
+  "graph_adjacency": {
+    "A": [
+      "N",
+      "RN"
+    ],
+    "N": [
+      "C",
+      "U"
+    ],
+    "C": [
+      "ER",
+      "U"
+    ],
+    "ER": [
+      "G"
+    ],
+    "G": [
+      "B",
+      "T"
+    ],
+    "B": [
+      "WL"
+    ],
+    "WL": [
+      "D",
+      "L"
+    ],
+    "D": [
+      "A"
+    ],
+    "U": [
+      "F"
+    ],
+    "F": [
+      "RE",
+      "P2"
+    ],
+    "RE": [
+      "RN"
+    ],
+    "RN": [
+      "RW"
+    ],
+    "RW": [
+      "RS",
+      "E"
+    ],
+    "RS": [
+      "RE",
+      "M"
+    ],
+    "E": [
+      "D",
+      "P1"
+    ],
+    "P1": [
+      "L"
+    ],
+    "P2": [
+      "Q"
+    ],
+    "L": [
+      "M"
+    ],
+    "M": [
+      "B",
+      "Q"
+    ],
+    "Q": [
+      "T"
+    ],
+    "T": [
+      "ER"
+    ]
+  }
+}

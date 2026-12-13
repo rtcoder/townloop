@@ -2,7 +2,15 @@
 
 Aktualizacja: 2026-12-13.
 
-**Aktualny temat: [CT-01 — nowa dzielnica 1 × 1 m](../layouts/concepts/compact-town/v01/README.md).**
+**Aktualny temat: [CT-02 — więcej ulic i 15 miejsc](../layouts/concepts/compact-town/v02/README.md).**
+Użytkownik zlecił lekkie powiększenie, dodanie ulic i usunięcie 5 stanowisk.
+Roboczo dobrano 1200 × 1200 mm, dodano 3 połączenia i drugie skrzyżowanie
+z sygnalizacją. P1 ma 8 miejsc, P2 ma 7; auta pozostają 60 × 28 × 25 mm.
+Flota nadal 20: pięć aut nie zmieści się na stanowiskach (drogi lub poza płytą).
+Sprawdzono obrysy i graf kierunków. Pełne manewry i skręty nadal wymagają kontroli.
+PNG, SVG, geometria i raport w nowym katalogu v02; CT-01 zachowano. Bez programu.
+
+**Poprzedni wariant: [CT-01 — dzielnica 1 × 1 m](../layouts/concepts/compact-town/v01/README.md).**
 Użytkownik wybrał miasteczko i trasy, roboczo 20 aut 60 × 28 mm,
 miejsca dla wszystkich i mniej parkingów. Powstała osobna propozycja PNG/SVG:
 jednokierunkowa pętla, dwa skróty, rondo, jedno skrzyżowanie z sygnalizacją,

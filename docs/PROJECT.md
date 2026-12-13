@@ -21,6 +21,8 @@ nie zastępuje ona pierwszego miasteczka.
   do manewrowania i wyjazdu bez stałego zastawiania się samochodów.
   Wyjątek wybrany 2026-12-13: nowy wariant CT-01 na płycie 1 × 1 m ma roboczo
   20 aut i miejsca dla wszystkich; priorytetem są miasteczko i alternatywne trasy.
+  Następnie użytkownik zlecił odjęcie 5 miejsc: CT-02 ma 15 miejsc i nadal
+  flotę 20 aut, więc nie spełnia pełnego postoju floty na stanowiskach.
 - Wybór najkrótszej lub najszybszej drogi zależnie od ruchu i świateł.
 - Kolizje uruchamiają reakcję policji i obsługę zdarzenia, w tym mandat.
 - Wersja fizyczna obejmuje ruch samochodów, światła uliczne i oświetlenie domów.
@@ -182,6 +184,16 @@ zweryfikowane. Dokładnie 20 miejsc wymaga koordynacji wyjazdów przy pełnym
 postoju. Układ i podział 18 aut ogólnych + 2 służbowe pozostają do oceny.
 Nowa powierzchnia poprawia teoretyczną gęstość pikseli kamery, ale nie potwierdza
 celu 1–3 mm ani wyboru lokalizacji. Nadal projektujemy mapę, bez programu.
+
+### Rewizja CT-02 — więcej ulic, 15 miejsc
+
+Użytkownik zlecił lekkie powiększenie mapy, więcej ulic i redukcję miejsc o pięć.
+[CT-02](../layouts/concepts/compact-town/v02/README.md) ma roboczo dobraną płytę
+1200 × 1200 mm, 3 dodatkowe połączenia uliczne, 2 skrzyżowania ze światłami,
+8 budynków i parkingi 8 + 7. Auta i szerokości ulic nie są przeskalowane.
+Flota nadal 20; co najmniej pięć aut musi być poza miejscami (na drogach albo
+poza płytą). To jawna zmiana bilansu postoju, nie zgoda na zmniejszenie floty.
+Starsze warianty zachowano. Sprawdzono obrysy i graf; pełne manewry nadal otwarte.
 
 ## Otwarte decyzje
 

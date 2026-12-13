@@ -433,3 +433,18 @@
 - Dokumentacja: `layouts/concepts/compact-town/v01/README.md`, PNG/SVG,
   geometria i ograniczony raport kontroli. Bez aplikacji, firmware i zakupów.
   Mniejsza płyta nie oznacza zatwierdzenia kamer ani potwierdzenia 1–3 mm.
+
+## 2026-12-13 — CT-02: powiększenie, więcej ulic i o 5 miejsc mniej
+
+- Źródło: użytkownik polecił „delikatnie powiększ mapę i dodaj więcej ulic,
+  zmniejsz liczbę miejsc parkingowych o 5”. Roboczo dobrano 1200 × 1200 mm;
+  dokładny wymiar i rozmieszczenie są propozycją asystenta.
+- Dodano trzy połączenia uliczne i drugie skrzyżowanie ze światłami. P1 ma
+  8 miejsc, P2 ma 7, łącznie 15 zamiast 20. Zachowano auto 60 × 28 × 25 mm,
+  jezdnie 70 mm, alejki 140 mm i osiem budynków. Wcześniejsze mapy zachowano.
+- Floty nie zmniejszono: 20 aut, więc pięć nie ma stanowiska. Najnowsza prośba
+  zmienia wcześniejszy bilans pełnego postoju; nie wymaga ciągłego ruchu pięciu
+  aut. Mogą być poza płytą, a pełny postój/ładowanie wymaga dalszego ustalenia.
+- Sprawdzono obrysy i graf kierunków, nie pełne manewry czy fazy świateł.
+  Dokumentacja: `layouts/concepts/compact-town/v02/README.md` i towarzyszące
+  PNG/SVG/JSON. Nadal bez aplikacji i firmware.
